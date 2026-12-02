@@ -17,7 +17,6 @@ fetch("components/header.html")
 })
 
 // Initialise Header functionality
-
 function initialiseHeader() {
 
     Promise.all([
@@ -34,7 +33,6 @@ function initialiseHeader() {
         const searchForm = document.querySelector(".search-form");
 
         // Mobile navigation
-
         menuToggle.addEventListener("click", () => {
 
             const isOpen = navigation.classList.toggle("active");
@@ -53,15 +51,53 @@ function initialiseHeader() {
             }
         });
 
-        // Search submission
+        // Create search form and results container
         searchForm.addEventListener("submit", event => {
             event.preventDefault();
 
-            const searchTerm = document.getElementById("site-search").value.trim();
+            const searchTerm = document.getElementById("site-search").value.trim().toUpperCase();
 
+            const resultsContainer = document.getElementById(elementId="search-results");
+
+            // Log search term for debugging
             if (searchTerm) {
                 console.log("Search requested:", searchTerm);
             }
+
+            // Clear previous results
+            resultsContainer.innerHTML = "";
+
+            if (!searchTerm) {
+                return;
+            }
+
+            // Search kanji and elements by ID
+            const kanji = kanjiList.find(item => item.id === searchTerm);
+            const element = elementList.find(item => item.id === searchTerm);
+
+            // Display entries
+            if (kanji) { // If kanji
+                const result = document.createElement("kanjiSearch");
+                result.href = `kanji.html?id=${kanji.id}`;
+                result.textContent = `${kanji.id} - ${kanji.character} - ${kanji.keyword}`;
+
+                resultsContainer.appendChild(result);
+            }
+            if (element) { //If element
+                const result = document.createElement("eleemntSearch");
+                result.href = `element.html?id=${element.id}`;
+                result.textContent = `${element.id} - ${element.character} - ${element.keyword}`;
+
+                resultsContainer.append(result);
+            }
+            if (!kanji && !element) { // No results
+                resultsContainer.textContent = "No results found..."
+            }
+
         });
     })
+
+    .catch(error => { // If there's a search error
+        console.error("Search data loading error:", error)
+    });
 }
