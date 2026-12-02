@@ -19,40 +19,49 @@ fetch("components/header.html")
 // Initialise Header functionality
 
 function initialiseHeader() {
-    const menuToggle = document.querySelector(".menu-toggle");
-    const navigation = document.querySelector(".header-navigation");
 
-    const searchToggle = document.querySelector(".search-toggle");
-    const searchForm = document.querySelector(".search-form");
+    Promise.all([
+        fetch("data/kanji.json").then(response => response.json()),
+        fetch("data/elements.json").then(response => response.json())
+    ])
 
-    // Mobile navigation
+    .then(([kanjiList, elementList]) => {
 
-    menuToggle.addEventListener("click", () => {
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navigation = document.querySelector(".header-navigation");
 
-        const isOpen = navigation.classList.toggle("active");
+        const searchToggle = document.querySelector(".search-toggle");
+        const searchForm = document.querySelector(".search-form");
 
-        menuToggle.setAttribute("aria-expanded", isOpen);
-        menuToggle.textContent = isOpen ? "✕" : "☰";
+        // Mobile navigation
 
-    });
+        menuToggle.addEventListener("click", () => {
 
-    // Expand and collapse search
-    searchToggle.addEventListener("click", () => {
-        searchForm.classList.toggle("active");
+            const isOpen = navigation.classList.toggle("active");
 
-        if (searchForm.classList.contains("active")) {
-            document.getElementById("site-search").focus();
-        }
-    });
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.textContent = isOpen ? "✕" : "☰";
 
-    // Seatch submission
-    searchForm.addEventListener("submit", event => {
-        event.preventDefault();
+        });
 
-        const searchTerm = document.getElementById("site-search").value.trim();
+        // Expand and collapse search
+        searchToggle.addEventListener("click", () => {
+            searchForm.classList.toggle("active");
 
-        if (searchTerm) {
-            console.log("Search requested:", searchTerm);
-        }
-    });
+            if (searchForm.classList.contains("active")) {
+                document.getElementById("site-search").focus();
+            }
+        });
+
+        // Search submission
+        searchForm.addEventListener("submit", event => {
+            event.preventDefault();
+
+            const searchTerm = document.getElementById("site-search").value.trim();
+
+            if (searchTerm) {
+                console.log("Search requested:", searchTerm);
+            }
+        });
+    })
 }
