@@ -56,6 +56,8 @@ function initialiseHeader() {
             event.preventDefault();
 
             const searchTerm = document.getElementById("site-search").value.trim().toUpperCase();
+            const lowerTerm = searchTerm.toLowerCase();
+            const upperTerm = searchTerm.toUpperCase();
 
             const resultsContainer = document.getElementById(elementId="search-results");
 
@@ -71,26 +73,40 @@ function initialiseHeader() {
                 return;
             }
 
-            // Search kanji and elements by ID
-            const kanji = kanjiList.find(item => item.id === searchTerm);
-            const element = elementList.find(item => item.id === searchTerm);
+            // Search by kanji
+            const matchingKanji = kanjiList.filter(item => 
+                item.id.toUpperCase() === upperTerm || // Check if matches a K-ID
+                item.character.includes(searchTerm) || // Check if matches a character
+                item.keyword.toLowerCase().includes(lowerTerm) // Check if matches a keyword
+            );
+            
+            // Search by element
+            const matchingElements = elementList.filter(item => 
+                item.id.toUpperCase() === upperTerm || // Check if matches an E-ID
+                item.character.includes(searchTerm) || // Check if matches an element
+                item.name.toLowerCase().includes(lowerTerm) // Check if matches a keyword
+            );
 
-            // Display entries
-            if (kanji) { // If kanji
+            // Display matching kanji page
+            matchingKanji.forEach(kanji => {
                 const result = document.createElement("a");
                 result.href = `kanji.html?id=${kanji.id}`;
                 result.textContent = `${kanji.id} - ${kanji.character} - ${kanji.keyword}`;
-
+                
                 resultsContainer.appendChild(result);
-            }
-            if (element) { //If element
+            });
+
+            // Display matching element page
+            matchingElements.forEach(element => {
                 const result = document.createElement("a");
                 result.href = `element.html?id=${element.id}`;
                 result.textContent = `${element.id} - ${element.character} - ${element.name}`;
 
-                resultsContainer.append(result);
-            }
-            if (!kanji && !element) { // No results
+                resultsContainer.appendChild(result);
+            });
+
+            // No results
+            if (matchingKanji.length === 0 && matchingElements.length === 0) {
                 resultsContainer.textContent = "No results found..."
             }
 
