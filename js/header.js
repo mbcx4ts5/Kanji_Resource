@@ -1,5 +1,5 @@
 // Load Shared Header element
-fetch("components/header.html")
+fetch("header.html")
 .then(response => {
     if (!response.ok) {
         throw new Error("Could not load header")
@@ -77,14 +77,14 @@ function initialiseHeader() {
 
             // Display entries
             if (kanji) { // If kanji
-                const result = document.createElement("kanjiSearch");
+                const result = document.createElement("a");
                 result.href = `kanji.html?id=${kanji.id}`;
                 result.textContent = `${kanji.id} - ${kanji.character} - ${kanji.keyword}`;
 
                 resultsContainer.appendChild(result);
             }
             if (element) { //If element
-                const result = document.createElement("elementSearch");
+                const result = document.createElement("a");
                 result.href = `element.html?id=${element.id}`;
                 result.textContent = `${element.id} - ${element.character} - ${element.name}`;
 

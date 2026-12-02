@@ -134,24 +134,28 @@ header {
     color: #292929;
     border-radius: 4px;
     margin-top: 5px;
+    position: relative;
+    z-index: 10;
 }
 
 .search-results:empty {
     display: none;
 }
 
-.search-results kanjiSearch, elementSearch {
+.search-results a {
+    display: block;
+    cursor: pointer;
     padding: 10px;
     color: #292929;
     text-decoration: none;
     border-bottom: 1px solid #eeeeee;
 }
 
-.search-results kanjiSearch:last-child, elementSearch:last-child {
+.search-results a:last-child {
     border-bottom: none;
 }
 
-.search-results kanjiSearch:hover, elementSearch:hover {
+.search-results a:hover {
     background-color: #f6f5f1;
 }
 /*Search Box*/
