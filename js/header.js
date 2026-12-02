@@ -84,9 +84,9 @@ function initialiseHeader() {
                 resultsContainer.appendChild(result);
             }
             if (element) { //If element
-                const result = document.createElement("eleemntSearch");
+                const result = document.createElement("elementSearch");
                 result.href = `element.html?id=${element.id}`;
-                result.textContent = `${element.id} - ${element.character} - ${element.keyword}`;
+                result.textContent = `${element.id} - ${element.character} - ${element.name}`;
 
                 resultsContainer.append(result);
             }

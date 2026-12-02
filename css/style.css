@@ -48,7 +48,7 @@ header {
     display: flex;
     align-items: center;
     justify-items: space-between;
-    /* border: 1px solid #dddddd; /*
+    /* border: 1px solid #dddddd; */
 }
 
 .header-brand {
@@ -124,6 +124,35 @@ header {
     background-color: #77715f;
     color: white;
     cursor: pointer;
+}
+
+.search-results {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border: 1px solid #deddd7;
+    color: #292929;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+.search-results:empty {
+    display: none;
+}
+
+.search-results kanjiSearch, elementSearch {
+    padding: 10px;
+    color: #292929;
+    text-decoration: none;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.search-results kanjiSearch:last-child, elementSearch:last-child {
+    border-bottom: none;
+}
+
+.search-results kanjiSearch:hover, elementSearch:hover {
+    background-color: #f6f5f1;
 }
 /*Search Box*/
 
