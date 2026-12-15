@@ -16,6 +16,48 @@ fetch("header.html")
     console.error("Header loading error:", error);
 })
 
+// Get element names for search query
+function findElementNames(searchTerm, elementList) {
+
+    // Split search into words
+    const words = searchTerm.toLowerCase().replace(/,/g, " ").split(/\s+/);
+
+    // Sort element names by length with longest first
+    const sortedElements = [...elementList].sort((a, b) =>
+        b.name.length - a.name.length
+    );
+
+    const matchedElements = [];
+
+    // Look for matched elements - prioritise longest elements first
+    let position = 0;
+    while (position < words.length) {
+        let match = null;
+        for (const element of sortedElements) {
+            const nameWords = element.name.toLowerCase().split(/\s+/);
+            const searchWords = words.slice(position, position + nameWords.length);
+
+            if (nameWords.length === searchWords.length && nameWords.every((word, index) => word === searchWords[index])) {
+                match = element;
+                break;
+            }
+        }
+
+        // If no element matches, invalid search
+        if (!match) {
+            return [];
+        }
+        
+        // Update matched elements list
+        matchedElements.push(match);
+
+        // Update position by number of words matched
+        position += match.name.toLowerCase().split(/\s+/).length;
+    }
+
+    return matchedElements;
+}
+
 // Initialise Header functionality
 function initialiseHeader() {
 
@@ -59,7 +101,7 @@ function initialiseHeader() {
             const lowerTerm = searchTerm.toLowerCase();
             const upperTerm = searchTerm.toUpperCase();
 
-            const resultsContainer = document.getElementById(elementId="search-results");
+            const resultsContainer = document.getElementById("search-results");
 
             // Log search term for debugging
             if (searchTerm) {
@@ -87,8 +129,24 @@ function initialiseHeader() {
                 item.name.toLowerCase().includes(lowerTerm) // Check if matches a keyword
             );
 
-            // Display matching kanji page
-            matchingKanji.forEach(kanji => {
+            // Identify elements if element list
+            const requestedElements = findElementNames(searchTerm, elementList);
+            const requestedElementIds = requestedElements.map(element => element.id)
+
+            // Find kanji containing all requested elements
+            const matchingElementKanji = requestedElementIds.length > 0 ? kanjiList.filter(
+                kanji => requestedElementIds.every(id => kanji.elements.includes(id))
+            ) : [];
+
+            // Combine matching kanji without duplicates
+            const allMatchingKanji = [
+                ...new Map(
+                    [...matchingKanji, ...matchingElementKanji].map(kanji => [kanji.id, kanji])
+                ).values()
+            ];
+
+            // Display all matching kanji pages
+            allMatchingKanji.forEach(kanji => {
                 const result = document.createElement("a");
                 result.href = `kanji.html?id=${kanji.id}`;
                 result.textContent = `${kanji.id} - ${kanji.character} - ${kanji.keyword}`;
