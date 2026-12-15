@@ -133,11 +133,20 @@ function initialiseHeader() {
             const requestedElements = findElementNames(searchTerm, elementList);
             const requestedElementIds = requestedElements.map(element => element.id)
 
-            // Find kanji containing all requested elements
-            const matchingElementKanji = requestedElementIds.length > 0 ? kanjiList.filter(
-                kanji => requestedElementIds.every(id => kanji.elements.includes(id))
-            ) : [];
+            console.log("Search term:", searchTerm);
+            console.log("Identified elements:", requestedElements);
+            console.log("Identified element IDs:", requestedElementIds);
 
+            // Find kanji containing all requested elements
+            const matchingElementKanji = requestedElementIds.length > 0 
+            ? kanjiList.filter(kanji => 
+                requestedElementIds.every(id => kanji.elements.includes(id))
+            )
+            : [];
+
+            console.log("Matching element kanji:", matchingElementKanji);
+            console.log("Matching element kanji count:", matchingElementKanji.length);
+            
             // Combine matching kanji without duplicates
             const allMatchingKanji = [
                 ...new Map(
@@ -164,7 +173,7 @@ function initialiseHeader() {
             });
 
             // No results
-            if (matchingKanji.length === 0 && matchingElements.length === 0) {
+            if (allMatchingKanji.length === 0 && matchingElements.length === 0) {
                 resultsContainer.textContent = "No results found..."
             }
 
