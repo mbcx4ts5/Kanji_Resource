@@ -115,13 +115,6 @@ function initialiseHeader() {
                 return;
             }
 
-            // Search by kanji
-            const matchingKanji = kanjiList.filter(item => 
-                item.id.toUpperCase() === upperTerm || // Check if matches a K-ID
-                item.character.includes(searchTerm) || // Check if matches a character
-                item.keyword.toLowerCase().includes(lowerTerm) // Check if matches a keyword
-            );
-            
             // Search by element
             const matchingElements = elementList.filter(item => 
                 item.id.toUpperCase() === upperTerm || // Check if matches an E-ID
@@ -129,6 +122,13 @@ function initialiseHeader() {
                 item.name.toLowerCase().includes(lowerTerm) // Check if matches a keyword
             );
 
+            // Search by kanji
+            const matchingKanji = kanjiList.filter(item => 
+                item.id.toUpperCase() === upperTerm || // Check if matches a K-ID
+                item.character.includes(searchTerm) || // Check if matches a character
+                item.keyword.toLowerCase().includes(lowerTerm) // Check if matches a keyword
+            );
+            
             // Identify elements if element list
             const requestedElements = findElementNames(searchTerm, elementList);
             const requestedElementIds = requestedElements.map(element => element.id)
@@ -145,21 +145,21 @@ function initialiseHeader() {
                 ).values()
             ];
 
-            // Display all matching kanji pages
-            allMatchingKanji.forEach(kanji => {
-                const result = document.createElement("a");
-                result.href = `kanji.html?id=${kanji.id}`;
-                result.textContent = `${kanji.id} - ${kanji.character} - ${kanji.keyword}`;
-                
-                resultsContainer.appendChild(result);
-            });
-
             // Display matching element page
             matchingElements.forEach(element => {
                 const result = document.createElement("a");
                 result.href = `element.html?id=${element.id}`;
                 result.textContent = `${element.id} - ${element.character} - ${element.name}`;
 
+                resultsContainer.appendChild(result);
+            });
+
+            // Display all matching kanji pages
+            allMatchingKanji.forEach(kanji => {
+                const result = document.createElement("a");
+                result.href = `kanji.html?id=${kanji.id}`;
+                result.textContent = `${kanji.id} - ${kanji.character} - ${kanji.keyword}`;
+                
                 resultsContainer.appendChild(result);
             });
 
