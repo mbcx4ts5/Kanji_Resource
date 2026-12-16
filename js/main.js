@@ -1,7 +1,6 @@
 // Find the HTML element where we will display the data.
 const chapterExplorer = document.getElementById("chapter-explorer");
 
-
 // Load all three JSON files.
 Promise.all([
 fetch("data/chapters.json").then(response => response.json()),
