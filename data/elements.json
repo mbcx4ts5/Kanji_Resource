@@ -5,7 +5,8 @@
     "name": "Test Element",
     "order": 0,
     "description": "",
-    "components": []
+    "components": [],
+    "group": "Test Group"
   },
   {
     "id": "E-001",
@@ -13,7 +14,8 @@
     "name": "One",
     "order": 1,
     "description": "As an element, the character will retain its original meaning of one, and can occasionally represent either a ceiling or a floor, depending on where the element is written within the kanji.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-002",
@@ -21,39 +23,44 @@
     "name": "Five",
     "order": 2,
     "description": "This somewhat rare element will carry the meaning of 'five', and will also carry its on reading of ゴ.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-003",
     "character": "七",
-    "name": "Seven",
+    "name": "Cut up",
     "order": 3,
-    "description": "As an element, this kanji references something being cut up into seven pieces. Note how the second stroke cuts through the first? You may wonder to yourself 'why seven pieces?' It is best not to dwell on such questions in life.",
-    "components": []
+    "description": "As an element, this kanji references something being 'cut up' into seven pieces. Note how the second stroke cuts through the first? You may wonder to yourself 'why seven pieces?' It is best not to dwell on such questions in life.",
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-004",
     "character": "八",
-    "name": "Eight",
+    "name": "Divided",
     "order": 4,
-    "description": "As an element, the kanji retains the meaning of 'eight' and also represents something which has been split in half, relating to the many times the number eight can be divided.",
-    "components": []
+    "description": "As an element, the kanji retains the meaning of 'eight' and also represents something which has been parted or split in half, relating to the many times the number eight can be divided.",
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-005",
     "character": "九",
-    "name": "Nine",
+    "name": "Not Quite",
     "order": 5,
     "description": "As an element, keep the idea of 'nine' in mind, such as with the nine-player game baseball. This element is very similar to 丸 but is of course missing the short 'drop' stroke. In the same way that nine is 'not quite ten', this retains the feeling of something that is 'not quite' complete.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-006",
     "character": "十",
-    "name": "Ten",
+    "name": "Cross",
     "order": 6,
     "description": "As an element, it's easy to extend the idea of 'ten' to that of a 'cross'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-007",
@@ -61,7 +68,8 @@
     "name": "Mouth",
     "order": 7,
     "description": "As an element, extend the idea of 'mouth' to any opening, such as a doorway, river mouth etc.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-008",
@@ -69,7 +77,8 @@
     "name": "Sun",
     "order": 8,
     "description": "As an element, this can mean either 'sun' or 'day'.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-009",
@@ -77,7 +86,8 @@
     "name": "Moon",
     "order": 9,
     "description": "This element can either mean 'moon', or 'body part' and appears in the kanji for many anatmocical features.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-010",
@@ -85,7 +95,8 @@
     "name": "Evening",
     "order": 10,
     "description": "This element will retain its meaning of 'evening'",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-011",
@@ -93,7 +104,8 @@
     "name": "Rice Field",
     "order": 11,
     "description": "As an element, keep the meaning of 'rice field'.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-012",
@@ -101,7 +113,8 @@
     "name": "Tree",
     "order": 12,
     "description": "As an element, the idea of 'tree' is also extended to 'wood' and all things wooden.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-013",
@@ -109,7 +122,8 @@
     "name": "Mountain",
     "order": 13,
     "description": "As an element, keep the idea of a very large 'mountain', not just a small hill.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-014",
@@ -117,7 +131,8 @@
     "name": "Stone",
     "order": 14,
     "description": "As an element, keep the idea of 'stone' and use it to include any object made of stone.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-015",
@@ -125,7 +140,8 @@
     "name": "Eye",
     "order": 15,
     "description": "This kanji keeps the meaning of 'eye' when used as an element.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-016",
@@ -133,7 +149,8 @@
     "name": "Shellfish",
     "order": 16,
     "description": "Though this element still retains the idea of 'shellfish', it also extends to the idea of 'money'. One can imagine that before modern coin minting procedures, people used seashells when trading for goods and services.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-017",
@@ -141,7 +158,8 @@
     "name": "Power",
     "order": 17,
     "description": "It might be easier to think of this element as representing the flexing arm of someone with immense physical 'power'. Be sure not to mix this up with 刀 and the previously encountered element 九.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-018",
@@ -149,7 +167,8 @@
     "name": "Say",
     "order": 18,
     "description": "As an element, use 'say' or 'words' when creating stories.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-019",
@@ -157,7 +176,8 @@
     "name": "Old",
     "order": 19,
     "description": "Despite being made up of two pre-existing elements, this too can be used as an element and carries the same meaning of 'old'. Despite the tombstone symbolism, try to avoid linking with this element with the idea of 'death' or a 'grave' as these elements associated with these will be introduced later.",
-    "components": ["E-006", "E-007"]
+    "components": ["E-006", "E-007"],
+    "group": "Other"
   },
   {
     "id": "E-020",
@@ -165,7 +185,8 @@
     "name": "Drop",
     "order": 20,
     "description": "Here we have a single drop of something, perhaps a drop of water or ink, created with a single stroke. The 'drop' can be written both left to right and right to left depending on the kanji. We will notice a few instances where the only difference between two kanji is the existence (or lack) of a single drop.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-021",
@@ -173,7 +194,8 @@
     "name": "White",
     "order": 21,
     "description": "As an element, maintain the idea of white, though it may be easier to think of something that is itself white.",
-    "components": ["E-020", "E-008"]
+    "components": ["E-020", "E-008"],
+    "group": "Other"
   },
   {
     "id": "E-022",
@@ -181,7 +203,8 @@
     "name": "Hundred",
     "order": 22,
     "description": "As an element, imagine the idea of something being 100%.",
-    "components": ["E-001", "E-021"]
+    "components": ["E-001", "E-021"],
+    "group": "Other"
   },
   {
     "id": "E-023",
@@ -189,15 +212,17 @@
     "name": "Walking Stick",
     "order": 23,
     "description": "We've already seen the horizontal version of this element. The single vertical line can have a variety of meanings when used as an element, for example, a walking stick, a column, or sometimes a stake driving through something.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-024",
     "character": "千",
-    "name": "Thousand",
+    "name": "Stake",
     "order": 24,
-    "description": "As an element, keep the idea of a thousand where it makes sense to, though it may be easier to view this element pictorally as some sort of stake being forced into the top something when this element is seen above something else.",
-    "components": []
+    "description": "As an element, keep the idea of a thousand where it makes sense to, though it may be easier to view this element pictorally as some sort of 'stake' being forced into the top something when this element is seen above something else.",
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-025",
@@ -205,7 +230,8 @@
     "name": "Middle",
     "order": 25,
     "description": "This form carries the same meaning of 'middle' when used as an element.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-026",
@@ -213,7 +239,8 @@
     "name": "Small",
     "order": 26,
     "description": "The element keeps the same meaning and commonly appears above or below other elements. When appearing at the top of a kanji, the outer drops instead hook inwards. We will continue to encounter elements whose shape change depending on the kanji.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-027",
@@ -221,7 +248,8 @@
     "name": "Few",
     "order": 27,
     "description": "This form also appears as an element, and again takes on the meaning of 'a few' of something.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-028",
@@ -229,7 +257,8 @@
     "name": "Magic Wand",
     "order": 28,
     "description": "A pole with a drop coming off it must be a magic wand. You can almost see the magic sparkles coming right off it.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-029",
@@ -237,7 +266,8 @@
     "name": "Stop",
     "order": 29,
     "description": "This kanji originally took the form of a footprint, though it has become heavily abstracted with time. As an element, extend the idea of 'stop' to something which has 'stopped dead in its tracks'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-030",
@@ -245,7 +275,8 @@
     "name": "Correct",
     "order": 30,
     "description": "Keep the idea of correctness when using this element.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-031",
@@ -253,7 +284,8 @@
     "name": "Oneself",
     "order": 32,
     "description": "We will meet many elements associated with people, so it might be better to consider this element as 'nose'. We will meet the full kanji for nose where this element appears, 鼻, much later.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-032",
@@ -261,7 +293,8 @@
     "name": "Mother",
     "order": 33,
     "description": "As an element, this form retains the idea of motherhood.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-033",
@@ -269,7 +302,8 @@
     "name": "Lie Down",
     "order": 31,
     "description": "A drop and a horizontal stroke creates the image of someone lying down in a bed with one leg slipping down off the side.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-034",
@@ -277,7 +311,8 @@
     "name": "Each",
     "order": 34,
     "description": "As an element, this form takes the meaning of 'each' or 'every'. Note how the two 'drops' inside the 'mother' component are combined together into a single stroke.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-035",
@@ -285,7 +320,8 @@
     "name": "Father",
     "order": 35,
     "description": "As with mother, this element represents the idea of fatherhood.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-036",
@@ -293,7 +329,8 @@
     "name": "Pot Lid",
     "order": 36,
     "description": "The shape of a pot lid should be quite easy to make out here, see the handle represented by the first stroke? Occasionally, it might also be easier to think of this element as a 'top hat'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-037",
@@ -301,7 +338,8 @@
     "name": "Mingle",
     "order": 37,
     "description": "The element here should also conjur up the idea of people mingling about.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-038",
@@ -309,7 +347,8 @@
     "name": "Person",
     "order": 38,
     "description": "Be careful when using this element. It might be a good idea to ascribe this to a single, specific person rather than a general idea as there are many elements associated with people.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-039",
@@ -317,7 +356,8 @@
     "name": "Water",
     "order": 39,
     "description": "The element for water is another one of those shape shifting elements. It is often seen on the left-hand side where it is reduced to just three strokes.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-040",
@@ -325,7 +365,8 @@
     "name": "Ice",
     "order": 40,
     "description": "As with 'water', the element for ice is also reduced down, but this time even further to just two strokes. As with water, it normally appears on the left-hand side of the kanji.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-041",
@@ -333,7 +374,8 @@
     "name": "Gully",
     "order": 41,
     "description": "Previously we discussed how the element for eight '八' could represent something split in two. Here we see a gully that has been eroded by running water and the mouth representing the water running through it.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-042",
@@ -341,7 +383,8 @@
     "name": "Guillotine",
     "order": 42,
     "description": "Here the person we encountered a few frames earlier has met an unfortunate demise, with their head about to be chopped off by a guillotine represented by the first two strokes.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-043",
@@ -349,7 +392,8 @@
     "name": "Fire",
     "order": 43,
     "description": "As an element, this form can take the meaning of 'fire', 'flames' or anything on fire. The element often appears either on the left-hand side or bottom of the kanji. However, when it appears at the bottom, it is often reduced to four 'drop'-like strokes.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-044",
@@ -357,7 +401,8 @@
     "name": "Heart",
     "order": 44,
     "description": "As an element, this form often appears in kanji related to thoughts and emotions and can take on the meaning of 'heart' or 'feeling'. When it appears on the left hand side, it is reduced to just three strokes. It may be worthwhile to attach a slightly different meaning to the form when it appears in its three stroke form, such as one's 'state of mind' to differentiate it from the four stroke variant 'heart'. This element can be tricky to create pneumonics with due to the relatively abstract nature of many of the kanji that it appears as part of. For this reason, make sure your pnemonics are especially strong and unusual.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-045",
@@ -365,7 +410,8 @@
     "name": "Bamboo",
     "order": 45,
     "description": "This element often appears at the top of the kanji, occupying the same position as the 'grass' element would. This is another example of an element that changes form slightly, often having the long stalks reduced to mere drops.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-046",
@@ -373,7 +419,8 @@
     "name": "Thread",
     "order": 46,
     "description": "This element is often used for kanji to do with textiles, fabrics and thin objects. However, this also extends to more abstract ideas of tying and joining things together. When this element appears on the left side, some of it's strokes are shortened in a similar way to tree and fire elements.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-047",
@@ -381,7 +428,8 @@
     "name": "Lineage",
     "order": 47,
     "description": "As an element, this form continues the theme of a 'lineage' or some sort of grouping. Unlike the related 'thread' element, this element doesn't normally appear on the left hand side.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-048",
@@ -389,7 +437,8 @@
     "name": "Altar",
     "order": 48,
     "description": "This element carries the meaning of 'altar'. It becomes heavily stylised when it appears on the left hand side of a kanji. It often appears in kanji associated with spirtuality, blessings and taboos.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-049",
@@ -397,7 +446,8 @@
     "name": "Cow",
     "order": 49,
     "description": "Another element that shape-shifts significantly. When this element appears on the left hand side, the second horizontal stroke because slightly diagonal and the order of the final two strokes switches. When this element appears at the top of the kanji, the second horizontal stroke once again forms the final stroke and the central vertical stroke does not pass all the way through it. As an element, keep the idea of 'cow' in mind.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-050",
@@ -405,7 +455,8 @@
     "name": "Bloody Knife",
     "order": 50,
     "description": "This element is a pictogram of a bloody knife, the two final strokes represent the blood running down the edge of the knife. This element acts as a rare standalone kanji which originally had the meaning of 'not' or 'must not'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-051",
@@ -413,7 +464,8 @@
     "name": "Insect",
     "order": 51,
     "description": "As an element, keep the idea strictly to that of 'insect'. We will see a different element used for 'snake' later.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-052",
@@ -421,7 +473,8 @@
     "name": "Wind",
     "order": 52,
     "description": "It is hard to draw a pictogram for the wind, so here we see the outline of something like a baloon or sail being blown out from the bottom. The form of the hooking tail changes slightly depending on the kanji.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-053",
@@ -429,7 +482,8 @@
     "name": "Boat",
     "order": 53,
     "description": "This form keeps the meaning of 'boat'. It is used for kanji associated with boats and navigation.",
-    "components": []
+    "components": [],
+    "group": "Travel"
   },
   {
     "id": "E-054",
@@ -437,7 +491,8 @@
     "name": "Saw",
     "order": 54,
     "description": "Our first tool-based element is a 'saw'. The form starts with 'lie down', then the handle is represented by a vertical stroke. Finally, two horizontal strokes represent the teeth of the saw.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-055",
@@ -445,7 +500,8 @@
     "name": "Shelf",
     "order": 55,
     "description": "Another tool-related element is the shelf. It is identical to 'eye' if not for the final stroke which is longer and forms the stable foundation for the shelf.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-056",
@@ -453,7 +509,8 @@
     "name": "Craft",
     "order": 56,
     "description": "However you choose to visualise this element, it maintains the meaning of 'craft'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-057",
@@ -461,7 +518,8 @@
     "name": "House",
     "order": 57,
     "description": "This element represnets the roof of a house but will stand in for the general meaning of 'house'. You can see the eaves at the sides and even the chimney poking out of the top.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-058",
@@ -469,7 +527,8 @@
     "name": "Hole",
     "order": 58,
     "description": "This combination of elements continues the meaning of a 'hole'. When this element appears at the top of the kanji, the final two strokes a morphed into the 'human legs' element we have seen in the kanji for Four.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-059",
@@ -477,7 +536,8 @@
     "name": "Earth",
     "order": 59,
     "description": "When using this form as an element, this form is associated with the 'earth', 'soil' and such things.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-060",
@@ -485,15 +545,17 @@
     "name": "Nail",
     "order": 60,
     "description": "As an element, when the idea of 'street' feels difficult to encorporate into a mnemonic, see this form instead as a nail., .",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-061",
     "character": "可",
-    "name": "Possible",
+    "name": "Backpack",
     "order": 61,
-    "description": "Use this form when something is possible (though perhaps unlikely).",
-    "components": []
+    "description": "As an element, we will instead consider this form as a 'backpack' with the long final stroke of 'nail' representing a strap to keep the backpack shut.",
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-062",
@@ -501,7 +563,8 @@
     "name": "Bow",
     "order": 62,
     "description": "As an element, this form keeps the meaning of a bow.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-063",
@@ -509,7 +572,8 @@
     "name": "Arrow",
     "order": 63,
     "description": "As with bow, keep this form's meaning as arrow when using as an element.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-064",
@@ -517,7 +581,8 @@
     "name": "Hook",
     "order": 64,
     "description": "This element's relation to the idea of 'hook' is pretty self explanatory.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-065",
@@ -525,7 +590,8 @@
     "name": "Straightaway",
     "order": 65,
     "description": "As an element, keep immediacy in mind, either doing something directly or straightaway.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-066",
@@ -533,7 +599,8 @@
     "name": "First Aid Box",
     "order": 66,
     "description": "Though this element could represent any box, try to think of a first aid box to aid in mnemonic creation.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-067",
@@ -541,7 +608,8 @@
     "name": "Sheaf",
     "order": 67,
     "description": "Let this element represent a sheaf: a bundle of flowers, wheat, herbs or some other produce held together with string.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-068",
@@ -549,7 +617,8 @@
     "name": "Spirit",
     "order": 68,
     "description": "This is an unusual element, made up of 'lie down', 'one' and one half of 'wind'. Imagine a spirit-like being lying down on a floating platform, held aloft by a gust of wind.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-069",
@@ -557,7 +626,8 @@
     "name": "Bound Up",
     "order": 69,
     "description": "Similar to sheaf, this element instead represent something tightly bound up or wrapped. This element either acts as enclosure, or appears at top of a kanji with a much shorter second stroke.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-070",
@@ -565,7 +635,8 @@
     "name": "Mosaic",
     "order": 70,
     "description": "This element brings the idea of something colourful to the physical embodiment of that being a 'mosaic'. The first three strokes are somewhat unique, followed by the familiar 'hook'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-071",
@@ -573,7 +644,8 @@
     "name": "Broom",
     "order": 71,
     "description": "The element for a broom here is missing the handle! Thankfully, the other end of the broom is depicted in this element.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-072",
@@ -581,7 +653,8 @@
     "name": "Spoon",
     "order": 72,
     "description": "This element represents a spoon. It is made up of a swooping drop moving from right to left and the 'hook' element we've seen before.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-073",
@@ -589,7 +662,8 @@
     "name": "Dish",
     "order": 73,
     "description": "Other than the dish itself, you may instead see it as a dish rack with spaces ready to put dishes in. Note the similarity to the the 'shelf' element.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-074",
@@ -597,7 +671,8 @@
     "name": "Measurement",
     "order": 74,
     "description": "As an element, if a height measurer doesn't work well for mnemonics, consider this element as a glue dispenser dispensing a drop of sticky glue.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-075",
@@ -605,7 +680,8 @@
     "name": "Somebody",
     "order": 75,
     "description": "As an element, the idea needs to relate directly to either somebody, or a person's physical body.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-076",
@@ -613,7 +689,8 @@
     "name": "Temple",
     "order": 76,
     "description": "As an element, keep to the idea of a 'temple'.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-077",
@@ -621,7 +698,8 @@
     "name": "Length",
     "order": 77,
     "description": "Somewhat similar to the 'element' for measurement, this element also relates to measuring a height or a length of something. Imagine someone laying a piece of fabric flat and ironing out the creases in order to measure its 'length'. You can even see the remaining crease yet to be ironed out shown by the third stroke.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-078",
@@ -629,7 +707,8 @@
     "name": "Brush",
     "order": 78,
     "description": "This unusual combination of strokes refers to a brush, especially one used for writing. Perhaps you can see the many bristles of the brush here represented by the main horizontal strokes in this element.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-079",
@@ -637,7 +716,8 @@
     "name": "Sword",
     "order": 79,
     "description": "As an element, the form continues the meaning of 'sword'. The element will often change to two vertical lines when it appears on the right-hand side of a kanji and ends up looking a tad more like a sword.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-080",
@@ -645,7 +725,8 @@
     "name": "Part",
     "order": 80,
     "description": "As an element, consider something being only a small 'part' of a larger whole.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-081",
@@ -653,7 +734,8 @@
     "name": "Computer",
     "order": 81,
     "description": "As an element, this form visually represents a desktop computer complete with a keyboard. It might be better to consider the physical representation of computer instead of using 'hometown'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-082",
@@ -661,7 +743,8 @@
     "name": "Heavy",
     "order": 82,
     "description": "As an element, if the idea of 'heavy' is too broad, you may want to consider a heavy item, such as a dumbbell or a heavy stack of items.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-083",
@@ -669,7 +752,8 @@
     "name": "Beforehand",
     "order": 83,
     "description": "As an element, focus on the idea of something happening 'beforehand'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-084",
@@ -677,7 +761,8 @@
     "name": "Horn",
     "order": 84,
     "description": "This kanji originally represented a 'horn' from an animal and came to refer to the 'corner' or 'angle' produced by the horn. As an element, use the idea specifically of a horn removed from an animal.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-085",
@@ -685,7 +770,8 @@
     "name": "Bone",
     "order": 85,
     "description": "This element represents a bone and is made up of 'one' and 'evening'. We've already seen how 'moon' is often a stand in for 'flesh' or 'body part'. Now the 'evening' is representing the last pieces of flesh hanging from a single bone.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-086",
@@ -693,7 +779,8 @@
     "name": "Death",
     "order": 86,
     "description": "As an element, keep this kanji related to the moment of death, rather than simply a deceased ancestor.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-087",
@@ -701,7 +788,8 @@
     "name": "Candlestick",
     "order": 87,
     "description": "This somewhat uncommon element is comprised of a 'small moon', although its form looks similar to a lit candle. Use this visual when creating mnemonics.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-088",
@@ -709,7 +797,8 @@
     "name": "Human Legs",
     "order": 88,
     "description": "This is the formal introduction of the 'human legs' element we have seen briefly before. You'll often see this element at the bottom of the kanji or suspended from another element",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-089",
@@ -717,7 +806,8 @@
     "name": "See",
     "order": 89,
     "description": "As an element, this form retains the meaning of 'seeing' something.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-090",
@@ -725,7 +815,8 @@
     "name": "Light",
     "order": 90,
     "description": "As an element, continue with the theme of 'light' and 'light rays'",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-091",
@@ -733,7 +824,8 @@
     "name": "Origin",
     "order": 91,
     "description": "This form also recurrs as an element and will take the meaning of something's 'origin' or 'beginning'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-092",
@@ -741,7 +833,8 @@
     "name": "Teenager",
     "order": 92,
     "description": "Another form with human legs that recurrs. This time, use the more specific term of a 'teenager' when this form is used as an element..",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-093",
@@ -749,7 +842,8 @@
     "name": "Stand Up",
     "order": 93,
     "description": "As an element, keep the idea of 'stand up' for the meaning of this form.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-094",
@@ -757,7 +851,8 @@
     "name": "Sound",
     "order": 94,
     "description": "This element will carry the same meaning of 'sound'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-095",
@@ -765,7 +860,8 @@
     "name": "Walking Legs",
     "order": 95,
     "description": "After standing up, the legs now start to go for a walk. This element carries the visual of 'walking legs'.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-096",
@@ -773,7 +869,8 @@
     "name": "Each",
     "order": 96,
     "description": "As an element, concentrate on uniqueness or 'each'ness.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-097",
@@ -781,7 +878,8 @@
     "name": "Animal Legs",
     "order": 97,
     "description": "This element is very similar to the 'eight' element we have encountered before. The main difference is that the size of the strokes are reduced and appear as a pair of 'animal legs' This form has already appeared as part of the 'shellfish' element.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-098",
@@ -789,7 +887,8 @@
     "name": "Together",
     "order": 98,
     "description": "This element carries the meaning of doing something 'together'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-099",
@@ -797,7 +896,8 @@
     "name": "Truth",
     "order": 99,
     "description": "This recurring element also carries the meaning of 'truth'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-100",
@@ -805,7 +905,8 @@
     "name": "Devil Horns",
     "order": 100,
     "description": "When the short 'animal legs' appear at the top of the kanji and are angled inwards, they resemble little devil horns.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-101",
@@ -813,7 +914,8 @@
     "name": "Neck",
     "order": 101,
     "description": "This element continues to carry the meaning of 'neck'.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-102",
@@ -821,7 +923,8 @@
     "name": "Sprinkler",
     "order": 102,
     "description": "A sprinkler here is represnted by a rod with sprinkles of water flying off it in all directions. Occasionally, the rod itself will be absent, leaving behind just the sprinkles. Especially when it is in this form, we can consider this as 'sparkles' as well, such as sparkling beads of water.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-103",
@@ -829,7 +932,8 @@
     "name": "Finger",
     "order": 103,
     "description": "As an element, this form can either take the usual form, or shapeshifts when it is in the left-hand position. When it takes its regular form, use 'hand', but when it takes its abreviated shape-shifted form, reduce its meaning to a 'finger'.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-104",
@@ -837,7 +941,8 @@
     "name": "Elbow",
     "order": 104,
     "description": "The sharp angle in this element invokes the idea of an 'elbow'.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-105",
@@ -845,7 +950,8 @@
     "name": "Pedestal",
     "order": 105,
     "description": "As an element, keep the idea of a 'pedestal'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-106",
@@ -853,7 +959,8 @@
     "name": "Public",
     "order": 106,
     "description": "As an element, imagine something that is open to the 'public'.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-107",
@@ -861,7 +968,8 @@
     "name": "Shoulder",
     "order": 107,
     "description": "Going further up the arm, the 'elbow' below a vertical line here is referring to the 'upper arm' and 'shoulder'.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-108",
@@ -869,7 +977,8 @@
     "name": "Gone",
     "order": 108,
     "description": "As an element, we will think of something that used to be with us, but is now 'gone'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-109",
@@ -877,7 +986,8 @@
     "name": "Infant",
     "order": 109,
     "description": "The element here refers to an 'infant' young enough to be carried on someone's shoulders. ",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-110",
@@ -885,7 +995,8 @@
     "name": "Two Hands",
     "order": 110,
     "description": "This element represnts 'two hands'. Compare with the frame for 共 Together which showed 'two hands' raising something up, though the forms are different.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-111",
@@ -893,7 +1004,8 @@
     "name": "Possess",
     "order": 111,
     "description": "These two strokes represent a hand holding an object. Which stroke is the hand and which stroke is object, I'll leave up you.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-112",
@@ -901,7 +1013,8 @@
     "name": "Extend",
     "order": 112,
     "description": "This element represents a person stretching and 'extending' their limbs in order to reach for something.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-113",
@@ -909,7 +1022,8 @@
     "name": "Foot",
     "order": 113,
     "description": "As an element, this form continues its meaning of a 'foot'.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-114",
@@ -917,7 +1031,8 @@
     "name": "Ear",
     "order": 114,
     "description": "As an element, continue to use 'ear'.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-115",
@@ -925,7 +1040,8 @@
     "name": "Tongue",
     "order": 115,
     "description": "As an element, this form continues with the meaning of 'tongue'.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-116",
@@ -933,7 +1049,8 @@
     "name": "Beans",
     "order": 116,
     "description": "As an element, continue with 'beans' as the meaning of this form.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-117",
@@ -941,7 +1058,8 @@
     "name": "Teepee",
     "order": 117,
     "description": "This unusual element which appears at the top of kanji has the appearance of a 'teepee', a cone-shaped tent like structure associated with certain indigenous peoples of the Americas.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-118",
@@ -949,7 +1067,8 @@
     "name": "Shape",
     "order": 118,
     "description": "These three drops written from right to left have come to mean 'shape'. Imagine the wrinkles in a fabric or the waves in a person's hair.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-119",
@@ -957,7 +1076,8 @@
     "name": "Cliff",
     "order": 119,
     "description": "Be careful with this element. Make sure you ascribe the meaning to a sheer 'cliff' or 'cliff-face' and not to any sort of cave or cavern you might find in the cliffs.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-120",
@@ -965,7 +1085,8 @@
     "name": "Holding Hands",
     "order": 120,
     "description": "This element shows two hands holding one another and will use the meaning of 'holding hands'. Alternatively, a very popular interpretation is that this represents a 'crotch' which can also lead to some amusing and memorable mnemonics.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-121",
@@ -973,7 +1094,8 @@
     "name": "Jail",
     "order": 121,
     "description": "As an element, we will instead use this form's appearance as prison bars as the foundation of the element's keyword, 'jail'.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-122",
@@ -981,7 +1103,8 @@
     "name": "Gentleman",
     "order": 122,
     "description": "When using this element, keep to the meaning of 'gentleman'. This should prevent you from getting it mixed up with the similarly written form of 'soil'.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-123",
@@ -989,7 +1112,8 @@
     "name": "Woman",
     "order": 123,
     "description": "As an element, continue to use the meaning of a 'woman' here. You may want to pick a particular woman in your stories.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-124",
@@ -997,7 +1121,8 @@
     "name": "Child",
     "order": 124,
     "description": "As an element, continue to use 'child' or perhaps 'childhood' in your stories.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-125",
@@ -1005,7 +1130,8 @@
     "name": "Big",
     "order": 125,
     "description": "As an element, keep in mind the idea of 'bigness' or perhaps a 'giant'.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-126",
@@ -1013,7 +1139,8 @@
     "name": "Animal",
     "order": 126,
     "description": "As an element, this form may continue with the theme of 'dogs', especially when it is written in its original form. When it occupies the left-hand side of a kanji, the form shape-shifts and may take the more general sense of 'animal'.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-127",
@@ -1021,7 +1148,8 @@
     "name": "Mending",
     "order": 127,
     "description": "We saw these strokes previous in the kanji and element for 'foot'. Here we see a slightly altered version of the kanji for 'correct' (正). Note that the final two strokes differ as if the kanji is in the process of being mended.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-128",
@@ -1029,7 +1157,8 @@
     "name": "Head",
     "order": 128,
     "description": "We have finally learned enough elements to make learning the element for 'head' worthwhile. You might notice a resemblence to 'neck', only the 'devil horns' have migrated to the bottom of the kanji and have become 'animal legs' instead. Imagine a 'ceiling' so low you might bang your Head on it, so to shorten yourself, you replace your legs with 'animal legs'.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-129",
@@ -1037,7 +1166,8 @@
     "name": "Grass",
     "order": 129,
     "description": "We start our journey into the world of plants and nature with the simple 'grass' element. See the sprouts of grass coming out of the horizontal ground? This element often appears at the top of kanji.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-130",
@@ -1045,7 +1175,8 @@
     "name": "Long Ago",
     "order": 130,
     "description": "As an element, keep to the theme of the kanji itself, focusing on stories that happened 'long ago'.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-131",
@@ -1053,7 +1184,8 @@
     "name": "Grow Up",
     "order": 131,
     "description": "This element represents a small sprout of plant life that is 'growing up'.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-132",
@@ -1061,7 +1193,8 @@
     "name": "Blue",
     "order": 132,
     "description": "As an element, continue to use the theme of 'blue'.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-133",
@@ -1069,7 +1202,8 @@
     "name": "Life",
     "order": 133,
     "description": "As an element, we will continue to use the idea of 'life'.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-134",
@@ -1077,7 +1211,8 @@
     "name": "Thatching",
     "order": 134,
     "description": "This is 'grow up' but with another vertical stroke. Alternatively, you can think lots of 'grass' that has been packed in one on top of the other to create a 'thatching'..",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-135",
@@ -1085,7 +1220,8 @@
     "name": "Bonsai",
     "order": 135,
     "description": "Let the element for 'bonsai' be represented by three horizontal lines and two sweeping downward lines. This element does not bare any use to the word for bonsai in Japanese, but will serve as a useful visual mnemonic.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-136",
@@ -1093,7 +1229,8 @@
     "name": "Wheat",
     "order": 136,
     "description": "We have already me the kanji for wheat (麦), but we will ascribe the meaning of 'wheat' to this element too.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-137",
@@ -1101,7 +1238,8 @@
     "name": "Dipper",
     "order": 137,
     "description": "This element is a very styalised pictogram of a ladel-shaped dipper. The naming of this element references the 'Big Dipper', also known as the 'Plough', a collection of stars in the constellation Ursa Major.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-138",
@@ -1109,7 +1247,8 @@
     "name": "Sprout",
     "order": 138,
     "description": "As an element, we will consider the original pictographical form of a 'sprout'ing plant.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-139",
@@ -1117,7 +1256,8 @@
     "name": "Push Through",
     "order": 139,
     "description": "As an element, since we already have an element associated with words and speaking, we will instead use the idea of 'push through' or 'strike through' indicated by this form's final vertical stroke.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-140",
@@ -1125,7 +1265,8 @@
     "name": "Rice",
     "order": 140,
     "description": "As an element, we will continue to use the theme of 'rice'.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-141",
@@ -1133,7 +1274,8 @@
     "name": "Not Yet",
     "order": 141,
     "description": "As an element, continue to consider things that have 'not yet' had a chance to happen.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-142",
@@ -1141,7 +1283,8 @@
     "name": "Bucket",
     "order": 142,
     "description": "This form's relation to a 'bucket' should be quite self apparent.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-143",
@@ -1149,7 +1292,8 @@
     "name": "Mop",
     "order": 143,
     "description": "The mop goes hand in hand with the bucket. Notice this form's relation with both 'rake' and 'brush' elements, but don't get them mixed up in your mind.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-144",
@@ -1157,7 +1301,8 @@
     "name": "Half",
     "order": 144,
     "description": "As an element, we will continue to use 'half'. When this element is positioned at the top of the kanji, another the vertical stroke bends to the left and an extra stroke is added bending to the right. You make consider this form to mean 'quarter' to help differentiate the forms.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-145",
@@ -1165,7 +1310,8 @@
     "name": "East",
     "order": 145,
     "description": "As an element, you may want to expand the meaning of 'east' to encompass 'the east' in general.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-146",
@@ -1173,7 +1319,8 @@
     "name": "Droop",
     "order": 146,
     "description": "As an element, this form may change slightly but will keep the general top strokes and the meaning of 'droop'.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-147",
@@ -1181,7 +1328,8 @@
     "name": "Lose",
     "order": 147,
     "description": "As an element, relate this form to the idea of losing something physical, not losing in a sport or game.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-148",
@@ -1189,7 +1337,8 @@
     "name": "Apple",
     "order": 148,
     "description": "As an elment, once again it might be easier to think of something that is red, such as an 'apple'. When this form appears on top, it is often abbreviated by removing the first horizontal stroke.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-149",
@@ -1197,7 +1346,8 @@
     "name": "Feathers",
     "order": 149,
     "description": "Continute to use the theme of 'feathers' for this element.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-150",
@@ -1205,7 +1355,8 @@
     "name": "Turkey",
     "order": 150,
     "description": "Next we find where the feathers came from, a 'turkey'. ",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-151",
@@ -1213,7 +1364,8 @@
     "name": "Flute",
     "order": 151,
     "description": "You may look at this element and wonder how it relates to a 'flute'. The Komuso or 'monks of emptiness' were a class of monks known for playing the fute with a basket hat on their head. The flute they played is called a 'shakuhachi (尺八)' which is the inspiration for this element's given name. Originally, this form was used as an imperial measurement of length.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-152",
@@ -1221,7 +1373,8 @@
     "name": "Horse",
     "order": 152,
     "description": "As an element, continue to consider the form as a 'horse'.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-153",
@@ -1229,7 +1382,8 @@
     "name": "Animal Tracks",
     "order": 153,
     "description": "This is the animal equivalent to the human footprints we've seen before. The form is made up of a 'drop' over 'rice'.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-154",
@@ -1237,7 +1391,8 @@
     "name": "Bird",
     "order": 154,
     "description": "As an element, continue to use a 'bird'.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-155",
@@ -1245,7 +1400,8 @@
     "name": "Fish",
     "order": 155,
     "description": "As an element, continue to use 'fish'.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-156",
@@ -1253,7 +1409,8 @@
     "name": "Pig",
     "order": 156,
     "description": "For this unique collection of strokes, we will asign the meaning of 'pig'. Its original form is a pictogram of a pig on its side.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-157",
@@ -1261,7 +1418,8 @@
     "name": "Piggy Bank",
     "order": 157,
     "description": "The bottom of this element is a abbreviated form of the 'pig' element. Combining with a 'day', we get a 'piggy bank'. Imagine someone saving up each 'day' in their 'piggy bank' so that they can one day buy an actual 'pig'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-158",
@@ -1269,7 +1427,8 @@
     "name": "Scorpion",
     "order": 158,
     "description": "The distinctive first stroke of this element looks like the stinger of a 'scorpion' leading to the name we will use for this element.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-159",
@@ -1277,7 +1436,8 @@
     "name": "Snake",
     "order": 159,
     "description": "This backwards S-shaped element will take on the meaning of a 'snake'.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-160",
@@ -1285,7 +1445,8 @@
     "name": "Sheep",
     "order": 160,
     "description": "As an element, this form continues with the image of 'sheep' or perhaps a 'horned ram'. As with the 'cow' element, the appearance of this form changes subtly when placed at the top of the kanji by having the final vertical stroke not pass through the lowest horizontal stroke.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-161",
@@ -1293,7 +1454,8 @@
     "name": "Rabbit",
     "order": 161,
     "description": "The next animal in our list is a rabbit. This form takes the form of 'bound up' to represent the rabbit's floppy ear along, a sideways 'sun' for its eyes and a pair of springly legs.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-162",
@@ -1301,7 +1463,8 @@
     "name": "Pelt",
     "order": 162,
     "description": "This form continues its meaning of 'pelt'.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-163",
@@ -1309,7 +1472,8 @@
     "name": "Scarecrow",
     "order": 163,
     "description": "This is an interesting arrangement of strokes including the 'grass' element and a sideways sun. We will give it the meaning of 'scarecrow' for our mnemonics.",
-    "components": []
+    "components": [],
+    "group": "Plants"
   },
   {
     "id": "E-164",
@@ -1317,7 +1481,8 @@
     "name": "Birdhouse",
     "order": 164,
     "description": "As stated earlier, this element will take on the meaning of a 'birdhouse' and will often drop the two strokes that make up 'holding hands'.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-165",
@@ -1325,7 +1490,8 @@
     "name": "Someone",
     "order": 165,
     "description": "As an element, we will use the idea as a humble 'someone'. They are not particularly special or well-to-do. Feel free to give them a personal name if you wish or relate it to someone you know. The 'sun' part of this element may be replaced with another form.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-166",
@@ -1333,7 +1499,8 @@
     "name": "Taskmaster",
     "order": 166,
     "description": "The next person we encounter is a strict 'taskmaster'. If it helps, imagine the first stroke as the taskmaster's whip, ready to whip the workers into shape. Once again, feel free to personalise this element with harsh taskmaster you may or may not know of.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-167",
@@ -1341,7 +1508,8 @@
     "name": "Request",
     "order": 167,
     "description": "As an element, we will continue to use the idea of 'request'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-168",
@@ -1349,7 +1517,8 @@
     "name": "Porter",
     "order": 168,
     "description": "The Porter here is a quite an important figure. He is of course the 'gentleman' we have met before, and has the importnat job of carrying the very import 'drop' on his head. ",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-169",
@@ -1357,7 +1526,8 @@
     "name": "Genius",
     "order": 169,
     "description": "As an element, think of a person who might well fit the role of a 'genius'.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-170",
@@ -1365,7 +1535,8 @@
     "name": "Surname",
     "order": 170,
     "description": "There is some dispute as to what this arrangement of strokes is trying to represent. It could be a person bowing, or a person holding a tool, a decorated clan stick or something elese. Whichever interpretation you give it, this form will keep the meaning  of 'surname'. ",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-171",
@@ -1373,7 +1544,8 @@
     "name": "Crown",
     "order": 171,
     "description": "This element represents a 'crown' and the great political power that comes with it. You may recognise it as an abbreviated form of both 'house' and 'birdhouse' without the decoration on top. Just don't mix it up with those similar looking elements.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-172",
@@ -1381,7 +1553,8 @@
     "name": "King",
     "order": 172,
     "description": "As an element, this form will retain the meaning of 'king' and will occasionally also carry the meaning of 'ball' as well.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-173",
@@ -1389,7 +1562,8 @@
     "name": "Main",
     "order": 173,
     "description": "For this element, you may think of either the 'main' part of something, or the personification of a 'master' over something.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-174",
@@ -1397,7 +1571,8 @@
     "name": "Pinnacle",
     "order": 174,
     "description": "This element represents the idea of reaching the 'pinnacle'. You can think of it as a lofty skyscraper or an ivory tower. Basically if you can make it here, you've really made it. This element will always appear on the left-hand side of the kanji.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-175",
@@ -1405,7 +1580,8 @@
     "name": "Heaven",
     "order": 175,
     "description": "As an element, we will continue the theme of 'heaven' for this form..",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-176",
@@ -1413,7 +1589,8 @@
     "name": "Pent In",
     "order": 176,
     "description": "This element represents a pen and the idea of being 'pent in' on all sides. We have already seen how some elements partially surround others, but this one encloses elements completely.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-177",
@@ -1421,7 +1598,8 @@
     "name": "Cave",
     "order": 177,
     "description": "The element for 'cave' shares a striking similarity with the element for 'cliff' only with an extra stroke at the top. As previously warned, keep the two elements as separate as possible in your mind.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-178",
@@ -1429,7 +1607,8 @@
     "name": "Lantern",
     "order": 178,
     "description": "As an element, this form will take the meaning of 'lantern' and will often forgo the two 'holding hands'. See the 'lantern'-like object hanging from the ceiling of the 'cave'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-179",
@@ -1437,7 +1616,8 @@
     "name": "Car",
     "order": 179,
     "description": "As an element, this form is used for kanji associated with 'cars' and 'vehicles'.",
-    "components": []
+    "components": [],
+    "group": "Travel"
   },
   {
     "id": "E-180",
@@ -1445,7 +1625,8 @@
     "name": "Ditch",
     "order": 180,
     "description": "Two holding hands holding some soil appears to be a pictogram of someone digging at the earth with the bare hands creating a ditch.",
-    "components": []
+    "components": [],
+    "group": "Travel"
   },
   {
     "id": "E-181",
@@ -1453,7 +1634,8 @@
     "name": "Enter",
     "order": 181,
     "description": "As an element, think of the act of 'entering' something rather than a physical entrance.",
-    "components": []
+    "components": [],
+    "group": "Travel"
   },
   {
     "id": "E-182",
@@ -1461,7 +1643,8 @@
     "name": "Exit",
     "order": 182,
     "description": "As with 'enter', you should think of the act of exiting when using this form as an element. If you must, think of an emergency exit, but don't get it mixed up with elements for 'door' or 'gates' that we will meet shortly.",
-    "components": []
+    "components": [],
+    "group": "Travel"
   },
   {
     "id": "E-183",
@@ -1469,7 +1652,8 @@
     "name": "Gate",
     "order": 183,
     "description": "As an element, continue to use 'gates'. If you wish, you can specifically use the idea of the 'pearly gates' to heaven to make the mnemonics less generic.",
-    "components": []
+    "components": [],
+    "group": "Travel"
   },
   {
     "id": "E-184",
@@ -1477,7 +1661,8 @@
     "name": "Gatekeeper",
     "order": 184,
     "description": "We have met the 'gates' and here we have a 'gatekeeper'. The gatekeeper has the body of 'heaven' and two 'devil horns' and acts as the final arbiter deciding whether you can join them in heaven or be sent to hell. You may want to extend this element to the general idea of gatekeeping.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-185",
@@ -1485,7 +1670,8 @@
     "name": "Road",
     "order": 185,
     "description": "This element represents a 'road'. Unlike most enclosures, this form is written after the element it encloses. ",
-    "components": []
+    "components": [],
+    "group": "Travel"
   },
   {
     "id": "E-186",
@@ -1493,7 +1679,8 @@
     "name": "Bundle",
     "order": 186,
     "description": "This element represents a sack tied up at both ends and carries the meaning of a 'bundle'. If you look at the elements, it is made up of a 'tree' and a 'mouth'..",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-187",
@@ -1501,7 +1688,8 @@
     "name": "Stretcher",
     "order": 187,
     "description": "Similar to the 'road' element, this form is written second and partially encloses another element. Imagine a person holding one end of a 'stretcher' as shown by the long final stroke.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-188",
@@ -1509,7 +1697,8 @@
     "name": "Direction",
     "order": 188,
     "description": "As an element, we will continue to use the idea of 'direction'. You may want to think of someone who points us in the right direction, or a pointing compass.",
-    "components": []
+    "components": [],
+    "group": "Travel"
   },
   {
     "id": "E-189",
@@ -1517,7 +1706,8 @@
     "name": "Banner",
     "order": 189,
     "description": "This element is made up of 'direction' and 'lie down', but together take on the seemingly unrelated idea of a 'banner'. Do not confuse this element with a 'flag' which we will meet shortly.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-190",
@@ -1525,7 +1715,8 @@
     "name": "Rag",
     "order": 190,
     "description": "These four strokes make up a 'rag'. On occasion, the second stroke will appear without its hook.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-191",
@@ -1533,7 +1724,8 @@
     "name": "Laundry Basket",
     "order": 191,
     "description": "This form is a pictograph of a basket sitting on a stand. To make the basket a bit more unique, we will instead consider a 'laundry basket'.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-192",
@@ -1541,7 +1733,8 @@
     "name": "Hood",
     "order": 192,
     "description": "This 'hood' encloses other elements, though it can also appear beside other elements too. Occasionally, the first stroke will be bent instead of straight as it does in 'moon' (月).",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-193",
@@ -1549,7 +1742,8 @@
     "name": "High",
     "order": 193,
     "description": "As an element, we will continue to consider something 'high'. You may want to use the idea of a skyscraper or another tall structure.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-194",
@@ -1557,7 +1751,8 @@
     "name": "Inside",
     "order": 194,
     "description": "As an element, continue to use 'inside'",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-195",
@@ -1565,7 +1760,8 @@
     "name": "Meat",
     "order": 195,
     "description": "As an element, continue to use 'meat'. This element is related to the element for 'moon' (月) which we have seen can also mean 'flesh' and 'body part'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-196",
@@ -1573,7 +1769,8 @@
     "name": "Muzzle",
     "order": 197,
     "description": "An authoratarian state will put a 'muzzle' over the 'mouths' of those who try to 'stand up' for themselves. This element will refer to the 'muzzles' warn by these people.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-197",
@@ -1581,7 +1778,8 @@
     "name": "Flag",
     "order": 198,
     "description": "Here is the element for 'flag' that was eluded to earlier. Though the etymology of this form is not in fact a flag, it's modern form is immediately recognisable as a rectangular shaped piece of cloth on a stick.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-198",
@@ -1589,7 +1787,8 @@
     "name": "Axe",
     "order": 199,
     "description": "This element is a pictogram of an 'axe' with the first two strokes representing the axe's blade.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-199",
@@ -1597,7 +1796,8 @@
     "name": "Door",
     "order": 200,
     "description": "The difference between the element for 'door' and the previously encountered 'flag' element is a single stroke. As with other similar elements like 'crown' and 'house' or 'cliff' and 'cave', keep the two ideas separate in your mind.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-200",
@@ -1605,7 +1805,8 @@
     "name": "Clothes Hanger",
     "order": 201,
     "description": "We have seen this single stroke here and there as part of other elements such as in 'sword' (刀) and 'power' (力). We will occasionally see this single stroke appear as an element, which we give the keyword 'coat hanger' here.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-201",
@@ -1613,7 +1814,8 @@
     "name": "Clothes Line",
     "order": 202,
     "description": "As an element, we can continue to use the concept of 'dry' or 'drying' or the previously mentioned 'clothes line'.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-202",
@@ -1621,7 +1823,8 @@
     "name": "Towel",
     "order": 203,
     "description": "This element also represents a piece of cloth hanging on a pole. To differentiate it from the previous element, we will give this element the keyword of 'towel'.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-203",
@@ -1629,7 +1832,8 @@
     "name": "Spear",
     "order": 204,
     "description": "This element appears similar to the abbreviated form of the 'sword' element, however this form's second stroke is curved instead of going straight down. As an element, we will consider this form as a 'spear'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-204",
@@ -1637,7 +1841,8 @@
     "name": "Long",
     "order": 206,
     "description": "As an element, we will continue to use the idea of 'long'. The form changes when this character appears on the left-hand side, with the bottom part taking on the appearance of 'shoulder'. This perhaps better exemplifies the earlier image of a person with long shoulder-length hair.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-205",
@@ -1645,7 +1850,8 @@
     "name": "Slingshot",
     "order": 207,
     "description": "We will give these two abstract strokes the idea of a 'slingshot'. The direction of the first stroke can change directions depending on kanji.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-206",
@@ -1653,7 +1859,8 @@
     "name": "Net",
     "order": 208,
     "description": "This element, which often appears at the top of a kanji, represents a latticed 'net'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-207",
@@ -1661,7 +1868,8 @@
     "name": "Scarf",
     "order": 209,
     "description": "This collection of strokes represnts a 'scarf'. It's a 'rag' that keeps 'dirt' from getting in your 'mouth'.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-208",
@@ -1669,7 +1877,8 @@
     "name": "Cloud",
     "order": 210,
     "description": "An elbow under a ceiling will represent a highly styalised pictogram of a 'cloud'.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-209",
@@ -1677,7 +1886,8 @@
     "name": "Weather",
     "order": 211,
     "description": "As an element, we will extend our vision to 'weather' as well as 'rain'. When this form acts as an element, the form becomes compressed and occupies the position at the top of the kanji, with the 'hood' morphing into a 'crown'.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-210",
@@ -1685,7 +1895,8 @@
     "name": "Cliffhanger",
     "order": 212,
     "description": "This element appears to show someone hanging precarious at the edge of a cliff and will be given the keyword 'cliffhanger' or 'on the edge of a cliff'. You should be familiar with some of the strokes of the internal element from 'long' (長).",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-211",
@@ -1693,7 +1904,8 @@
     "name": "Umbrella",
     "order": 213,
     "description": "This element is related to the 'person' element (人). To help differentiate it from 'person' we will give it the unique keyword of 'umbrella'. This form often appears at the top of the kanji and above other elements as if providing shelter.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-212",
@@ -1701,7 +1913,8 @@
     "name": "Fit",
     "order": 214,
     "description": "As an element, continue with the idea of 'fit' and 'fitting in'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-213",
@@ -1709,7 +1922,8 @@
     "name": "Clock",
     "order": 215,
     "description": "When used as an element, this form will take the less abstract keyword of a 'clock'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-214",
@@ -1717,7 +1931,8 @@
     "name": "Metal",
     "order": 216,
     "description": "As an element, much as how the kanji for Rain could be generalised into 'weather', this form will be generalised to cover 'metals' in general.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-215",
@@ -1725,7 +1940,8 @@
     "name": "Silver",
     "order": 217,
     "description": "This element has a similar form to 'long' (長) and will be given the keyword 'silver'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-216",
@@ -1733,7 +1949,8 @@
     "name": "Eat",
     "order": 218,
     "description": "As an element, we will continue to use 'eat'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-217",
@@ -1741,7 +1958,8 @@
     "name": "Anvil",
     "order": 219,
     "description": "As an element, continue with the idea of 'bending' something and cement this idea with the physical picture of an 'anvil'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-218",
@@ -1749,7 +1967,8 @@
     "name": "Circumference",
     "order": 220,
     "description": "This form will continue to use 'circumference'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-219",
@@ -1757,7 +1976,8 @@
     "name": "Screwdriver",
     "order": 221,
     "description": "To make this element seem less abstract, we will use the idea of a physical 'screwdriver' that can be readily utilised, when considering this form as an element.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-220",
@@ -1765,7 +1985,8 @@
     "name": "Seal",
     "order": 222,
     "description": "Will give this form the keyword 'seal' referring to the act of sealing something. Perhaps it resembles the lid of a jar, an ancient magical seal never to be broken.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-221",
@@ -1773,7 +1994,8 @@
     "name": "Sickness",
     "order": 223,
     "description": "If you stay all night in an 'icy cave', you're bound to catch some sort of 'sickness'. This element will be primarily be used for kanji associated with sickness and disease.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-222",
@@ -1781,7 +2003,8 @@
     "name": "Beggar",
     "order": 224,
     "description": "As an element, we will focus on the idea of lacking something and consider a 'beggar'.",
-    "components": []
+    "components": [],
+    "group": "People"
   },
   {
     "id": "E-223",
@@ -1789,7 +2012,8 @@
     "name": "Hammer",
     "order": 225,
     "description": "This element appears to represent the head of a 'hammer', one side for hitting and one side for prizing things away represented by the 'drop'. In cases where the 'drop' is absent you may think of it as a 'double-sided hammer' if this helps.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-224",
@@ -1797,7 +2021,8 @@
     "name": "Valley",
     "order": 226,
     "description": "As an element, continue with the visual of a valley.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-225",
@@ -1805,7 +2030,8 @@
     "name": "River",
     "order": 227,
     "description": "As an element, continue to use the visual of a 'river'.",
-    "components": []
+    "components": [],
+    "group": "Nature"
   },
   {
     "id": "E-226",
@@ -1813,7 +2039,8 @@
     "name": "Angel",
     "order": 228,
     "description": "This element appears to be an altered form of 'high' (高). We will give this rare element the keyword 'angel', a being from up 'high'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-227",
@@ -1821,7 +2048,8 @@
     "name": "Bottle",
     "order": 229,
     "description": "Here we have a pictogram of an old 'bottle' complete with a lid. The line inside the bottle indicates some of the liquid still inside.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-228",
@@ -1829,7 +2057,8 @@
     "name": "Flat",
     "order": 230,
     "description": "As an element, continue with the idea of 'flat'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-229",
@@ -1837,7 +2066,8 @@
     "name": "Morning",
     "order": 231,
     "description": "A 'ten' on top of the element for 'early' indicates the period of time before 'ten' o'clock, otherwise known as the 'morning'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-230",
@@ -1845,7 +2075,8 @@
     "name": "Capital",
     "order": 232,
     "description": "As an element, continue with 'capital'.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-231",
@@ -1853,7 +2084,8 @@
     "name": "Market",
     "order": 233,
     "description": "As an element, we will continue with 'market'. Think of a busy marketplace.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-232",
@@ -1861,7 +2093,8 @@
     "name": "Schoolhouse",
     "order": 234,
     "description": "We saw previously a related element in 'birdhouse'. This form looks the same aside from the large top stroke. We will give this element the name of 'schoolhouse'.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-233",
@@ -1869,7 +2102,8 @@
     "name": "Centre",
     "order": 235,
     "description": "As an element, we will continue to use 'centre', especially a city centre.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-234",
@@ -1877,7 +2111,8 @@
     "name": "Crossing",
     "order": 236,
     "description": "This form was originally a pictogram of some crossroads. As an element, we will extend the abstract idea of 'going' to a 'crossing'. This element may appear with or without the right-hand side, and sometimes will have another element between the two sides as if on the 'crossing' itself.",
-    "components": []
+    "components": [],
+    "group": "Travel"
   },
   {
     "id": "E-235",
@@ -1885,7 +2120,8 @@
     "name": "Cocoon",
     "order": 237,
     "description": "This form is an abbreviated form of the 'thread' element without the three strokes at the bottom. We will consider this form as a 'cocoon'.",
-    "components": []
+    "components": [],
+    "group": "Clothing"
   },
   {
     "id": "E-236",
@@ -1893,7 +2129,8 @@
     "name": "Missile",
     "order": 238,
     "description": "This element seems to display a heavy 'missile' of sorts that takes a pair of 'holding hands' to throw into the 'wind'. We will give this element the meaning of 'missile'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-237",
@@ -1901,7 +2138,8 @@
     "name": "Run",
     "order": 239,
     "description": "As an eleemnt, continue to use 'run'.",
-    "components": []
+    "components": [],
+    "group": "Body Parts"
   },
   {
     "id": "E-238",
@@ -1909,7 +2147,8 @@
     "name": "Suburb",
     "order": 240,
     "description": "You may be confused by seeing this element, thinking that we had already covered it. Indeed, the form is identical to the lofty 'pinnacle' element we saw previously, but when this form appears on the right of a kanji, its meaning will shift entirely to represent the lowly 'suburbs'.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-239",
@@ -1917,7 +2156,8 @@
     "name": "Sentence",
     "order": 241,
     "description": "As an element, we will extend the meaning to a whole 'sentence'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-240",
@@ -1925,7 +2165,8 @@
     "name": "Ceremony",
     "order": 242,
     "description": "This form will acquire the keyword 'ceremony'. It's appearance seems to resemble a pair of scissors cutting a ribbon, with the cut represented by the drop in the top-right corner. This element originally represented a sharp peg but has morphed considerably from its original form.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-241",
@@ -1933,7 +2174,8 @@
     "name": "March",
     "order": 243,
     "description": "The 'ceremony' element here has several strokes attached to it. A 'ceremony' with lots of bells and whistles will inevitably turn into a whole 'march'.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-242",
@@ -1941,7 +2183,8 @@
     "name": "Party",
     "order": 244,
     "description": "To avoid confusion with the element 'ceremony', let's consider instead a more modern 'party' as the keyword for this element.",
-    "components": []
+    "components": [],
+    "group": "Structures"
   },
   {
     "id": "E-243",
@@ -1949,7 +2192,8 @@
     "name": "Stamp",
     "order": 245,
     "description": "This element represents a 'stamp', as in the kind you would add to a letter.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-244",
@@ -1957,7 +2201,8 @@
     "name": "South",
     "order": 246,
     "description": "As an element, continue to use 'south' or perhaps the global 'south'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-245",
@@ -1965,7 +2210,8 @@
     "name": "West",
     "order": 247,
     "description": "As an element, continue to use 'west' or perhaps the wild 'west'. When this element appears at the top of a kanji, the dangling human legs come into direct contact with the final stroke at the bottom of the bottle and resembles the 'net' element.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-246",
@@ -1973,7 +2219,8 @@
     "name": "Fur",
     "order": 248,
     "description": "As an element, use the idea of 'fur', especially animal 'fur'.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-247",
@@ -1981,7 +2228,8 @@
     "name": "Noon",
     "order": 249,
     "description": "As an element, cotinue to use 'noon', and try to keep it separate from 'day' (日). Don't confuse this form with 'cow' (牛) which of course includes the head poking out of the top.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-248",
@@ -1989,7 +2237,8 @@
     "name": "Chandelier",
     "order": 250,
     "description": "This rare element appears dangling over other elements and will get the keyword 'chandelier'.",
-    "components": []
+    "components": [],
+    "group": "Tools"
   },
   {
     "id": "E-249",
@@ -1997,7 +2246,8 @@
     "name": "Happiness",
     "order": 251,
     "description": "As an element, concentrate on the feeling of 'happiness'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-250",
@@ -2005,7 +2255,8 @@
     "name": "Anti",
     "order": 252,
     "description": "As an element, this form will continue with 'anti', meaning something that is opposed to something else.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-251",
@@ -2013,7 +2264,8 @@
     "name": "Good",
     "order": 251,
     "description": "As an element, use 'good' or perhaps a 'good guy'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-252",
@@ -2021,7 +2273,8 @@
     "name": "Lamb",
     "order": 251,
     "description": "We will use this element to help us form two further elements. The element represents a 'sheep' with two, rather than three, horizontal strokes. We will give this form the keyword 'lamb'.",
-    "components": []
+    "components": [],
+    "group": "Animals"
   },
   {
     "id": "E-253",
@@ -2029,7 +2282,8 @@
     "name": "Climax",
     "order": 251,
     "description": "As an element, use the idea of a momentous 'climax'.",
-    "components": []
+    "components": [],
+    "group": "Other"
   },
   {
     "id": "E-254",
@@ -2037,7 +2291,7 @@
     "name": "Backbone",
     "order": 251,
     "description": "A 'drop' between two 'mouths' appears to be two connected vertebrae in a spine. We will give this element the name 'backbone' or alternatively 'spine'.",
-    "components": []
-
+    "components": [],
+    "group":"Body Parts"
   }
 ]

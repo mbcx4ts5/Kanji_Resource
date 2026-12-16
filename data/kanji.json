@@ -1150,7 +1150,7 @@
     "order": 104,
     "elements": ["E-038", "E-061"],
     "grade": "2",
-    "description": "If you've learned any amount of Japanese, you'll probably have encountered the word for 'what'. But it's 'possible', that not every 'person' has. When asked whether it would be possible for a person to learn over 2000 kanji, their first thought would likely be 'WHAT'?!",
+    "description": "If you've learned any amount of Japanese, you'll probably have encountered the word for 'what'. Consider this a pictogram of a 'person' holding a 'backpack' over their shoulder which poses the question of 'what' could be in the backpack.",
     "same_element": null,
     "vocabulary": []
   },
@@ -2646,7 +2646,7 @@
     "order": 240,
     "elements": ["E-129", "E-038", "E-061"],
     "grade": "3",
-    "description": "At the customs office, the customs officer pulls some Luggage aside. It turns out that there's some suspicious 'grass' inside the case and the officer what's to know 'what' is inside. Recall that the combination of 'person' and 'possible' exists in the kanji for What (何).",
+    "description": "At the customs office, the customs officer pulls some Luggage aside. It turns out that there's some suspicious 'grass' inside the 'backpack' and the officer asks the 'person' to tell them 'what' is inside. Recall the combination of 'person' and 'backpack' relates to the kanji for What.",
     "same_element": null,
     "vocabulary": []
   },
@@ -5136,7 +5136,7 @@
       "E-222"
     ],
     "grade": "2",
-    "description": "The lonely 'beggar' can only hear a Song at 'two possible' times, the birdsong in the morning, and the hooting Song of nocturnal owls at night.",
+    "description": "The lonely 'beggar' has taken on the role of a busker here. They have two 'backpacks' open and is singinging their Song in the hope that a passerby would generously toss a coin into either of the 'backpacks'.",
     "same_element": null,
     "vocabulary": []
   },
