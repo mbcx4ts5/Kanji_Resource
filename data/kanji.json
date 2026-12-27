@@ -5921,7 +5921,7 @@
       "E-060",
       "E-007"
     ],
-    "grade": "3",
+    "grade": "5",
     "description": "It is indeed possible to get your daily intake of iron by putting 'nails' in your 'mouth'.",
     "same_element": "E-061",
     "vocabulary": []
@@ -5935,7 +5935,7 @@
       "E-020",
       "E-215"
     ],
-    "grade": "3",
+    "grade": "4",
     "description": "As a form of behaviour management, the parent says to their child: now, if you be Good, you'll get a 'drop of silver'. Remember the extra 'drop' of goodness here.",
     "same_element": "E-251",
     "vocabulary": []
@@ -5949,7 +5949,7 @@
       "E-069",
       "E-038"
     ],
-    "grade": "3",
+    "grade": "4",
     "description": "Here, we see a 'person' who has been all 'bound up' and Lacks the ability to do anything themselves.",
     "same_element": "E-222",
     "vocabulary": []
@@ -5964,7 +5964,7 @@
       "E-059",
       "E-007"
     ],
-    "grade": "3",
+    "grade": "4",
     "description": "When choosing the right 'hood' its important to pick one with the right Circumference for your head. You want it to protect your hair from getting 'dirt' in it and leave a hole for your 'mouth'. You may notice the relationship this inside of this kanji shares with the 'scarf' element.",
     "same_element": "E-218",
     "vocabulary": []
@@ -5975,8 +5975,22 @@
     "keyword": "Fly",
     "order": 500,
     "elements": [],
-    "grade": "3",
+    "grade": "4",
     "description": "This arrangement of strokes is very unusual and means Fly. You might make out the strokes on the right-hand side of the kanji that resemble wings and the relationship with the 'spirit' element (气). It is best to simply remember this unique kanji as a standalone form.",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0507",
+    "character": "私",
+    "keyword": "Private",
+    "order": 500,
+    "elements": [
+      "E-136",
+      "E-104"
+    ],
+    "grade": "6",
+    "description": "This kanji represents the most neutral and basic of the many first person pronouns in Japanese. Additionally, it also refers to things such as companies that are private rather than public. Imagine a busy 'wheat' market where everyone is haggling over the price of wheat stocks. Suddenly here comes the Private company, who 'elbows' everyone aside to declare their offer.",
     "same_element": "",
     "vocabulary": []
   }
