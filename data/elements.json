@@ -1829,9 +1829,9 @@
   {
     "id": "E-203",
     "character": "リ",
-    "name": "Spear",
+    "name": "Javelin",
     "order": 204,
-    "description": "This element appears similar to the abbreviated form of the 'sword' element, however this form's second stroke is curved instead of going straight down. As an element, we will consider this form as a 'spear'.",
+    "description": "This element appears similar to the abbreviated form of the 'sword' element, however this form's second stroke is curved instead of going straight down. As an element, we will consider this form as a 'javelin'.",
     "components": [],
     "group": "Tools"
   },
