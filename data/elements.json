@@ -2293,5 +2293,59 @@
     "description": "A 'drop' between two 'mouths' appears to be two connected vertebrae in a spine. We will give this element the name 'backbone' or alternatively 'spine'.",
     "components": [],
     "group":"Body Parts"
+  },
+  {
+    "id": "E-255",
+    "character": "比",
+    "name": "Compare",
+    "order": 251,
+    "description": "As an element, keep in mind 'comparing' two things, not necessarily spoons.",
+    "components": [],
+    "group":"Tools"
+  },
+  {
+    "id": "E-256",
+    "character": "㑒",
+    "name": "Sabre",
+    "order": 251,
+    "description": "Try to keep this element distinct from 'sword'. The internal elements are 'umbrella', 'one', 'mouth', 'person'.",
+    "components": [],
+    "group":"Tools"
+  },
+  {
+    "id": "E-257",
+    "character": "支",
+    "name": "Branch",
+    "order": 251,
+    "description": "As an element, consider the supportive nature of a 'branch'. This character represents a pictogram of a 'holding hand' grasping a cross shaped bamboo branch.",
+    "components": [],
+    "group":"Nature"
+  },
+  {
+    "id": "E-258",
+    "character": "責",
+    "name": "Blame",
+    "order": 251,
+    "description": "This element will retain its keyword of 'blame'.",
+    "components": [],
+    "group":"Other"
+  },
+  {
+    "id": "E-259",
+    "character": "朮",
+    "name": "Resin",
+    "order": 251,
+    "description": "Visually, this element represents a 'tree' with its roots detached and an extra 'drop' of something in the corner. Consider this form to represent tree 'resin'.",
+    "components": [],
+    "group":"Nature"
+  },
+  {
+    "id": "E-260",
+    "character": "卌",
+    "name": "Stage",
+    "order": 251,
+    "description": "We will give this element the keyword 'stage', as in one you would perform on. If it helps, consider the four vertical strokes to represent the sides and curtains of the stage with the horizontal stroke representing the stage floor. Originaly this form represents the number forty and comprised four lots of ten (十) combined together.",
+    "components": [],
+    "group":"Structures"
   }
 ]

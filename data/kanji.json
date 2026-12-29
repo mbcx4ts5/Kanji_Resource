@@ -3810,9 +3810,9 @@
     "character": "階",
     "keyword": "Storey",
     "order": 346,
-    "elements": ["E-174", "E-072", "E-072", "E-021"],
+    "elements": ["E-174", "E-255", "E-021"],
     "grade": "3",
-    "description": "The double spoons is actually 'compare' which we have met previously. The 'pinnacle' is so high up, you're several Storeys above the 'white' clouds and get to 'compare' yourself (favourably of course) to everyone down below.",
+    "description": "The 'pinnacle' is so high up, you're several Storeys above the 'white' clouds and get to 'compare' yourself (favourably of course) to everyone down below.",
     "same_element": null,
     "vocabulary": []
   },
@@ -5992,6 +5992,20 @@
     "grade": "6",
     "description": "This kanji represents the most neutral and basic of the many first person pronouns in Japanese. Additionally, it also refers to things such as companies that are private rather than public. Imagine a busy 'wheat' market where everyone is haggling over the price of wheat stocks. Suddenly here comes the Private company, who 'elbows' everyone aside to declare their offer.",
     "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0508",
+    "character": "比",
+    "keyword": "Compare",
+    "order": 500,
+    "elements": [
+      "E-072",
+      "E-072"
+    ],
+    "grade": "6",
+    "description": "The 'two spoons' from the previous frame are now laid side by side instead of back to back. This kanji carries the keyword 'compare'. Fortunately the two spoons do indeed look slightly different, so imagine some comparing the differences between the 'two spoons'.",
+    "same_element": "E-255",
     "vocabulary": []
   }
 ]
