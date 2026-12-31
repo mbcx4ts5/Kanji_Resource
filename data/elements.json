@@ -245,7 +245,7 @@
   {
     "id": "E-027",
     "character": "少",
-    "name": "Few",
+    "name": "A Few",
     "order": 27,
     "description": "This form also appears as an element, and again takes on the meaning of 'a few' of something.",
     "components": [],
@@ -379,10 +379,10 @@
   },
   {
     "id": "E-042",
-    "character": "夬",
+    "character": "夬・𫝀",
     "name": "Guillotine",
     "order": 42,
-    "description": "Here the person we encountered a few frames earlier has met an unfortunate demise, with their head about to be chopped off by a guillotine represented by the first two strokes.",
+    "description": "Here the person we encountered a few frames earlier has met an unfortunate demise, with their head about to be chopped off by a guillotine represented by the first two strokes. When this element appears above others, the person's head is unfortunately decapitated from their body and the stroke order changes slightly to that of the final strokes of 'five'. ",
     "components": [],
     "group": "Tools"
   },
@@ -2295,57 +2295,723 @@
     "group":"Body Parts"
   },
   {
-    "id": "E-255",
-    "character": "比",
-    "name": "Compare",
-    "order": 251,
-    "description": "As an element, keep in mind 'comparing' two things, not necessarily spoons.",
-    "components": [],
-    "group":"Tools"
-  },
-  {
     "id": "E-256",
     "character": "㑒",
-    "name": "Sabre",
-    "order": 251,
-    "description": "Try to keep this element distinct from 'sword'. The internal elements are 'umbrella', 'one', 'mouth', 'person'.",
+    "name": "Double-edged Sword",
+    "order": 256,
+    "description": "We've already encountered the element for 'sword' but now we have a much larger 'double-edged sword'. Imagine a large unwieldly sword, the tip here represented as 'umbrella' and the blade being the length of a 'person'. You may wish to consider the secondary meaning of something which brings both benefits and drawbacks.",
     "components": [],
-    "group":"Tools"
+    "group": "Tools"
   },
   {
     "id": "E-257",
     "character": "支",
     "name": "Branch",
-    "order": 251,
-    "description": "As an element, consider the supportive nature of a 'branch'. This character represents a pictogram of a 'holding hand' grasping a cross shaped bamboo branch.",
+    "order": 257,
+    "description": "As an element, the supportive nature will be extended to a 'branch', especially one from a tree.",
     "components": [],
-    "group":"Nature"
+    "group": "Plants"
   },
   {
     "id": "E-258",
     "character": "責",
     "name": "Blame",
-    "order": 251,
-    "description": "This element will retain its keyword of 'blame'.",
+    "order": 258,
+    "description": "As an element, continue to use the idea of 'blame' and getting 'the blame'.",
     "components": [],
-    "group":"Other"
+    "group": "Other"
   },
   {
     "id": "E-259",
     "character": "朮",
-    "name": "Resin",
-    "order": 251,
-    "description": "Visually, this element represents a 'tree' with its roots detached and an extra 'drop' of something in the corner. Consider this form to represent tree 'resin'.",
+    "name": "Sap",
+    "order": 259,
+    "description": "Here we see what appears to be a wilting 'tree' with the two strokes that would normally represent the roots appearing detatched and deformed. The extra 'drop' helps us link this picture to that of tree 'sap'.",
     "components": [],
-    "group":"Nature"
+    "group": "Plants"
   },
   {
     "id": "E-260",
     "character": "卌",
     "name": "Stage",
-    "order": 251,
-    "description": "We will give this element the keyword 'stage', as in one you would perform on. If it helps, consider the four vertical strokes to represent the sides and curtains of the stage with the horizontal stroke representing the stage floor. Originaly this form represents the number forty and comprised four lots of ten (十) combined together.",
+    "order": 260,
+    "description": "For this element, imagine the four vertical lines representing the curtains of a theatrical 'stage' with the horizontal line representing the stagefloor.",
     "components": [],
-    "group":"Structures"
+    "group": "Structures"
+  },
+  {
+    "id": "E-261",
+    "character": "㐄",
+    "name": "Year’s End",
+    "order": 261,
+    "description": "If you know your unusual katakana, you might notice this as appearing similar to katakana ヰ (wi). The element appears as the final four strokes of the kanji Year (年) and will, as such, gain the keyword 'year's end'.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-262",
+    "character": "虎",
+    "name": "Tiger",
+    "order": 262,
+    "description": "As an element, continue with the idea of a 'tiger'. When used as an element, the two 'human legs' might be replaced with another element.",
+    "components": [],
+    "group": "Animals"
+  },
+  {
+    "id": "E-263",
+    "character": "能",
+    "name": "Bear",
+    "order": 263,
+    "description": "As an element, for reasons that will soon become apparent, use the idea of a grizzly 'bear'. Just remember that the original kanji does not mean 'bear'.",
+    "components": [],
+    "group": "Animals"
+  },
+  {
+    "id": "E-264",
+    "character": "片",
+    "name": "One-sided",
+    "order": 264,
+    "description": "As an element, continue with the idea of 'one-sided'. You may think of a one-sided argument if this helps.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-265",
+    "character": "冊",
+    "name": "Tome",
+    "order": 265,
+    "description": "As an element, think of an especially ancient 'tome'.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-266",
+    "character": "𦰌",
+    "name": "Violet",
+    "order": 266,
+    "description": "This element refers to the violet flower. We see a little pictogram of a flower composed of 'mouth' and 'grow up' completed with the 'grass' element on top.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-267",
+    "character": "我",
+    "name": "Ego",
+    "order": 267,
+    "description": "As an element, imagine someone with a humungous 'ego'.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-268",
+    "character": "兑",
+    "name": "Imp",
+    "order": 268,
+    "description": "This 'older brother' has grown 'devil horns' and transformed into an 'imp'. Consider a naughty demonic 'imp' who would be up to no good.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-269",
+    "character": "冓",
+    "name": "Framework",
+    "order": 269,
+    "description": "At the top we have the roof 'thatching' that we encountered earlier. Below it we have the kanji for Again which appears to show the rest of the house. Together, let this element reprsent an image of the 'framework' of a building before the walls and floors have been put in.",
+    "components": [],
+    "group": "Structures"
+  },
+  {
+    "id": "E-270",
+    "character": "侖",
+    "name": "Scrapbook",
+    "order": 270,
+    "description": "The 'tome' here is being sheltered under 'one umbrella'. This element will be given the keyword 'scrapbook'.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-271",
+    "character": "疋",
+    "name": "Trip Up",
+    "order": 271,
+    "description": "This element is identical to 'mending' except for the small tick at the end of the first stroke. Elements of this form are associated with feet, and the tick implies the idea of 'tripping up' over something.",
+    "components": [],
+    "group": "Body Parts"
+  },
+  {
+    "id": "E-272",
+    "character": "夫",
+    "name": "Husband",
+    "order": 272,
+    "description": "As an element, use the idea of a doting 'husband'.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-273",
+    "character": "𠂆",
+    "name": "Drag",
+    "order": 273,
+    "description": "This element appears similar to 'cave', except that the direction of the first stroke is reveresed. Consider something being 'dragged' along by a piece of string.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-274",
+    "character": "𭕄",
+    "name": "Owl",
+    "order": 274,
+    "description": "We have seen this form already in 'schoolhouse' and in 'birdhouse'. These three disconnected strokes will combine the ideas of avians and intelligence to create the idea of a wise 'owl'.",
+    "components": [],
+    "group": "Animals"
+  },
+  {
+    "id": "E-275",
+    "character": "斉",
+    "name": "Syringe",
+    "order": 275,
+    "description": "Consider this form to be a pictogram of a syringe. Notice the two horizontal strokes between the 'legs' which represents the measuring plunger of the syringe. Occasionally, we will see another element underneath these two lines as though contained within the syringe.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-276",
+    "character": "夭",
+    "name": "Sapling",
+    "order": 276,
+    "description": "Another element we have met before, this time as the first four strokes of 'angel'. It is identical to 'heaven' except that the direction of the first stroke is reversed.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-277",
+    "character": "必",
+    "name": "Heartache",
+    "order": 277,
+    "description": "As an element, we will consider the idea of 'heartache' as being a depressing inevitability of life.",
+    "components": [],
+    "group": "Body Parts"
+  },
+  {
+    "id": "E-278",
+    "character": "屯",
+    "name": "A Ton",
+    "order": 278,
+    "description": "We've met the element for 'a few'. Conversely, this element represents 'a ton' of something. This 'bucket' has been collecting 'a ton' of 'drops', so much so that it has started to leak. You can even put a 'hook' straight through the hole in the bottom of the bucket.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-279",
+    "character": "亡",
+    "name": "Deceased",
+    "order": 279,
+    "description": "As an element, relate this to 'death' itself and the 'deceased'.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-280",
+    "character": "莫",
+    "name": "Grave",
+    "order": 280,
+    "description": "On any 'big day', it's customary to go and clear the 'grass' around an ancestors 'grave'. As such, this element will gain the keyword of 'grave'.",
+    "components": [],
+    "group": "Structures"
+  },
+  {
+    "id": "E-281",
+    "character": "骨",
+    "name": "Skeleton",
+    "order": 281,
+    "description": "As an element, consider a 'skeleton'.",
+    "components": [],
+    "group": "Body Parts"
+  },
+  {
+    "id": "E-282",
+    "character": "丰",
+    "name": "Thicket",
+    "order": 282,
+    "description": "Three horizontal strokes and a vertical stroke represents a dense 'thicket' of vegetation. Think of something overgrown with weeds and bushes.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-283",
+    "character": "争",
+    "name": "Dispute",
+    "order": 283,
+    "description": "As an element, continue to use 'dispute'.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-284",
+    "character": "令",
+    "name": "Orders",
+    "order": 284,
+    "description": "As an element, consider to use 'orders'.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-285",
+    "character": "丘",
+    "name": "Hill",
+    "order": 285,
+    "description": "As an element, consider a small green 'hill' and keep it especially separate from a precipitous mountain.",
+    "components": [],
+    "group": "Nature"
+  },
+  {
+    "id": "E-286",
+    "character": "矛",
+    "name": "Spear",
+    "order": 286,
+    "description": "As an element, consider a 'spear', especially one for jabbing and not for throwing.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-287",
+    "character": "啇",
+    "name": "Antique",
+    "order": 287,
+    "description": "We have seen the shrouded merchant before in the kanji for Commerce (商). The element inside the 'hood' is now 'old' and will refer to the odd 'antiques' sold by the merchant. ",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-288",
+    "character": "民",
+    "name": "People",
+    "order": 288,
+    "description": "As an element, continute to think of 'people' especially 'the people' as a collective force.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-289",
+    "character": "弗",
+    "name": "Expensive",
+    "order": 289,
+    "description": "A 'bow' with two strokes striking through it bares a striking resemblence to a dollar sign. Taking this into consideration, think of this element as something which is especially 'expensive'.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-290",
+    "character": "𠀐",
+    "name": "Purse",
+    "order": 290,
+    "description": "This element appears to resemble a small 'purse' with a protruding clasp.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-291",
+    "character": "𠂎",
+    "name": "Receipt",
+    "order": 291,
+    "description": "This element bares a resemblance to 'stamp' and almost always appears alongside with 'stamp' or 'sword'. Consider a 'receipt' you might get as a proof of purchase.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-292",
+    "character": "㔾",
+    "name": "Fingerprint",
+    "order": 292,
+    "description": "Another element that is similar to 'stamp', except the second stroke forms a hook. The swirling nature evokes the swirls of a 'fingerprint' that can be stamped onto something.",
+    "components": [],
+    "group": "Body Parts"
+  },
+  {
+    "id": "E-293",
+    "character": "𮥶",
+    "name": "Pegasus",
+    "order": 293,
+    "description": "This element seems to be half 'turkey' and half 'horse'. Consider a 'pegasus', a winged horse with turkey wings.",
+    "components": [],
+    "group": "Animals"
+  },
+  {
+    "id": "E-294",
+    "character": "辛",
+    "name": "Spicy",
+    "order": 294,
+    "description": "As an element continue with the idea of something 'spicy' or a physical 'chilli'.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-295",
+    "character": "尤",
+    "name": "Limp",
+    "order": 295,
+    "description": "Similar to the poor tree leaking sap, we have a poor person who appears to suffer with a 'limp' as shown by their bent leg.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-296",
+    "character": "𫩠",
+    "name": "Outhouse",
+    "order": 296,
+    "description": "A 'small house' with a single 'mouth' in it appears to be a euphemism for an 'outhouse'. You wouldn't want to go here in the dead of night!",
+    "components": [],
+    "group": "Structures"
+  },
+  {
+    "id": "E-297",
+    "character": "井",
+    "name": "Well",
+    "order": 297,
+    "description": "As an element, continue with the idea of a well.",
+    "components": [],
+    "group": "Structures"
+  },
+  {
+    "id": "E-298",
+    "character": "耒",
+    "name": "Plough",
+    "order": 298,
+    "description": "This element appears to be a something on top of a tree. Picture it as a 'plough' which is digging up all the 'thickets', 'trees' and other vegetation.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-299",
+    "character": "爪・爫",
+    "name": "Claw",
+    "order": 299,
+    "description": "As an element think of a sharpened 'claw'. When this form appears above another element, the three downward sweeping strokes are reduced to drops as we have seen in 'birdhouse'.",
+    "components": [],
+    "group": "Body Parts"
+  },
+  {
+    "id": "E-300",
+    "character": "果",
+    "name": "Fruit",
+    "order": 300,
+    "description": "As an element, you may want to extend the idea to a 'fruit tree'.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-301",
+    "character": "尭",
+    "name": "Effigy",
+    "order": 301,
+    "description": "This 'effigy' is made up of 'grasses' that have been criss-'crossed' together and placed alongside some 'human legs'.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-302",
+    "character": "咼",
+    "name": "Skull",
+    "order": 302,
+    "description": "We've seen the 'skeleton' element. Now we zoom in to just the 'skull'. Compare the form to that of 'skeleton'.",
+    "components": [],
+    "group": "Body Parts"
+  },
+  {
+    "id": "E-303",
+    "character": "朱",
+    "name": "Vermilion",
+    "order": 303,
+    "description": "We combine the element of 'lose' with a 'tree' to consider a tree that has turned a bright shade of vermilion and is losing its leaves. We will focus the keyword on the tree's colour of 'vermilion'.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-304",
+    "character": "亥",
+    "name": "Acorn",
+    "order": 304,
+    "description": "The lower strokes of this form are unusual. As a whole we will consider this form to refer to a seed, and especially an 'acorn' with its little 'pot lid' like hat.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-305",
+    "character": "壴",
+    "name": "Drum",
+    "order": 305,
+    "description": "This element is related to 'beans' (豆) with the top now being replaced with 'gentleman'. Together they form an unusual percussion duo where the gentleman strikes their 'drum' while the other one shakes some beans.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-306",
+    "character": "牙",
+    "name": "Tusk",
+    "order": 306,
+    "description": "As an element, continue to think of an animal 'tusk'.",
+    "components": [],
+    "group": "Animals"
+  },
+  {
+    "id": "E-307",
+    "character": "臣",
+    "name": "Servant",
+    "order": 307,
+    "description": "As an element, continue to consider a servant.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-308",
+    "character": "丩",
+    "name": "Cornucopia",
+    "order": 308,
+    "description": "The horn of plenty or 'cornucopia' is a sign of an abundant harvest and will be associated with this form due mostly to its shape.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-309",
+    "character": "坴",
+    "name": "Rice Seedling",
+    "order": 309,
+    "description": "Imagine this element as a top down view of a rice paddy. We have 'soil' at the top and bottom, and in the middle some 'human legs' which here represnt small gangly rice seedlings.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-310",
+    "character": "戈",
+    "name": "Loom",
+    "order": 310,
+    "description": "This element name is referring to the machinery used for weaving thread. It is similar to the element 'ceremony' with an extra stroke representing the string being fed into the frame.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-311",
+    "character": "単",
+    "name": "Simple",
+    "order": 311,
+    "description": "As an element, consider the idea of simpleness.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-312",
+    "character": "兹",
+    "name": "Mysterious",
+    "order": 312,
+    "description": "Here we see 'two cocoons' suspended from some 'devil horns'. Perhaps the sight of these odd cocoons is some sort of auspicious omen. Anyway, this form will take on the idea of 'mysterious', as in some unknown and almost magical property of something.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-313",
+    "character": "𠀆",
+    "name": "Cornstalk",
+    "order": 313,
+    "description": "If three horizontal strokes made a 'thicket', then two just makes a simple 'cornstalk'.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-314",
+    "character": "呉",
+    "name": "Music Box",
+    "order": 314,
+    "description": "The first element here is the familiar 'mouth'. Next we have the unusual stroke that appears to resemble a crank of some sort. Finally a horizontal stroke and some 'animal legs'. Together, we will consider a mechanical 'music box', one where you can turn the crank and make the inner cylinder (the mouth) rotate.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-315",
+    "character": "革",
+    "name": "Leather",
+    "order": 315,
+    "description": "As an element, this form continues to mean 'leather' and is used in kanji for things primarily made from leather.",
+    "components": [],
+    "group": "Clothing"
+  },
+  {
+    "id": "E-316",
+    "character": "衣・衤",
+    "name": "Cloak",
+    "order": 316,
+    "description": "As an element, since we've already discussed quite a few elements associated with clothing consider a cape-like 'cloak'. When this element appears on the left-hand side, its form changes and appears very similar to the abbreviated form of 'altar'. Don't despair as you just need to remember the small tassle sticking out of the 'cloak' that is not present on altar.",
+    "components": [],
+    "group": "Clothing"
+  },
+  {
+    "id": "E-317",
+    "character": "甫",
+    "name": "Grapes",
+    "order": 317,
+    "description": "This modern form of an element has the appearance of grapes being hung from a vine, but originally resembled a plant being grown upwards in a field. How ever you choose to view this element, consider this form to have the meaning of 'grapes'.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-318",
+    "character": "丗",
+    "name": "Sash",
+    "order": 318,
+    "description": "The element appears similar to the element for mountain with a line going straight through it. Picture a long 'sash' that goes all around the 'mountains' to hold them in.",
+    "components": [],
+    "group": "Clothing"
+  },
+  {
+    "id": "E-319",
+    "character": "韋",
+    "name": "Roundabout",
+    "order": 319,
+    "description": "If you concentrate on the central 'mouth', the image of the roundabout becomes easier to make out. This element originally depicted footsteps around a central object, with the feet now having morphed into a 'guillotine' and 'year's end'.",
+    "components": [],
+    "group": "Travel"
+  },
+  {
+    "id": "E-320",
+    "character": "竟",
+    "name": "Mirror",
+    "order": 320,
+    "description": "You may have learned in your sceince class that light travels faster than sound. Well this 'sound' wave has grown some 'human legs' in an attempt to keep up. Just imagine the light bouncing back and forth between two 'mirrors' with the poor sound waves rushing to keep up. This element will focus on the meaning of a reflective 'mirror'.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-321",
+    "character": "氶",
+    "name": "Fairy",
+    "order": 321,
+    "description": "This element seems to be a combination of 'child' and 'water'. For this element, we will consider a little 'fairy' with two wings that presumably hangs around by the water's edge.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-322",
+    "character": "㦮",
+    "name": "Scaffolding",
+    "order": 322,
+    "description": "We've seen the last three strokes of this element a few times now in 'march', 'ego' and 'loom'. Now we consider some bars of 'scaffolding' with the long sweeping stroke representing a ladder or chute spanning the height of the scaffold.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-323",
+    "character": "久",
+    "name": "Long Time",
+    "order": 323,
+    "description": "As an element, continue with the idea of the interval between two events being a 'long time'.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-324",
+    "character": "兆・丬",
+    "name": "Psychic",
+    "order": 324,
+    "description": "As an element, since Trillion is a bit tricky, we can use this form's seconadary meaning of an omen to consider a mystic 'psychic' who can predict the future. When this element appears on the left-hand side, the right-hand side is omitted and the vertical stroke becomes straightened.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-325",
+    "character": "末",
+    "name": "Ending",
+    "order": 325,
+    "description": "This element contrasts well with 'not yet' (未) and fittingly refers to the 'ending' of something. Consider a pictogram of a tree whos canopy has 'ended' its growth for this season.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-326",
+    "character": "余",
+    "name": "Too much",
+    "order": 326,
+    "description": "As an element, continue with the idea of there being 'too much' of something.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-327",
+    "character": "並",
+    "name": "Row",
+    "order": 327,
+    "description": "As an element, continue the idea of things being aligned in a 'row'.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-328",
+    "character": "戊",
+    "name": "Picket Line",
+    "order": 328,
+    "description": "The protesters that were originally on a 'march' have now formed a 'picket line' and lost the 'one' stroke that existed inside the enclosure. If it helps to relate this element to 'loom', consider the protesters as lying down to the left of their 'looms' refusing to work.",
+    "components": [],
+    "group": "Structures"
+  },
+  {
+    "id": "E-329",
+    "character": "俞",
+    "name": "Butcher",
+    "order": 329,
+    "description": "The 'butcher' here sits under his 'one umbrella' on his own cutting up 'body parts' with his 'sword'.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-330",
+    "character": "屰",
+    "name": "Inverted",
+    "order": 330,
+    "description": "This element represents a picture of a person suspended upside-down and will take the meaning of 'inverted'. You can still see the person's legs, here represented by horns, and their arms which appear to form the strokes of a 'bucket'.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-331",
+    "character": "爰",
+    "name": "Swan",
+    "order": 331,
+    "description": "The 'claw' is accompanied by the kanji for Friend (友) with an extra stroke. Together we will consider this form to be of an elegant 'swan'.",
+    "components": [],
+    "group": "Animals"
+  },
+  {
+    "id": "E-332",
+    "character": "曽",
+    "name": "Formerly",
+    "order": 332,
+    "description": "This element is another one associated with things that happened in the past. Focus on the idea of change with this element, and that the situation only 'formerly' applied. The 'rice field' was 'formerly' owned by a miser with 'devil horns' who refused to feed a single 'mouth', but now th field is free for all.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-333",
+    "character": "臼・𠀉",
+    "name": "Staples",
+    "order": 333,
+    "description": "This form is very susceptible to shape-shifting. Consider the image of stapled slip or document. It can appear as a document stapled on both sides (the basic form shown here), with another element between both sides, with extra staples or simply with a single staple when it appears on the left-hand side of a kanji (its abbreviated form here).",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-334",
+    "character": "鹿",
+    "name": "deer",
+    "order": 334,
+    "description": "This element combines a 'cave' with a unique form and two 'compare' spoons. Altogether, this unusual collection creates a pictogram of a 'deer'.",
+    "components": [],
+    "group": "Animals"
+  },
+  {
+    "id": "E-335",
+    "character": "甘",
+    "name": "Sweet",
+    "order": 335,
+    "description": "As an element continue to use the idea of something 'sweet' especially a piece of candy.",
+    "components": [],
+    "group": "Plants"
   }
 ]
