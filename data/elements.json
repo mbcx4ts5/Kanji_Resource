@@ -29,7 +29,7 @@
   {
     "id": "E-003",
     "character": "七",
-    "name": "Cut up",
+    "name": "Cut Up",
     "order": 3,
     "description": "As an element, this kanji references something being 'cut up' into seven pieces. Note how the second stroke cuts through the first? You may wonder to yourself 'why seven pieces?' It is best not to dwell on such questions in life.",
     "components": [],
@@ -308,7 +308,7 @@
   {
     "id": "E-034",
     "character": "毎",
-    "name": "Each",
+    "name": "Every",
     "order": 34,
     "description": "As an element, this form takes the meaning of 'each' or 'every'. Note how the two 'drops' inside the 'mother' component are combined together into a single stroke.",
     "components": [],
@@ -830,9 +830,9 @@
   {
     "id": "E-092",
     "character": "兄",
-    "name": "Teenager",
+    "name": "Older Brother",
     "order": 92,
-    "description": "Another form with human legs that recurrs. This time, use the more specific term of a 'teenager' when this form is used as an element..",
+    "description": "Another form with human legs that recurrs. Continue to use the term of a 'older brother' or alternatively a 'teenager' when this form is used as an element.",
     "components": [],
     "group": "People"
   },
@@ -1136,7 +1136,7 @@
   {
     "id": "E-126",
     "character": "犬・犭",
-    "name": "Animal",
+    "name": "Dog",
     "order": 126,
     "description": "As an element, this form may continue with the theme of 'dogs', especially when it is written in its original form. When it occupies the left-hand side of a kanji, the form shape-shifts and may take the more general sense of 'animal'.",
     "components": [],
@@ -1291,7 +1291,7 @@
     "character": "尹",
     "name": "Mop",
     "order": 143,
-    "description": "The mop goes hand in hand with the bucket. Notice this form's relation with both 'rake' and 'brush' elements, but don't get them mixed up in your mind.",
+    "description": "The mop goes hand in hand with the bucket. Notice this form's relation with both 'broom' and 'brush' elements, but don't get them mixed up in your mind.",
     "components": [],
     "group": "Tools"
   },
@@ -2293,6 +2293,15 @@
     "description": "A 'drop' between two 'mouths' appears to be two connected vertebrae in a spine. We will give this element the name 'backbone' or alternatively 'spine'.",
     "components": [],
     "group":"Body Parts"
+  },
+  {
+    "id": "E-255",
+    "character": "比",
+    "name": "Compare",
+    "order": 251,
+    "description": "As an element, continue with the theme of comparing things.",
+    "components": [],
+    "group":"Other"
   },
   {
     "id": "E-256",
