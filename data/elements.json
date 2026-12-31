@@ -3008,7 +3008,7 @@
   {
     "id": "E-334",
     "character": "鹿",
-    "name": "deer",
+    "name": "Deer",
     "order": 334,
     "description": "This element combines a 'cave' with a unique form and two 'compare' spoons. Altogether, this unusual collection creates a pictogram of a 'deer'.",
     "components": [],
@@ -3022,5 +3022,14 @@
     "description": "As an element continue to use the idea of something 'sweet' especially a piece of candy.",
     "components": [],
     "group": "Plants"
+  },
+  {
+    "id": "E-336",
+    "character": "象",
+    "name": "Elephant",
+    "order": 336,
+    "description": "As an element continue to use 'elephant'.",
+    "components": [],
+    "group": "Animals"
   }
 ]

@@ -4174,8 +4174,8 @@
     "keyword": "Ten thousand",
     "order": 379,
     "elements": [
-      "E-001",
-      "E-069"
+          "E-001",
+          "E-069"
     ],
     "grade": "2",
     "description": "'One bound up' wad of Ten Thousand yen. The final two strokes in this kanji are the same as we saw when we learned 'bound up', though the sizes of the strokes are a bit different from what we are used to.",
@@ -4188,7 +4188,7 @@
     "keyword": "Direction",
     "order": 380,
     "elements": [
-      "E-188"
+          "E-188"
     ],
     "grade": "2",
     "description": "'ten thousand' with a single 'drop' marks a Direction. This form represents a person pointing the way towards a certain Direction.",
@@ -4201,8 +4201,8 @@
     "keyword": "Release",
     "order": 381,
     "elements": [
-      "E-188",
-      "E-166"
+          "E-188",
+          "E-166"
     ],
     "grade": "3",
     "description": "The horrible 'taskmaster' points you in the 'direction' of the door after laying you off. Though it is supposed to be an admonishment, it actually feels more like a Release.",
@@ -4215,8 +4215,8 @@
     "keyword": "Tribe",
     "order": 382,
     "elements": [
-      "E-189",
-      "E-063"
+          "E-189",
+          "E-063"
     ],
     "grade": "3",
     "description": "The people in this Tribe all live under the same 'banner' naturally. To protect the Tribe, they make and fire 'arrows' at any invaders that threaten them.",
@@ -4229,8 +4229,8 @@
     "keyword": "Travel",
     "order": 383,
     "elements": [
-      "E-189",
-      "E-190"
+          "E-189",
+          "E-190"
     ],
     "grade": "3",
     "description": "This brings to mind someone waving a 'rag' to wish someone a bonne voyage on their Travels. Imagine them standing under the departures 'banner' waving their 'rag' while they shed a tear.",
@@ -4243,9 +4243,9 @@
     "keyword": "Play",
     "order": 384,
     "elements": [
-      "E-189",
-      "E-124",
-      "E-185"
+          "E-189",
+          "E-124",
+          "E-185"
     ],
     "grade": "3",
     "description": "You see a warning 'banner' while driving. Caution, 'children' Playing with 'banners' in the 'road'.",
@@ -4258,8 +4258,8 @@
     "keyword": "Flag",
     "order": 385,
     "elements": [
-      "E-189",
-      "E-191"
+          "E-189",
+          "E-191"
     ],
     "grade": "4",
     "description": "A 'banner' is put up over a 'landry basket' reading: Place your old Flags here for washing.",
@@ -4272,8 +4272,8 @@
     "keyword": "Period",
     "order": 386,
     "elements": [
-      "E-191",
-      "E-009"
+          "E-191",
+          "E-009"
     ],
     "grade": "3",
     "description": "This person only does their laundry Periodically, once every luna cycle. Only when there's a full 'moon' do they empty they 'laundry basket'.",
@@ -4286,9 +4286,9 @@
     "keyword": "Same",
     "order": 387,
     "elements": [
-      "E-192",
-      "E-001",
-      "E-007"
+          "E-192",
+          "E-001",
+          "E-007"
     ],
     "grade": "2",
     "description": "When everyone gets together under one 'hood' and speaks with 'one mouth', you can say they are all of the Same mind.",
@@ -4301,10 +4301,10 @@
     "keyword": "High",
     "order": 388,
     "elements": [
-      "E-036",
-      "E-007",
-      "E-192",
-      "E-007"
+          "E-036",
+          "E-007",
+          "E-192",
+          "E-007"
     ],
     "grade": "2",
     "description": "This character, made up of 'pot lid', 'mouth' and a 'mouth in a hood' representes something being High. You may want to think for yourself how a 'pot lid' and several 'mouths' can lead to something being High. Originally, this is a pictogram of a tall building.",
@@ -4317,9 +4317,9 @@
     "keyword": "Both",
     "order": 389,
     "elements": [
-      "E-001",
-      "E-192",
-      "E-013"
+          "E-001",
+          "E-192",
+          "E-013"
     ],
     "grade": "3",
     "description": "This 'hooded' individual sneaks around Both sides of the 'mountain' from village to village, however they live in just 'one' place at the top of the 'mountain'.",
@@ -4332,9 +4332,9 @@
     "keyword": "Facing",
     "order": 390,
     "elements": [
-      "E-020",
-      "E-192",
-      "E-007"
+          "E-020",
+          "E-192",
+          "E-007"
     ],
     "grade": "3",
     "description": "The idea here is that one object is positioned so that it faces another. In order to lip read, ther person wearing a 'hood' must turn so that they are Facing foward so their 'mouth' is visible. You can even see a 'drop' of saliva from their moving lips.",
@@ -4347,8 +4347,8 @@
     "keyword": "Inside",
     "order": 391,
     "elements": [
-      "E-192",
-      "E-038"
+          "E-192",
+          "E-038"
     ],
     "grade": "2",
     "description": "A 'person' Inside a very oversized 'hood'. You wonder how they'll ever get out of it.",
@@ -4361,9 +4361,9 @@
     "keyword": "Meat",
     "order": 392,
     "elements": [
-      "E-192",
-      "E-038",
-      "E-038"
+          "E-192",
+          "E-038",
+          "E-038"
     ],
     "grade": "2",
     "description": "You open the 'hood' of the barbecue and are horrified to see 'two people' who have been chopped up and cooked as Meat.",
@@ -4387,8 +4387,8 @@
     "keyword": "Double",
     "order": 394,
     "elements": [
-      "E-038",
-      "E-196"
+          "E-038",
+          "E-196"
     ],
     "grade": "3",
     "description": "This gives the idea of a stunt Double. This 'person' does all the stunts without delivering any lines, hence the metaphorical 'muzzle'.",
@@ -4401,8 +4401,8 @@
     "keyword": "Roof",
     "order": 395,
     "elements": [
-      "E-197",
-      "E-253"
+          "E-197",
+          "E-253"
     ],
     "grade": "3",
     "description": "Note the similarity to the kanji for 'room' (室). The film's 'climax' innevitably takes place on the Roof where the protagonist has nowhere left to run other than up the 'flag'pole..",
@@ -4415,8 +4415,8 @@
     "keyword": "Near",
     "order": 396,
     "elements": [
-      "E-198",
-      "E-185"
+          "E-198",
+          "E-185"
     ],
     "grade": "2",
     "description": "If you go Near this 'road', be sure to bring an 'axe' to defend yourself and don't let anyone Near.",
@@ -4429,9 +4429,9 @@
     "keyword": "New",
     "order": 397,
     "elements": [
-      "E-093",
-      "E-012",
-      "E-198"
+          "E-093",
+          "E-012",
+          "E-198"
     ],
     "grade": "2",
     "description": "A person is stuck 'standing up' at the top of a 'tree'. With no other options available, the only thing to do is to chop the whole 'tree' down with an Axe to liberate them.",
@@ -4444,8 +4444,8 @@
     "keyword": "Door",
     "order": 398,
     "elements": [
-      "E-001",
-      "E-197"
+          "E-001",
+          "E-197"
     ],
     "grade": "2",
     "description": "A 'flag' placed under a ceiling here is classified as a Door. Consider the traditional 'noren', a piece of fabric panel split down the middle and commonly found in Japanese doorways.",
@@ -4458,8 +4458,8 @@
     "keyword": "Place",
     "order": 399,
     "elements": [
-      "E-199",
-      "E-198"
+          "E-199",
+          "E-198"
     ],
     "grade": "3",
     "description": "This brings up the visual of someone else trapped in a Place they don't want to be in, all while someone chops through the 'door' with an 'axe'.",
@@ -4472,9 +4472,9 @@
     "keyword": "Boss",
     "order": 400,
     "elements": [
-      "E-200",
-      "E-001",
-      "E-007"
+          "E-200",
+          "E-001",
+          "E-007"
     ],
     "grade": "4",
     "description": "This kanji has a resmeblence to the kanji for Same (同). The Boss is not happy as their favourite 'clothes hanger' has gone missing. He interrogates his team about the missing coat hanger, but one by one but not 'one mouth' speaks up.",
@@ -4487,9 +4487,9 @@
     "keyword": "Office",
     "order": 401,
     "elements": [
-      "E-197",
-      "E-200",
-      "E-007"
+          "E-197",
+          "E-200",
+          "E-007"
     ],
     "grade": "3",
     "description": "At the Office of 'flag' hoisting, they've decided that the best way to hoist a 'flag' is using a 'clothes hanger' of all things. As soon as someone hears from the designated 'mouth' of the Office, the 'flag' is raised. ",
@@ -4502,7 +4502,7 @@
     "keyword": "Dry",
     "order": 402,
     "elements": [
-      "E-201"
+          "E-201"
     ],
     "grade": "6",
     "description": "Though this is not etymologically correct, this kanji does seem to resemble a 'clothes line' on a pole for Drying clothes and also is used for words associated with Drying things.",
@@ -4515,9 +4515,9 @@
     "keyword": "Shore",
     "order": 403,
     "elements": [
-      "E-013",
-      "E-119",
-      "E-201"
+          "E-013",
+          "E-119",
+          "E-201"
     ],
     "grade": "3",
     "description": "Imagine someone with a ridiculous number of clothes to dry, so they construct a incredibly long 'clothes line' that runs all the way from the 'mountain' down the 'cliff'side and to the Shore.",
@@ -4530,8 +4530,8 @@
     "keyword": "Seat",
     "order": 404,
     "elements": [
-      "E-178",
-      "E-202"
+          "E-178",
+          "E-202"
     ],
     "grade": "4",
     "description": "In the 'lantern lit cave', they've added a nice seating are with a few 'towels' down as Seats.",
@@ -4544,10 +4544,10 @@
     "keyword": "Go Home",
     "order": 405,
     "elements": [
-      "E-203",
-      "E-071",
-      "E-171",
-      "E-202"
+          "E-203",
+          "E-071",
+          "E-171",
+          "E-202"
     ],
     "grade": "2",
     "description": "When you have a busy kanji, it can be easier to group the elements together and try to form a mnemonic from there. A 'broom', a 'crown' and a 'towel' seems to imply some sort of royal laundry and cleaning service. The workers are not allowed to touch the royal 'towels' directly and so have to load them into the washer with 'brooms'. Any work who comes into direct contact with a 'towel' is told to Go Home. Just imagine them being strapped to a 'javelin' and thrown out.",
@@ -4560,9 +4560,9 @@
     "keyword": "Squad",
     "order": 406,
     "elements": [
-      "E-172",
-      "E-203",
-      "E-172"
+          "E-172",
+          "E-203",
+          "E-172"
     ],
     "grade": "6",
     "description": "The two rival 'kings' are fighting again, this time over a 'javelin' of some sort. Someone gives the order to send in the Squad, presumably to separate the kings.",
@@ -4575,8 +4575,8 @@
     "keyword": "Express",
     "order": 407,
     "elements": [
-      "E-131",
-      "E-190"
+          "E-131",
+          "E-190"
     ],
     "grade": "3",
     "description": "When you 'grow up' with nothing but 'rags' for clothes, you quickly learn how to best Express yourself with what you have.",
@@ -4589,7 +4589,7 @@
     "keyword": "Long",
     "order": 408,
     "elements": [
-      "E-204"
+          "E-204"
     ],
     "grade": "2",
     "description": "This collection of strokes takes on the meaning of Long. This character resembles a person with Long hair, with the strokes on the top representing the locks of hair.",
@@ -4602,8 +4602,8 @@
     "keyword": "Notebook",
     "order": 409,
     "elements": [
-      "E-202",
-      "E-204"
+          "E-202",
+          "E-204"
     ],
     "grade": "3",
     "description": "Someone with a 'towel' wrapped round them comes with a Notebook to take your order. Now imagine that the order is so 'long' that the writing cascades off the Notebook and onto their 'towel'.",
@@ -4616,9 +4616,9 @@
     "keyword": "Copy",
     "order": 410,
     "elements": [
-      "E-171",
-      "E-205",
-      "E-001"
+          "E-171",
+          "E-205",
+          "E-001"
     ],
     "grade": "3",
     "description": "At the 'slighsotting' competition, this 'slingshot' user appears to have been 'crowned' number 'one'. It turns out no-one could Copy their slingshot skills.",
@@ -4631,8 +4631,8 @@
     "keyword": "Code",
     "order": 411,
     "elements": [
-      "E-007",
-      "E-205"
+          "E-007",
+          "E-205"
     ],
     "grade": "3",
     "description": "This is some elaborate puzzle to get into somewhere. You have to fire with your 'slingshot' into these open 'mouths' with the correct Code in order to get in.",
@@ -4645,8 +4645,8 @@
     "keyword": "Consider",
     "order": 412,
     "elements": [
-      "E-165",
-      "E-205"
+          "E-165",
+          "E-205"
     ],
     "grade": "2",
     "description": "The unassuming 'someone' has to really Consider their choices before they take up their 'slingshot' and fire it.",
@@ -4659,8 +4659,8 @@
     "keyword": "Buy",
     "order": 413,
     "elements": [
-      "E-206",
-      "E-016"
+          "E-206",
+          "E-016"
     ],
     "grade": "2",
     "description": "This kanji shows someone Buying and of course paying in 'shells'. It seems that what they're Buying is expensive as they require a whole 'net' full of 'shells'.",
@@ -4673,10 +4673,10 @@
     "keyword": "Dream",
     "order": 414,
     "elements": [
-      "E-129",
-      "E-206",
-      "E-171",
-      "E-010"
+          "E-129",
+          "E-206",
+          "E-171",
+          "E-010"
     ],
     "grade": "5",
     "description": "This character seems to refer to a Dream-catcher. Made up of a 'net' and dried 'grasses', you hang it over your bed like a 'crown' in the 'evening' in order to catch bad Dreams.",
@@ -4689,8 +4689,8 @@
     "keyword": "Far",
     "order": 415,
     "elements": [
-      "E-207",
-      "E-185"
+          "E-207",
+          "E-185"
     ],
     "grade": "2",
     "description": "Imagine a person who really enjoys knitting. They keep knitting this 'scarf' but won't stop. Years later they're still knitting, with the 'scarf' now stretching Far down the 'road'.",
@@ -4703,8 +4703,8 @@
     "keyword": "Park",
     "order": 416,
     "elements": [
-      "E-176",
-      "E-207"
+          "E-176",
+          "E-207"
     ],
     "grade": "2",
     "description": "This park refers to the place you might go walking. When travelling through the Park in winter, it's best to keep wrapped up, or in this case 'pent in' with a 'scarf'.",
@@ -4717,8 +4717,8 @@
     "keyword": "Revolve",
     "order": 417,
     "elements": [
-      "E-179",
-      "E-208"
+          "E-179",
+          "E-208"
     ],
     "grade": "3",
     "description": "Imagine shifting gears in a 'car'. The wheels start to Revolve quicker and a 'cloud' of dust is kicked up as a result.",
@@ -4731,10 +4731,10 @@
     "keyword": "Rain",
     "order": 418,
     "elements": [
-      "E-001",
-      "E-192",
-      "E-023",
-      "E-020"
+          "E-001",
+          "E-192",
+          "E-023",
+          "E-020"
     ],
     "grade": "1",
     "description": "This kanji is a pictogram of some drops of Rain falling from a raincloud. It is comprised of a 'one', 'hood', 'walking stick' and four 'drops'. Notice that the 'drops' are all written at a slight diagonal unlike in 'sprinkler' where the drops appear to point inwards.",
@@ -4747,8 +4747,8 @@
     "keyword": "Cloud",
     "order": 419,
     "elements": [
-      "E-209",
-      "E-208"
+          "E-209",
+          "E-208"
     ],
     "grade": "2",
     "description": "This is the full kanji for Cloud, containing the 'cloud' element, alongside 'weather'.",
@@ -4761,8 +4761,8 @@
     "keyword": "Snow",
     "order": 420,
     "elements": [
-      "E-209",
-      "E-071"
+          "E-209",
+          "E-071"
     ],
     "grade": "2",
     "description": "This kanji refers to the type of 'weather' where you might need to get out your 'broom'. Imagine someone sweeping away the Snow with their 'broom'.",
@@ -4775,9 +4775,9 @@
     "keyword": "Electricity",
     "order": 421,
     "elements": [
-      "E-209",
-      "E-011",
-      "E-064"
+          "E-209",
+          "E-011",
+          "E-064"
     ],
     "grade": "2",
     "description": "We will meet a related kanji for Thunder later. This kanji refers to Electricity in general. Imagine someone standing in the middle of a 'rice field' in some stormy weather. They've hooked up a 'hook' to a generator in the hopes that lightning will strike it and generate some Electricity.",
@@ -4790,8 +4790,8 @@
     "keyword": "Atmosphere",
     "order": 422,
     "elements": [
-      "E-209",
-      "E-080"
+          "E-209",
+          "E-080"
     ],
     "grade": "S",
     "description": "This Atmosphere covered by this kanji is more so related to the ambiance or vibe. When describing something, the 'weather' can help set the Atmosphere but can only do 'part' of the job. The rest is covered by other aspects, like time of day, location, the people and so on.",
@@ -4804,8 +4804,8 @@
     "keyword": "Earthquake",
     "order": 423,
     "elements": [
-      "E-209",
-      "E-210"
+          "E-209",
+          "E-210"
     ],
     "grade": "S",
     "description": "A very dramatic scene with stormy 'weather' has driven someone into a 'cliffhanger' situation. Imagine them dangling off the edge of a cliff in the middle of a storm. This kanji represents the last thing they'd want in this moment, an Earthquake.",
@@ -4818,9 +4818,9 @@
     "keyword": "Tea",
     "order": 424,
     "elements": [
-      "E-129",
-      "E-211",
-      "E-012"
+          "E-129",
+          "E-211",
+          "E-012"
     ],
     "grade": "2",
     "description": "This kanji shows a unique method of cultivating Tea in order to get the bright green colours associated with matcha. The Tea 'trees' are shaded by an 'umbrella' made of 'grass' reeds in order to promote the grown of bright green chlorophyll. The 'tree' element has its two diagonal strokes detached in this kanji.",
@@ -4833,8 +4833,8 @@
     "keyword": "Meet",
     "order": 425,
     "elements": [
-      "E-211",
-      "E-208"
+          "E-211",
+          "E-208"
     ],
     "grade": "2",
     "description": "When you see the 'clouds' start to Meet, it's probably time you get out your 'umbrella' as a precaution.",
@@ -4847,9 +4847,9 @@
     "keyword": "Picture",
     "order": 426,
     "elements": [
-      "E-046",
-      "E-211",
-      "E-208"
+          "E-046",
+          "E-211",
+          "E-208"
     ],
     "grade": "2",
     "description": "You can't make a Picture with a single piece of 'thread', instead you have to have lots of 'thread' and have them all 'meet' together to form the canvas. Recall from the previous frame that umbrella and cloud form the kanji for Meet.",
@@ -4862,9 +4862,9 @@
     "keyword": "Fit",
     "order": 427,
     "elements": [
-      "E-211",
-      "E-001",
-      "E-007"
+          "E-211",
+          "E-001",
+          "E-007"
     ],
     "grade": "2",
     "description": "Don't confuse this kanji with the one for Same (同). Imagine Fitting an 'umbrella' in place, by placing the pole of the umbrella in a single hole in the ground, here represented by 'one mouth'.",
@@ -4877,8 +4877,8 @@
     "keyword": "Pick up",
     "order": 428,
     "elements": [
-      "E-103",
-      "E-212"
+          "E-103",
+          "E-212"
     ],
     "grade": "3",
     "description": "Imagine one of those toy buckets with different shaped holes and blocks that will only fit through the correctly shaped hole. A child Picks Up a block with their 'fingers' and places them in whichever hole it will 'fit'.",
@@ -4891,8 +4891,8 @@
     "keyword": "Answer",
     "order": 429,
     "elements": [
-      "E-045",
-      "E-212"
+          "E-045",
+          "E-212"
     ],
     "grade": "2",
     "description": "Imagine a 'bamboo' puzzle box. The Answer on how to open it is to make sure all the piece of 'bamboo fit' together.",
@@ -4905,7 +4905,7 @@
     "keyword": "Now",
     "order": 430,
     "elements": [
-      "E-213"
+          "E-213"
     ],
     "grade": "2",
     "description": "The bottom part of this kanji is unique. Fortunately, this kanji is very common, so you shouldn't worry about forgetting its form. If you wish, think of the lowest stroke representing the hands on a clock sheltered by 'one umbrella' to show what time it is Now.",
@@ -4918,8 +4918,8 @@
     "keyword": "Whole",
     "order": 431,
     "elements": [
-      "E-211",
-      "E-172"
+          "E-211",
+          "E-172"
     ],
     "grade": "3",
     "description": "The 'king' is responsible to rallying the citizens of a Whole country under a single 'umbrella'.",
@@ -4932,9 +4932,9 @@
     "keyword": "Gold",
     "order": 432,
     "elements": [
-      "E-211",
-      "E-172",
-      "E-020"
+          "E-211",
+          "E-172",
+          "E-020"
     ],
     "grade": "1",
     "description": "The 'whole' country's economy here is being drip fed by the Gold mine. Just see those 'drip drips' of Gold.",
@@ -4947,8 +4947,8 @@
     "keyword": "Iron",
     "order": 433,
     "elements": [
-      "E-214",
-      "E-147"
+          "E-214",
+          "E-147"
     ],
     "grade": "3",
     "description": "Unlike gold, Iron is a 'metal' that will 'lose' its shine over time as it rusts.",
@@ -4961,8 +4961,8 @@
     "keyword": "Silver",
     "order": 434,
     "elements": [
-      "E-214",
-      "E-215"
+          "E-214",
+          "E-215"
     ],
     "grade": "3",
     "description": "This is the kanji from which the 'silver' element gets its name. As with Iron, the 'metal' element is also here to show us this kanji is related to metals in general.",
@@ -4975,8 +4975,8 @@
     "keyword": "Root",
     "order": 435,
     "elements": [
-      "E-012",
-      "E-215"
+          "E-012",
+          "E-215"
     ],
     "grade": "3",
     "description": "A decroative pine 'tree' is chopped down just above its Roots and covered with bright 'silver' decorations.",
@@ -4989,8 +4989,8 @@
     "keyword": "Eat",
     "order": 436,
     "elements": [
-      "E-211",
-      "E-251"
+          "E-211",
+          "E-251"
     ],
     "grade": "2",
     "description": "Why does food always taste so 'good' when you eat it outside in the shade of an 'umbrella'. This is why many people opt to Eat outside.",
@@ -5003,7 +5003,7 @@
     "keyword": "Bend",
     "order": 437,
     "elements": [
-      "E-217"
+          "E-217"
     ],
     "grade": "3",
     "description": "You might think that the kanji for Bend wouldn't include so many straigh lines. Instead, picture a table with two prongs on it used for Bending things on.",
@@ -5016,8 +5016,8 @@
     "keyword": "Agriculture",
     "order": 438,
     "elements": [
-      "E-217",
-      "E-210"
+          "E-217",
+          "E-210"
     ],
     "grade": "3",
     "description": "If the Agricultural harvest is not good, this farmer resorts to blaming their tools. Not only do the tools have to be thrown out, but the entire 'anvil' is sent 'off the edge of a cliff'.",
@@ -5030,8 +5030,8 @@
     "keyword": "Week",
     "order": 439,
     "elements": [
-      "E-218",
-      "E-185"
+          "E-218",
+          "E-185"
     ],
     "grade": "2",
     "description": "This kanji seems somewhat metaphorical, representing the seven days of the Week as points on a Circumference of a circular 'road'. This relates to the cyclical nature of the Week, once one Week ends, the next Week starts anew.",
@@ -5044,8 +5044,8 @@
     "keyword": "Tone",
     "order": 440,
     "elements": [
-      "E-018",
-      "E-218"
+          "E-018",
+          "E-218"
     ],
     "grade": "3",
     "description": "This kanji has a few meanings, but we will focus on the one relating to a musical 'tone'. A 'circle of tones' is geometric representation of musical Tones in music theory with different notes written along the Circumference. It's important to check your Tone when 'saying' things, so just imagine examining a circle of tones afterwards to make sure you spoke with the correct Tone.",
@@ -5058,8 +5058,8 @@
     "keyword": "Utilise",
     "order": 441,
     "elements": [
-      "E-009",
-      "E-023"
+          "E-009",
+          "E-023"
     ],
     "grade": "2",
     "description": "This kanji seems to show a 'walking stick' being waved in front of the 'moon'. It would seem that the stick here is being Utilised for some arcane purposes.",
@@ -5072,9 +5072,9 @@
     "keyword": "Commute",
     "order": 442,
     "elements": [
-      "E-220",
-      "E-219",
-      "E-185"
+          "E-220",
+          "E-219",
+          "E-185"
     ],
     "grade": "2",
     "description": "Your Commute is disrupted as someone closed the 'road'. They didn't just close it off, the tunnel that you would normally pass through has been 'sealed' shut with a 'screwdriver'.",
@@ -5087,9 +5087,9 @@
     "keyword": "Pain",
     "order": 443,
     "elements": [
-      "E-221",
-      "E-220",
-      "E-219"
+          "E-221",
+          "E-220",
+          "E-219"
     ],
     "grade": "6",
     "description": "After an operation to recover from 'sickness', it's important to 'seal' the wound shut. Not only that, but the wound is further closed with the help of a 'screwdriver' which, as you can imagine, would cause quite an amount of Pain.",
@@ -5102,9 +5102,9 @@
     "keyword": "Ill",
     "order": 444,
     "elements": [
-      "E-221",
-      "E-001",
-      "E-194"
+          "E-221",
+          "E-001",
+          "E-194"
     ],
     "grade": "3",
     "description": "When you're feeling Ill, you're stomach feels the 'sickness' as though there's an extra 'one thing inside' you trying to get out.",
@@ -5117,8 +5117,8 @@
     "keyword": "Next",
     "order": 445,
     "elements": [
-      "E-040",
-      "E-222"
+          "E-040",
+          "E-222"
     ],
     "grade": "3",
     "description": "The 'beggar' is wondering how things could possible get worse, and Next comes the 'ice'.",
@@ -5131,9 +5131,9 @@
     "keyword": "Song",
     "order": 446,
     "elements": [
-      "E-061",
-      "E-061",
-      "E-222"
+          "E-061",
+          "E-061",
+          "E-222"
     ],
     "grade": "2",
     "description": "The lonely 'beggar' has taken on the role of a busker here. They have two 'backpacks' open and is singinging their Song in the hope that a passerby would generously toss a coin into either of the 'backpacks'.",
@@ -5146,8 +5146,8 @@
     "keyword": "Drink",
     "order": 447,
     "elements": [
-      "E-216",
-      "E-222"
+          "E-216",
+          "E-222"
     ],
     "grade": "3",
     "description": "Not only does the 'beggar' have to beg for something to 'eat', here they are begging for something to Drink too.",
@@ -5160,8 +5160,8 @@
     "keyword": "Chase",
     "order": 448,
     "elements": [
-      "E-223",
-      "E-185"
+          "E-223",
+          "E-185"
     ],
     "grade": "3",
     "description": "Ideally you don't want to be in a position where you're being Chased down the 'road' by someone yielding a 'hammer'.",
@@ -5174,9 +5174,9 @@
     "keyword": "Public Building",
     "order": 449,
     "elements": [
-      "E-216",
-      "E-057",
-      "E-223"
+          "E-216",
+          "E-057",
+          "E-223"
     ],
     "grade": "3",
     "description": "Long ago, there were only two types of Public Buildings, somewhere to go to 'eat' and a legal 'house' with a gavel wielding judge, here represented by the 'double-sided hammer'.",
@@ -5189,9 +5189,9 @@
     "keyword": "Valley",
     "order": 450,
     "elements": [
-      "E-004",
-      "E-211",
-      "E-007"
+          "E-004",
+          "E-211",
+          "E-007"
     ],
     "grade": "2",
     "description": "You may relate this kanji to the element for 'gully' but don't get them confused. This is a 'gully' that has been widened into a Valley. Imagine someone opening up an 'umbrella' to push apart the walls of the 'gully' into a full Valley.",
@@ -5204,8 +5204,8 @@
     "keyword": "Contain",
     "order": 451,
     "elements": [
-      "E-057",
-      "E-224"
+          "E-057",
+          "E-224"
     ],
     "grade": "5",
     "description": "We next introduce a small 'house' to our image of the 'valley'. The 'house' Contains everything you would need to survive in such a remote location.",
@@ -5218,8 +5218,8 @@
     "keyword": "Bathe",
     "order": 452,
     "elements": [
-      "E-039",
-      "E-224"
+          "E-039",
+          "E-224"
     ],
     "grade": "4",
     "description": "When choosing where to Bathe, one of the best places to go to is the clean 'waters' of the 'valley'.",
@@ -5232,9 +5232,9 @@
     "keyword": "Melt",
     "order": 453,
     "elements": [
-      "E-039",
-      "E-057",
-      "E-224"
+          "E-039",
+          "E-057",
+          "E-224"
     ],
     "grade": "S",
     "description": "Here, we learn where the 'house in the valley' that contains everything you need gets its 'water' from. After the winter when the ice starts to 'melt', the resulting fresh 'water' is collecting. Just imagine the icicle Melting and dripping from the roof of the 'house'.",
@@ -5247,7 +5247,7 @@
     "keyword": "River",
     "order": 454,
     "elements": [
-      "E-225"
+          "E-225"
     ],
     "grade": "1",
     "description": "A River is here represented by three lines representing the water's currents.",
@@ -5260,8 +5260,8 @@
     "keyword": "State",
     "order": 455,
     "elements": [
-      "E-225",
-      "E-020"
+          "E-225",
+          "E-020"
     ],
     "grade": "3",
     "description": "The State here refers to another adminsitrative region. It is depicted as three settlements, here represented by 'drops' with a 'river' running through it.",
@@ -5274,9 +5274,9 @@
     "keyword": "Stream",
     "order": 456,
     "elements": [
-      "E-039",
-      "E-109",
-      "E-225"
+          "E-039",
+          "E-109",
+          "E-225"
     ],
     "grade": "3",
     "description": "Consider a rather sad seen of an unwanted 'infant' being placed in the waters of a 'stream', their fate left to the currents of the 'river'. As with the kanji for Departure (発), the last stroke of 'river' appears to form a 'human leg'.",
@@ -5289,8 +5289,8 @@
     "keyword": "Bridge",
     "order": 457,
     "elements": [
-      "E-012",
-      "E-226"
+          "E-012",
+          "E-226"
     ],
     "grade": "3",
     "description": "This 'wooden' Bridge appears to be guarded by an ornately scultped 'angel'. The most difficult part of this kanji is probably remembering all the strokes of the relatively unique 'angel' element.",
@@ -5303,8 +5303,8 @@
     "keyword": "Alcohol",
     "order": 458,
     "elements": [
-      "E-039",
-      "E-227"
+          "E-039",
+          "E-227"
     ],
     "grade": "3",
     "description": "You put some 'water' into this magic 'bottle', and after several weeks of waiting, the water turns to Alcohol.",
@@ -5317,8 +5317,8 @@
     "keyword": "Distribute",
     "order": 459,
     "elements": [
-      "E-227",
-      "E-159"
+          "E-227",
+          "E-159"
     ],
     "grade": "3",
     "description": "Imagine a bartender has a huge number of 'bottle' to Distribute, and to do it, they use a long 'snake'. Imagine using the snake's tail to round up the bottles and slide them down the bar table.",
@@ -5331,7 +5331,7 @@
     "keyword": "Flat",
     "order": 460,
     "elements": [
-      "E-228"
+          "E-228"
     ],
     "grade": "3",
     "description": "This kanji appears to show a set of scales that are currently equally balanced and hence Flat.",
@@ -5344,8 +5344,8 @@
     "keyword": "Evaluate",
     "order": 461,
     "elements": [
-      "E-018",
-      "E-228"
+          "E-018",
+          "E-228"
     ],
     "grade": "5",
     "description": "If you want to Evaluate something fairly, you have to get straight to the point and 'say' it 'flat'.",
@@ -5358,8 +5358,8 @@
     "keyword": "Morning",
     "order": 462,
     "elements": [
-      "E-229",
-      "E-009"
+          "E-229",
+          "E-009"
     ],
     "grade": "2",
     "description": "This is the kanji from which the 'morning' element gets its name. It's accompanied by the setting 'moon' on the right, giving way to the early moning sun which forms part of the 'morning' element.",
@@ -5372,9 +5372,9 @@
     "keyword": "Trunk",
     "order": 463,
     "elements": [
-      "E-229",
-      "E-211",
-      "E-201"
+          "E-229",
+          "E-211",
+          "E-201"
     ],
     "grade": "5",
     "description": "The Trunk referenced here is not just a tree trunk, but the main part of a body too. A new electric train line has been built that runs through the Trunk of the city. It only runs in the 'morning' and has a unique way of running whereby electricity is sent along a 'clothes line' that runs above the train line, and down an 'umbrella' that is attched to the top of the train and contacts the 'clothes line'. This kanji is used in the word for 'shinkansen', Japan's high speed rail network.",
@@ -5387,9 +5387,9 @@
     "keyword": "Capital",
     "order": 464,
     "elements": [
-      "E-036",
-      "E-007",
-      "E-026"
+          "E-036",
+          "E-007",
+          "E-026"
     ],
     "grade": "2",
     "description": "This kanji, much like High (高), represents a building, although this one is much 'smaller' as denoted by the small element. This kanji refers to the buildings contained within the Capital city.",
@@ -5402,8 +5402,8 @@
     "keyword": "Scenery",
     "order": 465,
     "elements": [
-      "E-008",
-      "E-230"
+          "E-008",
+          "E-230"
     ],
     "grade": "4",
     "description": "Imagine going up a hill and looking out over a scenic sunset. The Scenery consists of a 'sun' setting over the 'capital'.",
@@ -5416,8 +5416,8 @@
     "keyword": "Market",
     "order": 466,
     "elements": [
-      "E-036",
-      "E-202"
+          "E-036",
+          "E-202"
     ],
     "grade": "2",
     "description": "You can buy all sorts of things at a market, but this one seems to focus on 'pot lids' and especially 'towels'. Imagine a vendor banging their 'pot lid' inviting customers to check out their array of beautiful 'towels'.",
@@ -5430,8 +5430,8 @@
     "keyword": "Older sister",
     "order": 467,
     "elements": [
-      "E-123",
-      "E-231"
+          "E-123",
+          "E-231"
     ],
     "grade": "2",
     "description": "Unlike a younger sister, the Older Sister is a 'woman' who is now old enough to go and work at the 'market'.",
@@ -5444,8 +5444,8 @@
     "keyword": "Study",
     "order": 468,
     "elements": [
-      "E-232",
-      "E-124"
+          "E-232",
+          "E-124"
     ],
     "grade": "1",
     "description": "A 'child' in a 'schoolhouse' is obviously Studying. Make sure not to confuse this kanji with Character (字).",
@@ -5458,8 +5458,8 @@
     "keyword": "Management",
     "order": 469,
     "elements": [
-      "E-232",
-      "E-254"
+          "E-232",
+          "E-254"
     ],
     "grade": "5",
     "description": "Of course the teachers are important, but the real 'backbone' of a 'schoolhouse' is the Management.",
@@ -5472,8 +5472,8 @@
     "keyword": "Shinto Shrine",
     "order": 470,
     "elements": [
-      "E-057",
-      "E-254"
+          "E-057",
+          "E-254"
     ],
     "grade": "3",
     "description": "In a religious household, the Shinto Shrine forms the 'backbone' of the 'house'.",
@@ -5486,8 +5486,8 @@
     "keyword": "Centre",
     "order": 471,
     "elements": [
-      "E-007",
-      "E-125"
+          "E-007",
+          "E-125"
     ],
     "grade": "3",
     "description": "This 'big mouth' just wants to be the Centre of attention. Notice the doubling up of 'big' with the lower stroke of 'mouth'.",
@@ -5500,7 +5500,7 @@
     "keyword": "Going",
     "order": 472,
     "elements": [
-      "E-234"
+          "E-234"
     ],
     "grade": "2",
     "description": "This is the kanji used in the very common verb To Go among other common words. You may see this as an image of walking feet, or a bridge that is Going somewhere.",
@@ -5513,8 +5513,8 @@
     "keyword": "Wait",
     "order": 473,
     "elements": [
-      "E-234",
-      "E-076"
+          "E-234",
+          "E-076"
     ],
     "grade": "3",
     "description": "It is widely known that people will spend a lot of time Waiting at 'crossings', which is why a lot of 'temples' get built at the 'crossings' to entice people in.",
@@ -5527,9 +5527,9 @@
     "keyword": "After",
     "order": 474,
     "elements": [
-      "E-234",
-      "E-235",
-      "E-095"
+          "E-234",
+          "E-235",
+          "E-095"
     ],
     "grade": "2",
     "description": "When the 'cocoon' starts developing 'walking legs', you know that the insect inside will soon emerge. The 'crossing' here represents the metaphorical crossing into the new life After emerging from the 'cocoon'",
@@ -5542,8 +5542,8 @@
     "keyword": "Duty",
     "order": 475,
     "elements": [
-      "E-234",
-      "E-236"
+          "E-234",
+          "E-236"
     ],
     "grade": "3",
     "description": "A soldier at the border 'crossing' with 'missiles' in their hand stands ready to defend their territory. This kanji focuses on the Duty of the individual holding the 'missile'.",
@@ -5556,8 +5556,8 @@
     "keyword": "Throw",
     "order": 476,
     "elements": [
-      "E-103",
-      "E-236"
+          "E-103",
+          "E-236"
     ],
     "grade": "3",
     "description": "This is a very small 'missile', small enough to Throw with only your 'fingers'.",
@@ -5570,8 +5570,8 @@
     "keyword": "Run",
     "order": 477,
     "elements": [
-      "E-059",
-      "E-127"
+          "E-059",
+          "E-127"
     ],
     "grade": "2",
     "description": "Running shoes that spend a lot of time in the 'dirt' often need 'mending'. This form was originally a pictogram of someone running.",
@@ -5584,8 +5584,8 @@
     "keyword": "Awaken",
     "order": 478,
     "elements": [
-      "E-237",
-      "E-159"
+          "E-237",
+          "E-159"
     ],
     "grade": "3",
     "description": "You'll be safe if you tread lightly, but if you 'run', you'll Awaken the 'snakes'.",
@@ -5598,8 +5598,8 @@
     "keyword": "Section",
     "order": 479,
     "elements": [
-      "E-196",
-      "E-238"
+          "E-196",
+          "E-238"
     ],
     "grade": "3",
     "description": "The lowly 'suburbs' are the Section of the town where you'll see the people 'muzzled' and unable to speak up for themselves due to their unfortunate circumstances.",
@@ -5612,8 +5612,8 @@
     "keyword": "Metropolitan",
     "order": 480,
     "elements": [
-      "E-165",
-      "E-238"
+          "E-165",
+          "E-238"
     ],
     "grade": "3",
     "description": "This is the humble origin of many a protagonist. An unassuming 'someone' lives in the lowly 'suburbs' in a Metropolitan Area somewhere before their heroic fate is revealed to them.",
@@ -5626,7 +5626,7 @@
     "keyword": "Sentence",
     "order": 481,
     "elements": [
-      "E-239"
+          "E-239"
     ],
     "grade": "1",
     "description": "These four strokes represent a written Sentence. Think of someone who ends every Sentence in their texts with an 'x'.",
@@ -5639,8 +5639,8 @@
     "keyword": "Oppose",
     "order": 482,
     "elements": [
-      "E-239",
-      "E-074"
+          "E-239",
+          "E-074"
     ],
     "grade": "3",
     "description": "The 'glue' factory has been getting lots of Opposition recently. Just look at the length of the ranting 'sentences' in the most recent complaint letter.",
@@ -5653,8 +5653,8 @@
     "keyword": "Style",
     "order": 483,
     "elements": [
-      "E-240",
-      "E-056"
+          "E-240",
+          "E-056"
     ],
     "grade": "3",
     "description": "A lot of 'craftspeople' were involed in deciding what Style of decorations to have at the 'ceremony'. Pay attention to the stroke order when another element appears alongside the 'ceremony' element.",
@@ -5667,8 +5667,8 @@
     "keyword": "Substitute",
     "order": 484,
     "elements": [
-      "E-038",
-      "E-240"
+          "E-038",
+          "E-240"
     ],
     "grade": "3",
     "description": "This 'person' couldn't make it to the 'ceremony' so had to send a Substitute of themselves. It wouldn't be a big deal if it wasn't for the fact that the whole 'ceremony' was centred around the chosen 'person'.",
@@ -5681,9 +5681,9 @@
     "keyword": "Feel",
     "order": 485,
     "elements": [
-      "E-241",
-      "E-007",
-      "E-044"
+          "E-241",
+          "E-007",
+          "E-044"
     ],
     "grade": "3",
     "description": "You'll definitely Feel a lot when you watch the 'march'. Just imagine the marchers chanting with their open 'mouths' and speaking from their 'hearts'.",
@@ -5696,8 +5696,8 @@
     "keyword": "Bad",
     "order": 486,
     "elements": [
-      "E-007",
-      "E-044"
+          "E-007",
+          "E-044"
     ],
     "grade": "3",
     "description": "We will see the top part of this kanji later, this kanji is worth learning on its own regardless. Before saying something Bad, listen a moment to your 'heart' and close up your 'mouth' with two bars.",
@@ -5710,7 +5710,7 @@
     "keyword": "Festival",
     "order": 487,
     "elements": [
-      "E-242"
+          "E-242"
     ],
     "grade": "3",
     "description": "What 'festival' is complete without an 'altar'. The element at the top visually represents the bunting that goes along with the 'festival'.",
@@ -5723,8 +5723,8 @@
     "keyword": "Inspect",
     "order": 488,
     "elements": [
-      "E-057",
-      "E-242"
+          "E-057",
+          "E-242"
     ],
     "grade": "4",
     "description": "Someone is making too much noise at their 'house party' and the neighbours have sent over some Insepectors to Inspect what's going on.",
@@ -5737,9 +5737,9 @@
     "keyword": "Clothes",
     "order": 489,
     "elements": [
-      "E-009",
-      "E-243",
-      "E-120"
+          "E-009",
+          "E-243",
+          "E-120"
     ],
     "grade": "3",
     "description": "Here we have the perfect arrangements for a date. We have an auspicious full 'moon', a 'stamped' love letter and the promise of some 'hand holding'. But before all that, it's important to pick out the right Clothes to woo your lover.",
@@ -5752,10 +5752,10 @@
     "keyword": "Fate",
     "order": 490,
     "elements": [
-      "E-211",
-      "E-001",
-      "E-007",
-      "E-243"
+          "E-211",
+          "E-001",
+          "E-007",
+          "E-243"
     ],
     "grade": "3",
     "description": "Our Fate looms over each of us like a personal 'umbrella'. It has been signed and sealed with a personal 'stamp' and not 'one mouth' can change it.",
@@ -5768,9 +5768,9 @@
     "keyword": "South",
     "order": 491,
     "elements": [
-      "E-006",
-      "E-192",
-      "E-252"
+          "E-006",
+          "E-192",
+          "E-252"
     ],
     "grade": "2",
     "description": "This is the second kanji using the 'lamb' element. The sacrificial 'lambs' are tired of being sacrificed and are escaping to the tropical South. To hide their identities they cloak themselves in 'hoods' and carry 'crosses' to prey for sanctuary",
@@ -5783,7 +5783,7 @@
     "keyword": "West",
     "order": 492,
     "elements": [
-      "E-245"
+          "E-245"
     ],
     "grade": "2",
     "description": "In the wild 'west', the cowboys won't stop drinking in the dry heat of the desert. There's not even any liquid left left in this bottle.",
@@ -5796,8 +5796,8 @@
     "keyword": "Thick",
     "order": 493,
     "elements": [
-      "E-125",
-      "E-020"
+          "E-125",
+          "E-020"
     ],
     "grade": "2",
     "description": "This kanji was deliberately delayed so as not to confuse it with the kanji for Dog (犬) which contains the same element, only the drop is in a different place.",
@@ -5810,8 +5810,8 @@
     "keyword": "Yen",
     "order": 494,
     "elements": [
-      "E-192",
-      "E-070"
+          "E-192",
+          "E-070"
     ],
     "grade": "1",
     "description": "This kanji appears to be a unique doubling up of 'hood' and 'mosaic' and is used for the Japanese currency, the Yen.",
@@ -5824,7 +5824,7 @@
     "keyword": "Fur",
     "order": 495,
     "elements": [
-      "E-246"
+          "E-246"
     ],
     "grade": "2",
     "description": "A doubling up of 'hand' and 'hook' creates the kanji for Fur. This kanji can actually refer to human hair or animal fur and is a pictogram of strands of hair.",
@@ -5837,7 +5837,7 @@
     "keyword": "Noon",
     "order": 496,
     "elements": [
-      "E-247"
+          "E-247"
     ],
     "grade": "2",
     "description": "A 'clothes line' with a singe 'drop' of water implying something that's not yet been out long enough to dry completely. This kanji is used for the point where AM turns to PM, otherwise known as Noon. Leave the 'clothes line' up a bit longer, as it'll still be dripping by Noon.",
@@ -5850,8 +5850,8 @@
     "keyword": "World",
     "order": 497,
     "elements": [
-      "E-011",
-      "E-038"
+          "E-011",
+          "E-038"
     ],
     "grade": "3",
     "description": "A 'rice field', a 'person' and two extra strokes previously seen in 'two hands' make up the kanji for World. There's a common myth of the World forming on the shell of a turtle, so you may want to see this as a pictogram of turtle with its shell represented by the 'rice field'. This is not the true origin of this kanji, however.",
@@ -5875,9 +5875,9 @@
     "keyword": "Business",
     "order": 499,
     "elements": [
-      "E-248",
-      "E-160",
-      "E-012"
+          "E-248",
+          "E-160",
+          "E-012"
     ],
     "grade": "3",
     "description": "At the top we have the 'chandlier' element represented by the first five strokes. The mass of strokes below can be seen as a doubling up of 'sheep' (羊) and 'tree' (木), with the tree's roots coming out of the bottom of the sheep. Picture some important Business people sitting in a fancy room complete with a 'chandlier' which is far removed from reality. Today's Business agenda is to sort out what to do with all these 'wooden sheep' here representing idle members of the public.",
@@ -5890,8 +5890,8 @@
     "keyword": "Happiness",
     "order": 500,
     "elements": [
-      "E-059",
-      "E-252"
+          "E-059",
+          "E-252"
     ],
     "grade": "3",
     "description": "The first kanji to contain 'lamb' will be the kanji for Happiness. Here a 'lamb' is sacrificed and buried under the 'earth' in the hopes of bringing Happiness to the gods.",
@@ -5904,8 +5904,8 @@
     "keyword": "Climax",
     "order": 500,
     "elements": [
-      "E-107",
-      "E-059"
+          "E-107",
+          "E-059"
     ],
     "grade": "6",
     "description": "This kanji shows a picture of an arrow dug into the 'earth', which came to stand for the idea of something reaching the end of its joruney, or a Climax. The arrow has here morphed into a 'shoulder' denoting the rather morbid Climax of our own mortality when our 'shoulders' hit the 'earth'.",
@@ -5918,8 +5918,8 @@
     "keyword": "Possible",
     "order": 500,
     "elements": [
-      "E-060",
-      "E-007"
+          "E-060",
+          "E-007"
     ],
     "grade": "5",
     "description": "It is indeed possible to get your daily intake of iron by putting 'nails' in your 'mouth'.",
@@ -5932,8 +5932,8 @@
     "keyword": "Good",
     "order": 500,
     "elements": [
-      "E-020",
-      "E-215"
+          "E-020",
+          "E-215"
     ],
     "grade": "4",
     "description": "As a form of behaviour management, the parent says to their child: now, if you be Good, you'll get a 'drop of silver'. Remember the extra 'drop' of goodness here.",
@@ -5946,8 +5946,8 @@
     "keyword": "Lack",
     "order": 500,
     "elements": [
-      "E-069",
-      "E-038"
+          "E-069",
+          "E-038"
     ],
     "grade": "4",
     "description": "Here, we see a 'person' who has been all 'bound up' and Lacks the ability to do anything themselves.",
@@ -5960,9 +5960,9 @@
     "keyword": "Circumference",
     "order": 500,
     "elements": [
-      "E-192",
-      "E-059",
-      "E-007"
+          "E-192",
+          "E-059",
+          "E-007"
     ],
     "grade": "4",
     "description": "When choosing the right 'hood' its important to pick one with the right Circumference for your head. You want it to protect your hair from getting 'dirt' in it and leave a hole for your 'mouth'. You may notice the relationship this inside of this kanji shares with the 'scarf' element.",
@@ -5986,8 +5986,8 @@
     "keyword": "Private",
     "order": 500,
     "elements": [
-      "E-136",
-      "E-104"
+          "E-136",
+          "E-104"
     ],
     "grade": "6",
     "description": "This kanji represents the most neutral and basic of the many first person pronouns in Japanese. Additionally, it also refers to things such as companies that are private rather than public. Imagine a busy 'wheat' market where everyone is haggling over the price of wheat stocks. Suddenly here comes the Private company, who 'elbows' everyone aside to declare their offer.",
@@ -6000,12 +6000,6341 @@
     "keyword": "Compare",
     "order": 500,
     "elements": [
-      "E-072",
-      "E-072"
+          "E-072",
+          "E-072"
     ],
     "grade": "6",
     "description": "The 'two spoons' from the previous frame are now laid side by side instead of back to back. This kanji carries the keyword 'compare'. Fortunately the two spoons do indeed look slightly different, so imagine some comparing the differences between the 'two spoons'.",
     "same_element": "E-255",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0509",
+    "character": "完",
+    "keyword": "Perfect",
+    "order": 509,
+    "elements": ["E-057", "E-091"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0510",
+    "character": "官",
+    "keyword": "Beaureaucrat",
+    "order": 510,
+    "elements": ["E-057", "E-223"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0511",
+    "character": "泉",
+    "keyword": "Fountain",
+    "order": 511,
+    "elements": ["E-021", "E-039"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0512",
+    "character": "永",
+    "keyword": "Eternity",
+    "order": 512,
+    "elements": ["E-020", "E-039"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0513",
+    "character": "灰",
+    "keyword": "Ashes",
+    "order": 513,
+    "elements": ["E-119", "E-043"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0514",
+    "character": "孝",
+    "keyword": "Filial piety",
+    "order": 514,
+    "elements": ["E-165", "E-124"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0515",
+    "character": "軍",
+    "keyword": "army",
+    "order": 515,
+    "elements": ["E-171", "E-179"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0516",
+    "character": "皆",
+    "keyword": "everyone",
+    "order": 516,
+    "elements": ["E-255", "E-021"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0517",
+    "character": "占",
+    "keyword": "fortune telling",
+    "order": 517,
+    "elements": ["E-028", "E-007"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0518",
+    "character": "延",
+    "keyword": "prolong",
+    "order": 518,
+    "elements": ["E-020", "E-029", "E-187"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0519",
+    "character": "雷",
+    "keyword": "thunder",
+    "order": 519,
+    "elements": ["E-209", "E-011"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0520",
+    "character": "亜",
+    "keyword": "Asia",
+    "order": 520,
+    "elements": [],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0521",
+    "character": "束",
+    "keyword": "bundle",
+    "order": 521,
+    "elements": ["E-186"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0522",
+    "character": "尺",
+    "keyword": "measure of length",
+    "order": 522,
+    "elements": ["E-151"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0523",
+    "character": "己",
+    "keyword": "self",
+    "order": 523,
+    "elements": ["E-159"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0524",
+    "character": "及",
+    "keyword": "extend",
+    "order": 524,
+    "elements": ["E-112"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0525",
+    "character": "付",
+    "keyword": "attach",
+    "order": 525,
+    "elements": ["E-038", "E-074"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0526",
+    "character": "築",
+    "keyword": "fabricate",
+    "order": 526,
+    "elements": ["E-045", "E-056", "E-052", "E-020", "E-012"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0527",
+    "character": "加",
+    "keyword": "add",
+    "order": 527,
+    "elements": ["E-017", "E-007"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0528",
+    "character": "減",
+    "keyword": "decrease",
+    "order": 528,
+    "elements": ["E-039", "E-241", "E-007"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0529",
+    "character": "続",
+    "keyword": "continue",
+    "order": 529,
+    "elements": ["E-046", "E-122", "E-171", "E-088"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0530",
+    "character": "包",
+    "keyword": "wrap",
+    "order": 530,
+    "elements": ["E-069", "E-159"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0531",
+    "character": "散",
+    "keyword": "scatter",
+    "order": 531,
+    "elements": ["E-130", "E-009", "E-166"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0532",
+    "character": "結",
+    "keyword": "tie",
+    "order": 532,
+    "elements": ["E-046", "E-122", "E-007"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0533",
+    "character": "張",
+    "keyword": "stretch",
+    "order": 533,
+    "elements": ["E-062", "E-204"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0534",
+    "character": "拡",
+    "keyword": "broaden",
+    "order": 534,
+    "elements": ["E-103", "E-177", "E-104"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0535",
+    "character": "縮",
+    "keyword": "shrink",
+    "order": 535,
+    "elements": ["E-046", "E-057", "E-038", "E-022"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0536",
+    "character": "混",
+    "keyword": "mix",
+    "order": 536,
+    "elements": ["E-039", "E-008", "E-255"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0537",
+    "character": "洗",
+    "keyword": "wash",
+    "order": 537,
+    "elements": ["E-039", "E-049", "E-088"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0538",
+    "character": "映",
+    "keyword": "reflect",
+    "order": 538,
+    "elements": ["E-008", "E-233"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0539",
+    "character": "破",
+    "keyword": "rip",
+    "order": 539,
+    "elements": ["E-014", "E-162"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0540",
+    "character": "燃",
+    "keyword": "burn",
+    "order": 540,
+    "elements": ["E-043", "E-009", "E-126", "E-043"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0541",
+    "character": "折",
+    "keyword": "fold",
+    "order": 541,
+    "elements": ["E-103", "E-198"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0542",
+    "character": "割",
+    "keyword": "divide",
+    "order": 542,
+    "elements": ["E-057", "E-131", "E-007", "E-079"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0543",
+    "character": "捨",
+    "keyword": "discard",
+    "order": 543,
+    "elements": ["E-103", "E-211", "E-059", "E-007"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0544",
+    "character": "殺",
+    "keyword": "kill",
+    "order": 544,
+    "elements": ["E-067", "E-136", "E-236"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0545",
+    "character": "覚",
+    "keyword": "remember",
+    "order": 545,
+    "elements": ["E-232", "E-089"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0546",
+    "character": "試",
+    "keyword": "try out",
+    "order": 546,
+    "elements": ["E-018", "E-240", "E-056"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0547",
+    "character": "連",
+    "keyword": "take along",
+    "order": 547,
+    "elements": ["E-179", "E-185"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0548",
+    "character": "願",
+    "keyword": "request",
+    "order": 548,
+    "elements": ["E-119", "E-021", "E-026", "E-128"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0549",
+    "character": "告",
+    "keyword": "tell",
+    "order": 549,
+    "elements": ["E-049", "E-007"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0550",
+    "character": "造",
+    "keyword": "create",
+    "order": 550,
+    "elements": ["E-049", "E-007", "E-185"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0551",
+    "character": "寄",
+    "keyword": "approach",
+    "order": 551,
+    "elements": ["E-057", "E-125", "E-061"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0552",
+    "character": "導",
+    "keyword": "guide",
+    "order": 552,
+    "elements": ["E-101", "E-185", "E-074"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0553",
+    "character": "慣",
+    "keyword": "get used to",
+    "order": 553,
+    "elements": ["E-044", "E-033", "E-016"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0554",
+    "character": "断",
+    "keyword": "refuse",
+    "order": 554,
+    "elements": ["E-140", "E-064", "E-198"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0555",
+    "character": "呼",
+    "keyword": "call",
+    "order": 555,
+    "elements": ["E-007", "E-144"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0556",
+    "character": "招",
+    "keyword": "beckon",
+    "order": 556,
+    "elements": ["E-103", "E-079", "E-007"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0557",
+    "character": "現",
+    "keyword": "appear",
+    "order": 557,
+    "elements": ["E-172", "E-089"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0558",
+    "character": "応",
+    "keyword": "respond",
+    "order": 558,
+    "elements": ["E-177", "E-044"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0559",
+    "character": "防",
+    "keyword": "prevent",
+    "order": 559,
+    "elements": ["E-174", "E-188"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0560",
+    "character": "移",
+    "keyword": "shift",
+    "order": 560,
+    "elements": ["E-136", "E-010"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0561",
+    "character": "探",
+    "keyword": "look for",
+    "order": 561,
+    "elements": ["E-103", "E-171", "E-088", "E-012"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0562",
+    "character": "操",
+    "keyword": "manipulate",
+    "order": 562,
+    "elements": ["E-103", "E-007", "E-012"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0563",
+    "character": "座",
+    "keyword": "sit",
+    "order": 563,
+    "elements": ["E-177", "E-038", "E-059"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0564",
+    "character": "射",
+    "keyword": "shoot",
+    "order": 564,
+    "elements": ["E-075", "E-074"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0565",
+    "character": "奮",
+    "keyword": "invigorate",
+    "order": 565,
+    "elements": ["E-125", "E-150", "E-017"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0566",
+    "character": "暴",
+    "keyword": "outburst",
+    "order": 566,
+    "elements": ["E-008", "E-098", "E-023", "E-102"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0567",
+    "character": "乱",
+    "keyword": "chaos",
+    "order": 567,
+    "elements": ["E-115", "E-064"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0568",
+    "character": "検",
+    "keyword": "Examine",
+    "order": 568,
+    "elements": ["E-012", "E-256"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0569",
+    "character": "険",
+    "keyword": "Precipitous",
+    "order": 569,
+    "elements": ["E-174", "E-256"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0570",
+    "character": "験",
+    "keyword": "Verify",
+    "order": 570,
+    "elements": ["E-152", "E-256"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0571",
+    "character": "剣",
+    "keyword": "Double-Edged Sword",
+    "order": 571,
+    "elements": ["E-256", "E-079"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0572",
+    "character": "支",
+    "keyword": "Support",
+    "order": 572,
+    "elements": ["E-257"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0573",
+    "character": "技",
+    "keyword": "Skill",
+    "order": 573,
+    "elements": ["E-103", "E-257"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0574",
+    "character": "責",
+    "keyword": "Blame",
+    "order": 574,
+    "elements": ["E-258"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0575",
+    "character": "績",
+    "keyword": "Results",
+    "order": 575,
+    "elements": ["E-046", "E-258"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0576",
+    "character": "功",
+    "keyword": "Achievement",
+    "order": 576,
+    "elements": ["E-056", "E-017"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0577",
+    "character": "徒",
+    "keyword": "Pupil",
+    "order": 577,
+    "elements": ["E-234", "E-237"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0578",
+    "character": "卒",
+    "keyword": "Graduate",
+    "order": 578,
+    "elements": ["E-036", "E-038", "E-006"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0579",
+    "character": "博",
+    "keyword": "Doctorate",
+    "order": 579,
+    "elements": ["E-006", "E-011", "E-074", "E-020"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0580",
+    "character": "訓",
+    "keyword": "Instruction",
+    "order": 580,
+    "elements": ["E-018", "E-225"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0581",
+    "character": "歴",
+    "keyword": "Curriculum",
+    "order": 581,
+    "elements": ["E-119", "E-136", "E-029"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0582",
+    "character": "紀",
+    "keyword": "Era",
+    "order": 582,
+    "elements": ["E-046", "E-159"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0583",
+    "character": "伝",
+    "keyword": "Convey",
+    "order": 583,
+    "elements": ["E-038", "E-208"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0584",
+    "character": "得",
+    "keyword": "Acquire",
+    "order": 584,
+    "elements": ["E-234", "E-008", "E-001", "E-074"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0585",
+    "character": "授",
+    "keyword": "Instruct",
+    "order": 585,
+    "elements": ["E-103", "E-164", "E-120"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0586",
+    "character": "芸",
+    "keyword": "Art",
+    "order": 586,
+    "elements": ["E-129", "E-208"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0587",
+    "character": "術",
+    "keyword": "Technique",
+    "order": 587,
+    "elements": ["E-234", "E-259"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0588",
+    "character": "述",
+    "keyword": "State, Express",
+    "order": 588,
+    "elements": ["E-185", "E-259"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0589",
+    "character": "唱",
+    "keyword": "Chant",
+    "order": 589,
+    "elements": ["E-007", "E-008"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0590",
+    "character": "演",
+    "keyword": "Perform",
+    "order": 590,
+    "elements": ["E-039", "E-057", "E-001", "E-138", "E-097"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0591",
+    "character": "奏",
+    "keyword": "Play Music",
+    "order": 591,
+    "elements": ["E-135", "E-175"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0592",
+    "character": "律",
+    "keyword": "Rhythm",
+    "order": 592,
+    "elements": ["E-234", "E-078"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0593",
+    "character": "無",
+    "keyword": "Nothing",
+    "order": 593,
+    "elements": ["E-260", "E-043"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0594",
+    "character": "舞",
+    "keyword": "Dance",
+    "order": 594,
+    "elements": ["E-260", "E-010", "E-261"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0595",
+    "character": "降",
+    "keyword": "Descend",
+    "order": 595,
+    "elements": ["E-174", "E-095", "E-261"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0596",
+    "character": "虎",
+    "keyword": "Tiger",
+    "order": 596,
+    "elements": ["E-262"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0597",
+    "character": "劇",
+    "keyword": "Drama",
+    "order": 597,
+    "elements": ["E-262", "E-156", "E-079"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0598",
+    "character": "能",
+    "keyword": "Ability",
+    "order": 598,
+    "elements": ["E-263"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0599",
+    "character": "熊",
+    "keyword": "Bear",
+    "order": 599,
+    "elements": ["E-263", "E-043"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0600",
+    "character": "俳",
+    "keyword": "Actor",
+    "order": 600,
+    "elements": ["E-038", "E-121"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0601",
+    "character": "片",
+    "keyword": "One-Sided",
+    "order": 601,
+    "elements": ["E-264"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0602",
+    "character": "版",
+    "keyword": "Printing Block",
+    "order": 602,
+    "elements": ["E-264", "E-250"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0603",
+    "character": "冊",
+    "keyword": "Counter For Books",
+    "order": 603,
+    "elements": ["E-265"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0604",
+    "character": "典",
+    "keyword": "Classic",
+    "order": 604,
+    "elements": ["E-265", "E-097"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0605",
+    "character": "課",
+    "keyword": "Chapter",
+    "order": 605,
+    "elements": ["E-018", "E-300"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0606",
+    "character": "句",
+    "keyword": "Phrase",
+    "order": 606,
+    "elements": ["E-069", "E-007"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0607",
+    "character": "巻",
+    "keyword": "Scroll",
+    "order": 607,
+    "elements": ["E-144", "E-159"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0608",
+    "character": "訳",
+    "keyword": "Translate",
+    "order": 608,
+    "elements": ["E-018", "E-151"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0609",
+    "character": "詞",
+    "keyword": "Type Of Word",
+    "order": 609,
+    "elements": ["E-018", "E-200", "E-001", "E-007"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0610",
+    "character": "誌",
+    "keyword": "Magazine",
+    "order": 610,
+    "elements": ["E-018", "E-122", "E-044"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0611",
+    "character": "宗",
+    "keyword": "Religion",
+    "order": 611,
+    "elements": ["E-057", "E-048"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0612",
+    "character": "仏",
+    "keyword": "Buddha",
+    "order": 612,
+    "elements": ["E-038", "E-104"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0613",
+    "character": "宇",
+    "keyword": "Cosmos",
+    "order": 613,
+    "elements": [],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0614",
+    "character": "宙",
+    "keyword": "Space",
+    "order": 614,
+    "elements": ["E-057", "E-138"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0615",
+    "character": "仁",
+    "keyword": "Kindness",
+    "order": 615,
+    "elements": ["E-038", "E-001", "E-001"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0616",
+    "character": "徳",
+    "keyword": "Benevolence",
+    "order": 616,
+    "elements": ["E-234", "E-006", "E-206", "E-044"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0617",
+    "character": "善",
+    "keyword": "Virtue",
+    "order": 617,
+    "elements": ["E-160", "E-214", "E-007"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0618",
+    "character": "慮",
+    "keyword": "Prudence",
+    "order": 618,
+    "elements": ["E-262", "E-011", "E-044"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0619",
+    "character": "勤",
+    "keyword": "Diligence",
+    "order": 619,
+    "elements": ["E-266", "E-017"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0620",
+    "character": "我",
+    "keyword": "Ego",
+    "order": 620,
+    "elements": ["E-267"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0621",
+    "character": "義",
+    "keyword": "Righteousness",
+    "order": 621,
+    "elements": ["E-160", "E-267"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0622",
+    "character": "議",
+    "keyword": "Deliberation",
+    "order": 622,
+    "elements": ["E-018", "E-160", "E-267"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0623",
+    "character": "説",
+    "keyword": "Theory",
+    "order": 623,
+    "elements": ["E-018", "E-268"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0624",
+    "character": "税",
+    "keyword": "Tax",
+    "order": 624,
+    "elements": ["E-136", "E-268"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0625",
+    "character": "再",
+    "keyword": "Again",
+    "order": 625,
+    "elements": ["E-172", "E-192"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0626",
+    "character": "構",
+    "keyword": "Construct",
+    "order": 626,
+    "elements": ["E-012", "E-269"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0627",
+    "character": "講",
+    "keyword": "Lecture",
+    "order": 627,
+    "elements": ["E-018", "E-269"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0628",
+    "character": "論",
+    "keyword": "Argument",
+    "order": 628,
+    "elements": ["E-018", "E-211", "E-001", "E-270"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0629",
+    "character": "編",
+    "keyword": "Compile",
+    "order": 629,
+    "elements": ["E-046", "E-270"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0630",
+    "character": "推",
+    "keyword": "Infer",
+    "order": 630,
+    "elements": ["E-103", "E-150"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0631",
+    "character": "認",
+    "keyword": "Recognise",
+    "order": 631,
+    "elements": ["E-018", "E-079", "E-020", "E-044"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0632",
+    "character": "基",
+    "keyword": "Fundamentals",
+    "order": 632,
+    "elements": ["E-191", "E-059"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0633",
+    "character": "疑",
+    "keyword": "Doubt",
+    "order": 633,
+    "elements": ["E-072", "E-063", "E-220", "E-271"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0634",
+    "character": "礎",
+    "keyword": "Cornerstone",
+    "order": 634,
+    "elements": ["E-014", "E-012", "E-271"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0635",
+    "character": "誕",
+    "keyword": "Born",
+    "order": 635,
+    "elements": ["E-018", "E-020", "E-029", "E-187"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0636",
+    "character": "健",
+    "keyword": "Healthy",
+    "order": 636,
+    "elements": ["E-038", "E-187", "E-078"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0637",
+    "character": "康",
+    "keyword": "Ease",
+    "order": 637,
+    "elements": ["E-119", "E-071", "E-102"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0638",
+    "character": "旧",
+    "keyword": "Old Times",
+    "order": 638,
+    "elements": ["E-023", "E-008"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0639",
+    "character": "児",
+    "keyword": "Offspring",
+    "order": 639,
+    "elements": ["E-023", "E-008", "E-088"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0640",
+    "character": "若",
+    "keyword": "Young",
+    "order": 640,
+    "elements": ["E-129", "E-111", "E-007"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0641",
+    "character": "養",
+    "keyword": "Foster",
+    "order": 641,
+    "elements": ["E-160", "E-216"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0642",
+    "character": "幼",
+    "keyword": "Infancy",
+    "order": 642,
+    "elements": ["E-235", "E-017"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0643",
+    "character": "担",
+    "keyword": "Shouldering",
+    "order": 643,
+    "elements": ["E-103", "E-008", "E-001"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0644",
+    "character": "夫",
+    "keyword": "Husband",
+    "order": 644,
+    "elements": ["E-272"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0645",
+    "character": "妻",
+    "keyword": "Wife",
+    "order": 645,
+    "elements": ["E-001", "E-143", "E-123"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0646",
+    "character": "孫",
+    "keyword": "Grandchild",
+    "order": 646,
+    "elements": ["E-124", "E-047"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0647",
+    "character": "老",
+    "keyword": "Old Man",
+    "order": 647,
+    "elements": ["E-075", "E-072"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0648",
+    "character": "婦",
+    "keyword": "Lady",
+    "order": 648,
+    "elements": ["E-123", "E-071", "E-171", "E-202"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0649",
+    "character": "性",
+    "keyword": "Characteristic",
+    "order": 649,
+    "elements": ["E-044", "E-133"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0650",
+    "character": "仲",
+    "keyword": "Relationship",
+    "order": 650,
+    "elements": ["E-038", "E-025"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0651",
+    "character": "属",
+    "keyword": "Belong",
+    "order": 651,
+    "elements": ["E-197", "E-020", "E-051", "E-192"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0652",
+    "character": "達",
+    "keyword": "Reach",
+    "order": 652,
+    "elements": ["E-249", "E-185"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0653",
+    "character": "傷",
+    "keyword": "Wound",
+    "order": 653,
+    "elements": ["E-038", "E-031", "E-157"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0654",
+    "character": "眼",
+    "keyword": "Eyeball",
+    "order": 654,
+    "elements": ["E-015", "E-215"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0655",
+    "character": "筋",
+    "keyword": "Muscle",
+    "order": 655,
+    "elements": ["E-045", "E-009", "E-017"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0656",
+    "character": "液",
+    "keyword": "Fluid",
+    "order": 656,
+    "elements": ["E-039", "E-036", "E-038", "E-095", "E-020"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0657",
+    "character": "脈",
+    "keyword": "Vein",
+    "order": 657,
+    "elements": ["E-195", "E-273", "E-190"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0658",
+    "character": "派",
+    "keyword": "Faction",
+    "order": 658,
+    "elements": ["E-039", "E-273", "E-190"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0659",
+    "character": "盾",
+    "keyword": "Shield",
+    "order": 659,
+    "elements": ["E-273", "E-006", "E-015"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0660",
+    "character": "肺",
+    "keyword": "Lung",
+    "order": 660,
+    "elements": ["E-009", "E-231"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0661",
+    "character": "胃",
+    "keyword": "Stomach",
+    "order": 661,
+    "elements": ["E-011", "E-009"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0662",
+    "character": "背",
+    "keyword": "Back",
+    "order": 662,
+    "elements": ["E-072", "E-009"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0663",
+    "character": "胸",
+    "keyword": "Chest, Breast",
+    "order": 663,
+    "elements": ["E-009", "E-069", "E-067", "E-142"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0664",
+    "character": "腸",
+    "keyword": "Intestines",
+    "order": 664,
+    "elements": ["E-009", "E-157"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0665",
+    "character": "腹",
+    "keyword": "Abdomen",
+    "order": 665,
+    "elements": ["E-009", "E-031", "E-008", "E-095"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0666",
+    "character": "脳",
+    "keyword": "Brain",
+    "order": 666,
+    "elements": ["E-009", "E-274", "E-067", "E-142"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0667",
+    "character": "桜",
+    "keyword": "Cherry",
+    "order": 667,
+    "elements": ["E-012", "E-274", "E-123"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0668",
+    "character": "潔",
+    "keyword": "Clean",
+    "order": 668,
+    "elements": ["E-039", "E-172", "E-079", "E-046"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0669",
+    "character": "済",
+    "keyword": "Settle",
+    "order": 669,
+    "elements": ["E-039", "E-275"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0670",
+    "character": "剤",
+    "keyword": "Dose",
+    "order": 670,
+    "elements": ["E-275", "E-079"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0671",
+    "character": "諸",
+    "keyword": "Various",
+    "order": 671,
+    "elements": ["E-018", "E-165"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0672",
+    "character": "姿",
+    "keyword": "Shape",
+    "order": 672,
+    "elements": ["E-040", "E-222", "E-123"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0673",
+    "character": "固",
+    "keyword": "Harden",
+    "order": 673,
+    "elements": ["E-176", "E-019"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0674",
+    "character": "個",
+    "keyword": "Individual",
+    "order": 674,
+    "elements": ["E-038", "E-176", "E-019"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0675",
+    "character": "専",
+    "keyword": "Specialty",
+    "order": 675,
+    "elements": ["E-001", "E-138", "E-074"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0676",
+    "character": "笑",
+    "keyword": "Laugh",
+    "order": 676,
+    "elements": ["E-045", "E-276"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0677",
+    "character": "泣",
+    "keyword": "Cry",
+    "order": 677,
+    "elements": ["E-039", "E-093"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0678",
+    "character": "勇",
+    "keyword": "Courage",
+    "order": 678,
+    "elements": ["E-220", "E-011", "E-017"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0679",
+    "character": "信",
+    "keyword": "Trust",
+    "order": 679,
+    "elements": ["E-038", "E-018"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0680",
+    "character": "約",
+    "keyword": "Promise",
+    "order": 680,
+    "elements": ["E-046", "E-069", "E-020"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0681",
+    "character": "的",
+    "keyword": "Target",
+    "order": 681,
+    "elements": ["E-021", "E-069", "E-020"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0682",
+    "character": "志",
+    "keyword": "Will",
+    "order": 682,
+    "elements": ["E-122", "E-044"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0683",
+    "character": "情",
+    "keyword": "Feelings",
+    "order": 683,
+    "elements": ["E-044", "E-132"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0684",
+    "character": "態",
+    "keyword": "Condition",
+    "order": 684,
+    "elements": ["E-263", "E-044"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0685",
+    "character": "忠",
+    "keyword": "Loyalty",
+    "order": 685,
+    "elements": ["E-025", "E-044"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0686",
+    "character": "朗",
+    "keyword": "Cheerful",
+    "order": 686,
+    "elements": ["E-251", "E-009"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0687",
+    "character": "欲",
+    "keyword": "Longing",
+    "order": 687,
+    "elements": ["E-224", "E-222"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0688",
+    "character": "納",
+    "keyword": "Payment",
+    "order": 688,
+    "elements": ["E-046", "E-194"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0689",
+    "character": "困",
+    "keyword": "Quandary",
+    "order": 689,
+    "elements": ["E-176", "E-012"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0690",
+    "character": "因",
+    "keyword": "Cause",
+    "order": 690,
+    "elements": ["E-176", "E-125"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0691",
+    "character": "恩",
+    "keyword": "Grace",
+    "order": 691,
+    "elements": ["E-176", "E-125", "E-044"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0692",
+    "character": "必",
+    "keyword": "Necessary",
+    "order": 692,
+    "elements": ["E-277"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0693",
+    "character": "密",
+    "keyword": "Intimate",
+    "order": 693,
+    "elements": ["E-057", "E-277", "E-013"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0694",
+    "character": "秘",
+    "keyword": "Secret",
+    "order": 694,
+    "elements": ["E-136", "E-277"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0695",
+    "character": "純",
+    "keyword": "Genuine",
+    "order": 695,
+    "elements": ["E-046", "E-278"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0696",
+    "character": "鈍",
+    "keyword": "Dull",
+    "order": 696,
+    "elements": ["E-214", "E-278"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0697",
+    "character": "産",
+    "keyword": "Give Birth",
+    "order": 697,
+    "elements": ["E-093", "E-119", "E-133"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0698",
+    "character": "亡",
+    "keyword": "Deceased",
+    "order": 698,
+    "elements": ["E-279"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0699",
+    "character": "忘",
+    "keyword": "Forget",
+    "order": 699,
+    "elements": ["E-279", "E-044"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0700",
+    "character": "望",
+    "keyword": "Hope",
+    "order": 700,
+    "elements": ["E-279", "E-009", "E-172"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0701",
+    "character": "墓",
+    "keyword": "Grave",
+    "order": 701,
+    "elements": ["E-280", "E-059"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0702",
+    "character": "暮",
+    "keyword": "Lifestyle",
+    "order": 702,
+    "elements": ["E-280", "E-008"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0703",
+    "character": "損",
+    "keyword": "Loss",
+    "order": 703,
+    "elements": ["E-103", "E-007", "E-016"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0704",
+    "character": "供",
+    "keyword": "Offer",
+    "order": 704,
+    "elements": ["E-038", "E-098"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0705",
+    "character": "祖",
+    "keyword": "Ancestor",
+    "order": 705,
+    "elements": ["E-048", "E-055"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0706",
+    "character": "骨",
+    "keyword": "Bone",
+    "order": 706,
+    "elements": ["E-281"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0707",
+    "character": "寿",
+    "keyword": "Longevity",
+    "order": 707,
+    "elements": ["E-282", "E-074"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0708",
+    "character": "拝",
+    "keyword": "Worship",
+    "order": 708,
+    "elements": ["E-103", "E-001", "E-282"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id":"K-0709",
+    "character":"争",
+    "keyword":"Dispute",
+    "order":709,
+    "elements":["E-283"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0710",
+    "character":"静",
+    "keyword":"Quiet",
+    "order":710,
+    "elements":["E-132",
+        "E-283"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0711",
+    "character":"令",
+    "keyword":"Orders",
+    "order":711,
+    "elements":["E-284"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0712",
+    "character":"冷",
+    "keyword":"Cool",
+    "order":712,
+    "elements":["E-040",
+        "E-284"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0713",
+    "character":"丘",
+    "keyword":"Hill",
+    "order":713,
+    "elements":["E-285"],
+    "grade":"S",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0714",
+    "character":"兵",
+    "keyword":"Soldier",
+    "order":714,
+    "elements":["E-285",
+        "E-097"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0715",
+    "character":"矛",
+    "keyword":"Spear",
+    "order":715,
+    "elements":["E-286"],
+    "grade":"S",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0716",
+    "character":"務",
+    "keyword":"Duty",
+    "order":716,
+    "elements":["E-286",
+        "E-166",
+        "E-017"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0717",
+    "character":"敵",
+    "keyword":"Enemy",
+    "order":717,
+    "elements":["E-287",
+        "E-166"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0718",
+    "character":"適",
+    "keyword":"Suitable",
+    "order":718,
+    "elements":["E-287",
+        "E-185"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0719",
+    "character":"武",
+    "keyword":"Military",
+    "order":719,
+    "elements":["E-001",
+        "E-240",
+        "E-029"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0720",
+    "character":"競",
+    "keyword":"Competition",
+    "order":720,
+    "elements":["E-093",
+        "E-092"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0721",
+    "character":"位",
+    "keyword":"Rank",
+    "order":721,
+    "elements":["E-038",
+        "E-093"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0722",
+    "character":"隊",
+    "keyword":"Squad",
+    "order":722,
+    "elements":["E-174",
+        "E-156"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0723",
+    "character":"従",
+    "keyword":"Obey",
+    "order":723,
+    "elements":["E-234",
+        "E-100",
+        "E-127"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0724",
+    "character":"激",
+    "keyword":"Violent",
+    "order":724,
+    "elements":["E-039",
+        "E-021",
+        "E-188",
+        "E-166"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0725",
+    "character":"敗",
+    "keyword":"Break, Failure",
+    "order":725,
+    "elements":["E-016",
+        "E-166"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0726",
+    "character":"盟",
+    "keyword":"Alliance",
+    "order":726,
+    "elements":["E-008",
+        "E-009",
+        "E-073"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0727",
+    "character":"民",
+    "keyword":"People",
+    "order":727,
+    "elements":["E-288"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0728",
+    "character":"労",
+    "keyword":"Labor",
+    "order":728,
+    "elements":["E-232",
+        "E-017"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0729",
+    "character":"協",
+    "keyword":"Cooperation",
+    "order":729,
+    "elements":["E-006",
+        "E-017"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0730",
+    "character":"衆",
+    "keyword":"Masses",
+    "order":730,
+    "elements":["E-073",
+        "E-190"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0731",
+    "character":"宅",
+    "keyword":"Home",
+    "order":731,
+    "elements":["E-057"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0732",
+    "character":"后",
+    "keyword":"Queen",
+    "order":732,
+    "elements":["E-273",
+        "E-001",
+        "E-007"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0733",
+    "character":"皇",
+    "keyword":"Emperor",
+    "order":733,
+    "elements":["E-021",
+        "E-172"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0734",
+    "character":"陛",
+    "keyword":"Majesty",
+    "order":734,
+    "elements":["E-174",
+        "E-255",
+        "E-059"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0735",
+    "character":"佐",
+    "keyword":"Assistant",
+    "order":735,
+    "elements":["E-038",
+        "E-111",
+        "E-056"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0736",
+    "character":"副",
+    "keyword":"Deputy",
+    "order":736,
+    "elements":["E-001",
+        "E-007",
+        "E-011",
+        "E-079"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0737",
+    "character":"費",
+    "keyword":"Expense",
+    "order":737,
+    "elements":["E-289",
+        "E-016"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0738",
+    "character":"沸",
+    "keyword":"Boil",
+    "order":738,
+    "elements":["E-039",
+        "E-289"],
+    "grade":"S",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0739",
+    "character":"遺",
+    "keyword":"Bequeath",
+    "order":739,
+    "elements":["E-290",
+        "E-016",
+        "E-185"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0740",
+    "character":"貴",
+    "keyword":"Precious",
+    "order":740,
+    "elements":["E-290",
+        "E-016"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0741",
+    "character":"利",
+    "keyword":"Advantage",
+    "order":741,
+    "elements":["E-136",
+        "E-079"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0742",
+    "character":"益",
+    "keyword":"Benefit",
+    "order":742,
+    "elements":["E-100",
+        "E-001",
+        "E-097",
+        "E-073"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0743",
+    "character":"借",
+    "keyword":"Borrow",
+    "order":743,
+    "elements":["E-038",
+        "E-130"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0744",
+    "character":"料",
+    "keyword":"Fee",
+    "order":744,
+    "elements":["E-140",
+        "E-137"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0745",
+    "character":"率",
+    "keyword":"Rate",
+    "order":745,
+    "elements":["E-036",
+        "E-235",
+        "E-102",
+        "E-006"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0746",
+    "character":"働",
+    "keyword":"Work",
+    "order":746,
+    "elements":["E-038",
+        "E-082",
+        "E-017"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0747",
+    "character":"給",
+    "keyword":"Salary",
+    "order":747,
+    "elements":["E-046",
+        "E-212"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0748",
+    "character":"富",
+    "keyword":"Abundant",
+    "order":748,
+    "elements":["E-057",
+        "E-001",
+        "E-007",
+        "E-011"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0749",
+    "character":"栄",
+    "keyword":"Prosperity",
+    "order":749,
+    "elements":["E-232",
+        "E-012"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0750",
+    "character":"価",
+    "keyword":"Value",
+    "order":750,
+    "elements":["E-038",
+        "E-245"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0751",
+    "character":"貨",
+    "keyword":"Currency, Cargo",
+    "order":751,
+    "elements":["E-038",
+        "E-072",
+        "E-016"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0752",
+    "character":"財",
+    "keyword":"Wealth",
+    "order":752,
+    "elements":["E-016",
+        "E-169"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0753",
+    "character":"貧",
+    "keyword":"Poor",
+    "order":753,
+    "elements":["E-080",
+        "E-016"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0754",
+    "character":"賃",
+    "keyword":"Fare",
+    "order":754,
+    "elements":["E-038",
+        "E-168",
+        "E-016"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0755",
+    "character":"貯",
+    "keyword":"Savings",
+    "order":755,
+    "elements":["E-016",
+        "E-057",
+        "E-060"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0756",
+    "character":"貸",
+    "keyword":"Lend",
+    "order":756,
+    "elements":["E-038",
+        "E-240",
+        "E-016"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0757",
+    "character":"預",
+    "keyword":"Deposit",
+    "order":757,
+    "elements":["E-083",
+        "E-016"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0758",
+    "character":"額",
+    "keyword":"Amount Of Money",
+    "order":758,
+    "elements":["E-057",
+        "E-096",
+        "E-128"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0759",
+    "character":"値",
+    "keyword":"Value",
+    "order":759,
+    "elements":["E-038",
+        "E-065"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0760",
+    "character":"宝",
+    "keyword":"Treasure",
+    "order":760,
+    "elements":["E-057",
+        "E-172",
+        "E-020"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0761",
+    "character":"貿",
+    "keyword":"Trade",
+    "order":761,
+    "elements":["E-291",
+        "E-079",
+        "E-016"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0762",
+    "character":"留",
+    "keyword":"Stopover",
+    "order":762,
+    "elements":["E-291",
+        "E-079",
+        "E-011"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0763",
+    "character":"危",
+    "keyword":"Dangerous",
+    "order":763,
+    "elements":["E-069",
+        "E-119",
+        "E-292"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0764",
+    "character":"犯",
+    "keyword":"Crime",
+    "order":764,
+    "elements":["E-126",
+        "E-292"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0765",
+    "character":"罪",
+    "keyword":"Guilt",
+    "order":765,
+    "elements":["E-206",
+        "E-121"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0766",
+    "character":"改",
+    "keyword":"Reformation",
+    "order":766,
+    "elements":["E-159",
+            "E-166"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0767",
+    "character":"案",
+    "keyword":"Plan",
+    "order":767,
+    "elements":["E-057",
+        "E-123",
+        "E-012"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0768",
+    "character":"順",
+    "keyword":"Sequence",
+    "order":768,
+    "elements":["E-225",
+        "E-128"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0769",
+    "character":"判",
+    "keyword":"Judgement",
+    "order":769,
+    "elements":["E-144",
+        "E-079"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0770",
+    "character":"則",
+    "keyword":"Rule",
+    "order":770,
+    "elements":["E-016",
+        "E-079"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0771",
+    "character":"禁",
+    "keyword":"Prohibition",
+    "order":771,
+    "elements":["E-012",
+        "E-048"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0772",
+    "character":"憲",
+    "keyword":"Constitution",
+    "order":772,
+    "elements":["E-057",
+        "E-131",
+        "E-206",
+        "E-044"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0773",
+    "character":"証",
+    "keyword":"Evidence",
+    "order":773,
+    "elements":["E-018",
+        "E-030"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0774",
+    "character":"設",
+    "keyword":"Establish",
+    "order":774,
+    "elements":["E-018",
+        "E-236"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0775",
+    "character":"許",
+    "keyword":"Permit",
+    "order":775,
+    "elements":["E-018",
+        "E-247"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0776",
+    "character":"批",
+    "keyword":"Criticism",
+    "order":776,
+    "elements":["E-103",
+        "E-255"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0777",
+    "character":"護",
+    "keyword":"Safeguard",
+    "order":777,
+    "elements":["E-018",
+        "E-129",
+        "E-150",
+        "E-120"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0778",
+    "character":"規",
+    "keyword":"Standard",
+    "order":778,
+    "elements":["E-272",
+        "E-089"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0779",
+    "character":"観",
+    "keyword":"Observe",
+    "order":779,
+    "elements":["E-293",
+        "E-089"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0780",
+    "character":"権",
+    "keyword":"Rights",
+    "order":780,
+    "elements":["E-012",
+        "E-293"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0781",
+    "character":"警",
+    "keyword":"Admonish",
+    "order":781,
+    "elements":["E-129",
+        "E-069",
+        "E-007",
+        "E-166",
+        "E-018"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0782",
+    "character":"査",
+    "keyword":"Investigate",
+    "order":782,
+    "elements":["E-012",
+        "E-055"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0783",
+    "character":"甘",
+    "keyword":"Sweet",
+    "order":783,
+    "elements":["E-335"],
+    "grade":"S",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0784",
+    "character":"辛",
+    "keyword":"Spicy",
+    "order":784,
+    "elements":["E-294"],
+    "grade":"S",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0785",
+    "character":"報",
+    "keyword":"Report",
+    "order":785,
+    "elements":["E-294",
+        "E-243",
+        "E-120"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0786",
+    "character":"辞",
+    "keyword":"Resign",
+    "order":786,
+    "elements":["E-115",
+        "E-294"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0787",
+    "character":"就",
+    "keyword":"Commitment",
+    "order":787,
+    "elements":["E-230",
+        "E-295"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0788",
+    "character":"蹴",
+    "keyword":"Kick",
+    "order":788,
+    "elements":["E-113",
+        "E-230",
+        "E-295"],
+    "grade":"S",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0789",
+    "character":"堂",
+    "keyword":"Hall",
+    "order":789,
+    "elements":["E-296",
+        "E-059"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0790",
+    "character":"常",
+    "keyword":"Ordinary",
+    "order":790,
+    "elements":["E-296",
+        "E-202"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0791",
+    "character":"賞",
+    "keyword":"Prize",
+    "order":791,
+    "elements":["E-296",
+        "E-016"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0792",
+    "character":"党",
+    "keyword":"Political Party",
+    "order":792,
+    "elements":["E-296",
+        "E-088"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0793",
+    "character":"政",
+    "keyword":"Politics",
+    "order":793,
+    "elements":["E-030",
+        "E-166"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0794",
+    "character":"挙",
+    "keyword":"Raise",
+    "order":794,
+    "elements":["E-274",
+        "E-001",
+        "E-097",
+        "E-103"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0795",
+    "character":"策",
+    "keyword":"Scheme",
+    "order":795,
+    "elements":["E-045",
+        "E-012",
+        "E-192"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0796",
+    "character":"票",
+    "keyword":"Ballot",
+    "order":796,
+    "elements":["E-245",
+        "E-048"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0797",
+    "character":"治",
+    "keyword":"Govern, Heal",
+    "order":797,
+    "elements":["E-039",
+        "E-105"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0798",
+    "character":"署",
+    "keyword":"Office",
+    "order":798,
+    "elements":["E-206",
+        "E-165"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0799",
+    "character":"省",
+    "keyword":"Government Ministry",
+    "order":799,
+    "elements":["E-027",
+        "E-015"],
+    "grade":"4",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0800",
+    "character":"庁",
+    "keyword":"Government Office",
+    "order":800,
+    "elements":["E-177",
+        "E-060"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0801",
+    "character":"団",
+    "keyword":"Association",
+    "order":801,
+    "elements":["E-176",
+        "E-074"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0802",
+    "character":"提",
+    "keyword":"Propose",
+    "order":802,
+    "elements":["E-103",
+        "E-008",
+        "E-127"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0803",
+    "character":"揮",
+    "keyword":"Brandish",
+    "order":803,
+    "elements":["E-103",
+        "E-171",
+        "E-179"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0804",
+    "character":"格",
+    "keyword":"Status",
+    "order":804,
+    "elements":["E-012",
+        "E-096"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0805",
+    "character":"総",
+    "keyword":"General",
+    "order":805,
+    "elements":["E-046",
+        "E-106",
+        "E-044"],
+    "grade":"5",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0806",
+    "character":"優",
+    "keyword":"Excellence",
+    "order":806,
+    "elements":["E-038",
+        "E-128",
+        "E-171",
+        "E-044",
+        "E-095"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0807",
+    "character":"尊",
+    "keyword":"Revered",
+    "order":807,
+    "elements":["E-100",
+        "E-227",
+        "E-074"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0808",
+    "character":"敬",
+    "keyword":"Respect",
+    "order":808,
+    "elements":["E-129",
+        "E-069",
+        "E-007",
+        "E-166"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0809",
+    "character":"著",
+    "keyword":"Renowned",
+    "order":809,
+    "elements":["E-129",
+        "E-165"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0810",
+    "character":"聖",
+    "keyword":"Holy",
+    "order":810,
+    "elements":["E-114",
+        "E-007",
+        "E-172"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0811",
+    "character":"届",
+    "keyword":"Deliver",
+    "order":811,
+    "elements":["E-197",
+        "E-138"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id":"K-0812",
+    "character":"郵",
+    "keyword":"Mail",
+    "order":812,
+    "elements":["E-146",
+        "E-238"],
+    "grade":"6",
+    "description":"",
+    "same_element":"",
+    "vocabulary":[]
+  },
+  {
+    "id": "K-0813",
+    "character": "井",
+    "keyword": "Well",
+    "order": 813,
+    "elements": ["E-297"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0814",
+    "character": "囲",
+    "keyword": "Surround",
+    "order": 814,
+    "elements": ["E-176", "E-297"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0815",
+    "character": "籍",
+    "keyword": "Enrol",
+    "order": 815,
+    "elements": ["E-045", "E-298", "E-130"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0816",
+    "character": "耕",
+    "keyword": "Till",
+    "order": 816,
+    "elements": ["E-136", "E-297"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0817",
+    "character": "塩",
+    "keyword": "Salt",
+    "order": 817,
+    "elements": ["E-059", "E-031", "E-007", "E-073"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0818",
+    "character": "肥",
+    "keyword": "Fertilise",
+    "order": 818,
+    "elements": ["E-195", "E-070"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0819",
+    "character": "努",
+    "keyword": "Toil",
+    "order": 819,
+    "elements": ["E-123", "E-120", "E-017"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0820",
+    "character": "均",
+    "keyword": "Level",
+    "order": 820,
+    "elements": ["E-059", "E-069", "E-020"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0821",
+    "character": "清",
+    "keyword": "Pure",
+    "order": 821,
+    "elements": ["E-039", "E-132"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0822",
+    "character": "精",
+    "keyword": "Refined",
+    "order": 822,
+    "elements": ["E-140", "E-132"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0823",
+    "character": "器",
+    "keyword": "Container",
+    "order": 823,
+    "elements": ["E-007", "E-125"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0824",
+    "character": "採",
+    "keyword": "Pick",
+    "order": 824,
+    "elements": ["E-103", "E-299", "E-012"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0825",
+    "character": "菜",
+    "keyword": "Vegetable",
+    "order": 825,
+    "elements": ["E-129", "E-299", "E-012"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0826",
+    "character": "果",
+    "keyword": "Fruit",
+    "order": 826,
+    "elements": ["E-300"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0827",
+    "character": "巣",
+    "keyword": "Nest",
+    "order": 827,
+    "elements": ["E-274", "E-300"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0828",
+    "character": "梅",
+    "keyword": "Plum",
+    "order": 828,
+    "elements": ["E-012", "E-034"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0829",
+    "character": "梨",
+    "keyword": "Pear",
+    "order": 829,
+    "elements": ["E-136", "E-079", "E-012"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0830",
+    "character": "種",
+    "keyword": "Seed",
+    "order": 830,
+    "elements": ["E-136", "E-082"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0831",
+    "character": "熟",
+    "keyword": "Ripen",
+    "order": 831,
+    "elements": ["E-036", "E-007", "E-124", "E-005", "E-020", "E-043"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0832",
+    "character": "豊",
+    "keyword": "Plentiful",
+    "order": 832,
+    "elements": ["E-217", "E-116"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0833",
+    "character": "穀",
+    "keyword": "Cereal",
+    "order": 833,
+    "elements": ["E-122", "E-171", "E-136", "E-236"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0834",
+    "character": "糖",
+    "keyword": "Sugar",
+    "order": 834,
+    "elements": ["E-140", "E-177", "E-143", "E-007"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0835",
+    "character": "粉",
+    "keyword": "Flour",
+    "order": 835,
+    "elements": ["E-140", "E-080"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0836",
+    "character": "飼",
+    "keyword": "Domesticate",
+    "order": 836,
+    "elements": ["E-216", "E-200", "E-001", "E-007"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0837",
+    "character": "牧",
+    "keyword": "Raise Livestock",
+    "order": 837,
+    "elements": ["E-049", "E-166"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0838",
+    "character": "乳",
+    "keyword": "Milk",
+    "order": 838,
+    "elements": ["E-299", "E-124", "E-064"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0839",
+    "character": "卵",
+    "keyword": "Egg",
+    "order": 839,
+    "elements": ["E-291", "E-243", "E-020"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0840",
+    "character": "焼",
+    "keyword": "Bake",
+    "order": 840,
+    "elements": ["E-043", "E-301"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0841",
+    "character": "特",
+    "keyword": "Special",
+    "order": 841,
+    "elements": ["E-049", "E-076"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0842",
+    "character": "法",
+    "keyword": "Method",
+    "order": 842,
+    "elements": ["E-039", "E-108"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0843",
+    "character": "保",
+    "keyword": "Preserve",
+    "order": 843,
+    "elements": ["E-038", "E-007", "E-012"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0844",
+    "character": "飯",
+    "keyword": "Meal",
+    "order": 844,
+    "elements": ["E-216", "E-250"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0845",
+    "character": "漁",
+    "keyword": "Fishing",
+    "order": 845,
+    "elements": ["E-039", "E-155"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0846",
+    "character": "河",
+    "keyword": "Stream",
+    "order": 846,
+    "elements": ["E-039", "E-061"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0847",
+    "character": "源",
+    "keyword": "Source",
+    "order": 847,
+    "elements": ["E-039", "E-119", "E-021", "E-026"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0848",
+    "character": "潮",
+    "keyword": "Tide",
+    "order": 848,
+    "elements": ["E-039", "E-229", "E-009"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0849",
+    "character": "渦",
+    "keyword": "Whirlpool",
+    "order": 849,
+    "elements": ["E-039", "E-302"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0850",
+    "character": "過",
+    "keyword": "Exceed",
+    "order": 850,
+    "elements": ["E-302", "E-185"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0851",
+    "character": "珠",
+    "keyword": "Pearl",
+    "order": 851,
+    "elements": ["E-172", "E-303"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0852",
+    "character": "株",
+    "keyword": "Stump",
+    "order": 852,
+    "elements": ["E-012", "E-303"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0853",
+    "character": "核",
+    "keyword": "Nucleus",
+    "order": 853,
+    "elements": ["E-012", "E-304"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0854",
+    "character": "刻",
+    "keyword": "Engrave",
+    "order": 854,
+    "elements": ["E-304", "E-079"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0855",
+    "character": "季",
+    "keyword": "Seasons",
+    "order": 855,
+    "elements": ["E-136", "E-124"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0856",
+    "character": "節",
+    "keyword": "Joint",
+    "order": 856,
+    "elements": ["E-045", "E-215", "E-243"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0857",
+    "character": "賀",
+    "keyword": "Congratulations",
+    "order": 857,
+    "elements": ["E-017", "E-007", "E-016"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0858",
+    "character": "松",
+    "keyword": "Pine",
+    "order": 858,
+    "elements": ["E-012", "E-106"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0859",
+    "character": "樹",
+    "keyword": "Timber Tree",
+    "order": 859,
+    "elements": ["E-012", "E-305", "E-074"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0860",
+    "character": "喜",
+    "keyword": "Joy",
+    "order": 860,
+    "elements": ["E-305", "E-007", "E-001"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0861",
+    "character": "枝",
+    "keyword": "Branch",
+    "order": 861,
+    "elements": ["E-012", "E-257"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0862",
+    "character": "香",
+    "keyword": "Fragrant",
+    "order": 862,
+    "elements": ["E-136", "E-008"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0863",
+    "character": "象",
+    "keyword": "Elephant",
+    "order": 863,
+    "elements": ["E-336"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0864",
+    "character": "像",
+    "keyword": "Statue",
+    "order": 864,
+    "elements": ["E-038", "E-336"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0865",
+    "character": "牙",
+    "keyword": "Tusk",
+    "order": 865,
+    "elements": ["E-306"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0866",
+    "character": "芽",
+    "keyword": "Bud",
+    "order": 866,
+    "elements": ["E-129", "E-306"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0867",
+    "character": "鹿",
+    "keyword": "Deer",
+    "order": 867,
+    "elements": ["E-334"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0868",
+    "character": "麓",
+    "keyword": "Foot Of A Mountain",
+    "order": 868,
+    "elements": ["E-012", "E-012", "E-334"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0869",
+    "character": "猫",
+    "keyword": "Cat",
+    "order": 869,
+    "elements": ["E-126", "E-129", "E-011"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0870",
+    "character": "居",
+    "keyword": "Reside",
+    "order": 870,
+    "elements": ["E-197", "E-019"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0871",
+    "character": "類",
+    "keyword": "Category",
+    "order": 871,
+    "elements": ["E-140", "E-126", "E-128"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0872",
+    "character": "臣",
+    "keyword": "Servant",
+    "order": 872,
+    "elements": ["E-307"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0873",
+    "character": "臨",
+    "keyword": "Look Over",
+    "order": 873,
+    "elements": ["E-307", "E-031", "E-007"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0874",
+    "character": "収",
+    "keyword": "Collect",
+    "order": 874,
+    "elements": ["E-308", "E-120"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0875",
+    "character": "叫",
+    "keyword": "Shout",
+    "order": 875,
+    "elements": ["E-007", "E-308"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0876",
+    "character": "陸",
+    "keyword": "Land",
+    "order": 876,
+    "elements": ["E-174", "E-309"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0877",
+    "character": "熱",
+    "keyword": "Heat",
+    "order": 877,
+    "elements": ["E-309", "E-005", "E-020", "E-043"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0878",
+    "character": "勢",
+    "keyword": "Forces",
+    "order": 878,
+    "elements": ["E-309", "E-005", "E-020", "E-017"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0879",
+    "character": "毒",
+    "keyword": "Poison",
+    "order": 879,
+    "elements": ["E-131", "E-033"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0880",
+    "character": "災",
+    "keyword": "Disaster",
+    "order": 880,
+    "elements": ["E-225", "E-043"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0881",
+    "character": "要",
+    "keyword": "Need",
+    "order": 881,
+    "elements": ["E-245", "E-123"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0882",
+    "character": "量",
+    "keyword": "Quantity",
+    "order": 882,
+    "elements": ["E-008", "E-001", "E-081"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0883",
+    "character": "紅",
+    "keyword": "Crimson",
+    "order": 883,
+    "elements": ["E-046", "E-056"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0884",
+    "character": "蚕",
+    "keyword": "Silkworm",
+    "order": 884,
+    "elements": ["E-175", "E-051"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0885",
+    "character": "絹",
+    "keyword": "Silk",
+    "order": 885,
+    "elements": ["E-046", "E-007", "E-009"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0886",
+    "character": "機",
+    "keyword": "Machine",
+    "order": 886,
+    "elements": ["E-012", "E-235", "E-310", "E-038"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0887",
+    "character": "械",
+    "keyword": "Mechanism",
+    "order": 887,
+    "elements": ["E-012", "E-310", "E-110"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0888",
+    "character": "織",
+    "keyword": "Weave",
+    "order": 888,
+    "elements": ["E-046", "E-094", "E-310"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0889",
+    "character": "職",
+    "keyword": "Employment",
+    "order": 889,
+    "elements": ["E-114", "E-094", "E-310"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0890",
+    "character": "識",
+    "keyword": "Knowledge",
+    "order": 890,
+    "elements": ["E-018", "E-094", "E-310"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0891",
+    "character": "簡",
+    "keyword": "Simplicity",
+    "order": 891,
+    "elements": ["E-045", "E-183", "E-008"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0892",
+    "character": "単",
+    "keyword": "Simple",
+    "order": 892,
+    "elements": ["E-311"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0893",
+    "character": "戦",
+    "keyword": "War",
+    "order": 893,
+    "elements": ["E-311", "E-310"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0894",
+    "character": "管",
+    "keyword": "Pipe",
+    "order": 894,
+    "elements": ["E-045", "E-057", "E-223"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0895",
+    "character": "輪",
+    "keyword": "Wheel",
+    "order": 895,
+    "elements": ["E-179", "E-211", "E-001", "E-270"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0896",
+    "character": "弁",
+    "keyword": "Valve",
+    "order": 896,
+    "elements": ["E-104", "E-110"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0897",
+    "character": "机",
+    "keyword": "Desk",
+    "order": 897,
+    "elements": ["E-012", "E-052"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0898",
+    "character": "針",
+    "keyword": "Needle",
+    "order": 898,
+    "elements": ["E-214", "E-006"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0899",
+    "character": "銭",
+    "keyword": "Coin",
+    "order": 899,
+    "elements": ["E-214", "E-322"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0900",
+    "character": "磁",
+    "keyword": "Magnet",
+    "order": 900,
+    "elements": ["E-014", "E-312"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0901",
+    "character": "棒",
+    "keyword": "Rod",
+    "order": 901,
+    "elements": ["E-012", "E-135", "E-313"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0902",
+    "character": "誤",
+    "keyword": "Mistake",
+    "order": 902,
+    "elements": ["E-018", "E-314"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0903",
+    "character": "娯",
+    "keyword": "Recreation",
+    "order": 903,
+    "elements": ["E-123", "E-314"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0904",
+    "character": "革",
+    "keyword": "Leather",
+    "order": 904,
+    "elements": ["E-315"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0905",
+    "character": "靴",
+    "keyword": "Shoe",
+    "order": 905,
+    "elements": ["E-315", "E-038", "E-072"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0906",
+    "character": "衣",
+    "keyword": "Garment",
+    "order": 906,
+    "elements": ["E-316"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0907",
+    "character": "裁",
+    "keyword": "Judge",
+    "order": 907,
+    "elements": ["E-006", "E-310", "E-316"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0908",
+    "character": "初",
+    "keyword": "First",
+    "order": 908,
+    "elements": ["E-316", "E-079"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0909",
+    "character": "複",
+    "keyword": "Multiple",
+    "order": 909,
+    "elements": ["E-316", "E-031", "E-008", "E-095"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0910",
+    "character": "裏",
+    "keyword": "Rear",
+    "order": 910,
+    "elements": ["E-316", "E-081"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0911",
+    "character": "補",
+    "keyword": "Supplement",
+    "order": 911,
+    "elements": ["E-316", "E-317"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0912",
+    "character": "捕",
+    "keyword": "Catch",
+    "order": 912,
+    "elements": ["E-103", "E-317"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0913",
+    "character": "帯",
+    "keyword": "Sash",
+    "order": 913,
+    "elements": ["E-318", "E-171", "E-202"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0914",
+    "character": "滞",
+    "keyword": "Stagnate",
+    "order": 914,
+    "elements": ["E-039", "E-318", "E-171", "E-202"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0915",
+    "character": "違",
+    "keyword": "Difference",
+    "order": 915,
+    "elements": ["E-319", "E-185"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0916",
+    "character": "衛",
+    "keyword": "Defence",
+    "order": 916,
+    "elements": ["E-234", "E-319"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0917",
+    "character": "布",
+    "keyword": "Cloth",
+    "order": 917,
+    "elements": ["E-111", "E-202"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0918",
+    "character": "希",
+    "keyword": "Hope",
+    "order": 918,
+    "elements": ["E-067", "E-111", "E-202"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0919",
+    "character": "刷",
+    "keyword": "Printing",
+    "order": 919,
+    "elements": ["E-197", "E-202", "E-079"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0920",
+    "character": "幕",
+    "keyword": "Curtain",
+    "order": 920,
+    "elements": ["E-280", "E-202"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0921",
+    "character": "制",
+    "keyword": "Control",
+    "order": 921,
+    "elements": ["E-049", "E-192", "E-079"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0922",
+    "character": "製",
+    "keyword": "Manufacture",
+    "order": 922,
+    "elements": ["E-049", "E-192", "E-079", "E-316"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0923",
+    "character": "刊",
+    "keyword": "Publish",
+    "order": 923,
+    "elements": ["E-201", "E-079"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0924",
+    "character": "測",
+    "keyword": "Measure",
+    "order": 924,
+    "elements": ["E-039", "E-016", "E-079"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0925",
+    "character": "材",
+    "keyword": "Lumber",
+    "order": 925,
+    "elements": ["E-012", "E-169"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0926",
+    "character": "綿",
+    "keyword": "Cotton",
+    "order": 926,
+    "elements": ["E-046", "E-021", "E-202"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0927",
+    "character": "酸",
+    "keyword": "Acid",
+    "order": 927,
+    "elements": ["E-227", "E-104", "E-088", "E-095"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0928",
+    "character": "鉱",
+    "keyword": "Mineral",
+    "order": 928,
+    "elements": ["E-214", "E-177", "E-104"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0929",
+    "character": "銅",
+    "keyword": "Copper",
+    "order": 929,
+    "elements": ["E-214", "E-192", "E-001", "E-007"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0930",
+    "character": "俵",
+    "keyword": "Straw Bag",
+    "order": 930,
+    "elements": ["E-038", "E-131", "E-190"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0931",
+    "character": "砂",
+    "keyword": "Sand",
+    "order": 931,
+    "elements": ["E-014", "E-027"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0932",
+    "character": "染",
+    "keyword": "Dye",
+    "order": 932,
+    "elements": ["E-039", "E-005", "E-012"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0933",
+    "character": "枚",
+    "keyword": "Sheet Of...",
+    "order": 933,
+    "elements": ["E-012", "E-166"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0934",
+    "character": "資",
+    "keyword": "Resources",
+    "order": 934,
+    "elements": ["E-040", "E-222", "E-016"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0935",
+    "character": "賛",
+    "keyword": "Approve",
+    "order": 935,
+    "elements": ["E-272", "E-016"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0936",
+    "character": "質",
+    "keyword": "Quality",
+    "order": 936,
+    "elements": ["E-198", "E-016"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0937",
+    "character": "閣",
+    "keyword": "Tower",
+    "order": 937,
+    "elements": ["E-183", "E-096"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0938",
+    "character": "標",
+    "keyword": "Sign",
+    "order": 938,
+    "elements": ["E-012", "E-245", "E-048"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0939",
+    "character": "灯",
+    "keyword": "Lamp",
+    "order": 939,
+    "elements": ["E-043", "E-060"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0940",
+    "character": "照",
+    "keyword": "Illuminate",
+    "order": 940,
+    "elements": ["E-008", "E-079", "E-007", "E-043"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0941",
+    "character": "鏡",
+    "keyword": "Mirror",
+    "order": 941,
+    "elements": ["E-214", "E-320"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0942",
+    "character": "境",
+    "keyword": "Boundary",
+    "order": 942,
+    "elements": ["E-059", "E-320"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0943",
+    "character": "倉",
+    "keyword": "Warehouse",
+    "order": 943,
+    "elements": ["E-038", "E-001", "E-008", "E-007"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0944",
+    "character": "創",
+    "keyword": "Create",
+    "order": 944,
+    "elements": ["E-211", "E-001", "E-008", "E-007", "E-079"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0945",
+    "character": "型",
+    "keyword": "Model",
+    "order": 945,
+    "elements": ["E-110", "E-079", "E-059"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0946",
+    "character": "積",
+    "keyword": "Pile Up",
+    "order": 946,
+    "elements": ["E-136", "E-132"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0947",
+    "character": "圧",
+    "keyword": "Pressure",
+    "order": 947,
+    "elements": ["E-119", "E-059"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0948",
+    "character": "蒸",
+    "keyword": "Foment",
+    "order": 948,
+    "elements": ["E-129", "E-321", "E-001", "E-043"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0949",
+    "character": "承",
+    "keyword": "Consent",
+    "order": 949,
+    "elements": ["E-321", "E-001", "E-001", "E-001"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0950",
+    "character": "準",
+    "keyword": "Standard",
+    "order": 950,
+    "elements": ["E-039", "E-150", "E-006"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0951",
+    "character": "備",
+    "keyword": "Provide",
+    "order": 951,
+    "elements": ["E-038"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0952",
+    "character": "録",
+    "keyword": "Transcript",
+    "order": 952,
+    "elements": ["E-214", "E-071", "E-023", "E-102"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0953",
+    "character": "修",
+    "keyword": "Repair",
+    "order": 953,
+    "elements": ["E-038", "E-023", "E-166", "E-118"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0954",
+    "character": "素",
+    "keyword": "Element",
+    "order": 954,
+    "elements": ["E-131", "E-046"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0955",
+    "character": "絶",
+    "keyword": "Discontinue",
+    "order": 955,
+    "elements": ["E-046", "E-069", "E-070"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0956",
+    "character": "師",
+    "keyword": "Specialist",
+    "order": 956,
+    "elements": ["E-223", "E-001", "E-202"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0957",
+    "character": "厳",
+    "keyword": "Strict",
+    "order": 957,
+    "elements": ["E-274", "E-119", "E-060", "E-114", "E-166"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0958",
+    "character": "模",
+    "keyword": "Imitation",
+    "order": 958,
+    "elements": ["E-012", "E-280"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0959",
+    "character": "残",
+    "keyword": "Remainder",
+    "order": 959,
+    "elements": ["E-085", "E-322"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0960",
+    "character": "浅",
+    "keyword": "Shallow",
+    "order": 960,
+    "elements": ["E-039", "E-322"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0961",
+    "character": "久",
+    "keyword": "Long Time",
+    "order": 961,
+    "elements": ["E-323"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0962",
+    "character": "億",
+    "keyword": "Hundred Million",
+    "order": 962,
+    "elements": ["E-038", "E-094", "E-044"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0963",
+    "character": "兆",
+    "keyword": "Trillion",
+    "order": 963,
+    "elements": ["E-324"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0964",
+    "character": "状",
+    "keyword": "Form",
+    "order": 964,
+    "elements": ["E-324", "E-126"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0965",
+    "character": "将",
+    "keyword": "Leader",
+    "order": 965,
+    "elements": ["E-324", "E-299", "E-074"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0966",
+    "character": "装",
+    "keyword": "Attire",
+    "order": 966,
+    "elements": ["E-324", "E-122", "E-316"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0967",
+    "character": "不",
+    "keyword": "Not",
+    "order": 967,
+    "elements": ["E-001"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0968",
+    "character": "否",
+    "keyword": "Negate",
+    "order": 968,
+    "elements": ["E-001", "E-007"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0969",
+    "character": "以",
+    "keyword": "Since",
+    "order": 969,
+    "elements": ["E-038"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0970",
+    "character": "似",
+    "keyword": "Resemble",
+    "order": 970,
+    "elements": ["E-038"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0971",
+    "character": "低",
+    "keyword": "Low",
+    "order": 971,
+    "elements": ["E-038", "E-170", "E-001"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0972",
+    "character": "側",
+    "keyword": "Side",
+    "order": 972,
+    "elements": ["E-038", "E-016", "E-079"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0973",
+    "character": "末",
+    "keyword": "Ending",
+    "order": 973,
+    "elements": ["E-012", "E-001"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0974",
+    "character": "底",
+    "keyword": "Bottom",
+    "order": 974,
+    "elements": ["E-119", "E-170", "E-001"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0975",
+    "character": "径",
+    "keyword": "Diameter",
+    "order": 975,
+    "elements": ["E-234", "E-180"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0976",
+    "character": "縦",
+    "keyword": "Vertical",
+    "order": 976,
+    "elements": ["E-046", "E-234", "E-100", "E-127"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0977",
+    "character": "並",
+    "keyword": "Row",
+    "order": 977,
+    "elements": ["E-327"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0978",
+    "character": "厚",
+    "keyword": "Thick",
+    "order": 978,
+    "elements": ["E-119", "E-008", "E-124"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0979",
+    "character": "満",
+    "keyword": "Full",
+    "order": 979,
+    "elements": ["E-039", "E-129", "E-001", "E-192", "E-013"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0980",
+    "character": "成",
+    "keyword": "Become",
+    "order": 980,
+    "elements": ["E-328", "E-200"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0981",
+    "character": "盛",
+    "keyword": "Prosper",
+    "order": 981,
+    "elements": ["E-328", "E-200", "E-073"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0982",
+    "character": "誠",
+    "keyword": "Sincerity",
+    "order": 982,
+    "elements": ["E-018", "E-328", "E-200"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0983",
+    "character": "蔵",
+    "keyword": "Storehouse",
+    "order": 983,
+    "elements": ["E-129", "E-328", "E-307"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0984",
+    "character": "臓",
+    "keyword": "Entrails",
+    "order": 984,
+    "elements": ["E-009", "E-129", "E-328", "E-307"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0985",
+    "character": "最",
+    "keyword": "Superlative",
+    "order": 985,
+    "elements": ["E-008", "E-114", "E-120"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0986",
+    "character": "差",
+    "keyword": "Distinction",
+    "order": 986,
+    "elements": ["E-160", "E-056"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0987",
+    "character": "異",
+    "keyword": "Unusual",
+    "order": 987,
+    "elements": ["E-011", "E-098"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0988",
+    "character": "例",
+    "keyword": "Example",
+    "order": 988,
+    "elements": ["E-038", "E-085", "E-079"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0989",
+    "character": "変",
+    "keyword": "Weird",
+    "order": 989,
+    "elements": ["E-148", "E-095"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0990",
+    "character": "別",
+    "keyword": "Separate",
+    "order": 990,
+    "elements": ["E-007", "E-188", "E-079"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0991",
+    "character": "故",
+    "keyword": "Circumstances",
+    "order": 991,
+    "elements": ["E-019", "E-166"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0992",
+    "character": "障",
+    "keyword": "Obstruct",
+    "order": 992,
+    "elements": ["E-174", "E-094", "E-006"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0993",
+    "character": "害",
+    "keyword": "Harm",
+    "order": 993,
+    "elements": ["E-057", "E-131", "E-007"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0994",
+    "character": "念",
+    "keyword": "Thought",
+    "order": 994,
+    "elements": ["E-213", "E-044"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0995",
+    "character": "参",
+    "keyword": "Participate",
+    "order": 995,
+    "elements": ["E-104", "E-126", "E-118"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0996",
+    "character": "覧",
+    "keyword": "Perusal",
+    "order": 996,
+    "elements": ["E-307", "E-031", "E-001", "E-089"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0997",
+    "character": "視",
+    "keyword": "View",
+    "order": 997,
+    "elements": ["E-048", "E-089"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0998",
+    "character": "余",
+    "keyword": "Excess",
+    "order": 998,
+    "elements": ["E-326"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-0999",
+    "character": "除",
+    "keyword": "Exclude",
+    "order": 999,
+    "elements": ["E-174", "E-326"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1000",
+    "character": "接",
+    "keyword": "Contact",
+    "order": 1000,
+    "elements": ["E-103", "E-093", "E-123"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1001",
+    "character": "宣",
+    "keyword": "Proclaim",
+    "order": 1001,
+    "elements": ["E-057", "E-001", "E-008"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1002",
+    "character": "確",
+    "keyword": "Ascertain",
+    "order": 1002,
+    "elements": ["E-014", "E-171", "E-150"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1003",
+    "character": "展",
+    "keyword": "Expand",
+    "order": 1003,
+    "elements": ["E-197", "E-129", "E-190"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1004",
+    "character": "極",
+    "keyword": "Extreme",
+    "order": 1004,
+    "elements": ["E-012"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1005",
+    "character": "限",
+    "keyword": "Limit",
+    "order": 1005,
+    "elements": ["E-174", "E-215"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1006",
+    "character": "然",
+    "keyword": "Such Thing",
+    "order": 1006,
+    "elements": ["E-009", "E-126", "E-043"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1007",
+    "character": "際",
+    "keyword": "Occasion",
+    "order": 1007,
+    "elements": ["E-174", "E-242"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1008",
+    "character": "翌",
+    "keyword": "Forthcoming",
+    "order": 1008,
+    "elements": ["E-149", "E-093"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1009",
+    "character": "程",
+    "keyword": "Extent",
+    "order": 1009,
+    "elements": ["E-136", "E-007", "E-172"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1010",
+    "character": "般",
+    "keyword": "Generally",
+    "order": 1010,
+    "elements": ["E-053", "E-236"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1011",
+    "character": "条",
+    "keyword": "Clause",
+    "order": 1011,
+    "elements": ["E-095", "E-012"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1012",
+    "character": "件",
+    "keyword": "Matter",
+    "order": 1012,
+    "elements": ["E-038", "E-049"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1013",
+    "character": "在",
+    "keyword": "Located",
+    "order": 1013,
+    "elements": ["E-169", "E-059"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1014",
+    "character": "存",
+    "keyword": "Existence",
+    "order": 1014,
+    "elements": ["E-169", "E-124"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1015",
+    "character": "易",
+    "keyword": "Easy",
+    "order": 1015,
+    "elements": ["E-008", "E-050"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1016",
+    "character": "仮",
+    "keyword": "Temporary",
+    "order": 1016,
+    "elements": ["E-038", "E-250"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1017",
+    "character": "効",
+    "keyword": "Effect",
+    "order": 1017,
+    "elements": ["E-037", "E-017"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1018",
+    "character": "序",
+    "keyword": "Orderly",
+    "order": 1018,
+    "elements": ["E-177", "E-083"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1019",
+    "character": "略",
+    "keyword": "Abbreviation",
+    "order": 1019,
+    "elements": ["E-011", "E-096"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1020",
+    "character": "雑",
+    "keyword": "Miscellaneous",
+    "order": 1020,
+    "elements": ["E-005", "E-012", "E-150"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1021",
+    "character": "券",
+    "keyword": "Ticket",
+    "order": 1021,
+    "elements": ["E-144", "E-079"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1022",
+    "character": "便",
+    "keyword": "Convenience",
+    "order": 1022,
+    "elements": ["E-038", "E-001", "E-077", "E-008"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1023",
+    "character": "停",
+    "keyword": "Halt",
+    "order": 1023,
+    "elements": ["E-038", "E-036", "E-007", "E-171", "E-060"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1024",
+    "character": "看",
+    "keyword": "Watch Over",
+    "order": 1024,
+    "elements": ["E-103", "E-015"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1025",
+    "character": "領",
+    "keyword": "Territory",
+    "order": 1025,
+    "elements": ["E-284", "E-128"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1026",
+    "character": "域",
+    "keyword": "Range",
+    "order": 1026,
+    "elements": ["E-059", "E-310", "E-007"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1027",
+    "character": "往",
+    "keyword": "Journey",
+    "order": 1027,
+    "elements": ["E-234", "E-173"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1028",
+    "character": "復",
+    "keyword": "Recovery",
+    "order": 1028,
+    "elements": ["E-234", "E-031", "E-008", "E-095"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1029",
+    "character": "迷",
+    "keyword": "Get Lost",
+    "order": 1029,
+    "elements": ["E-140", "E-185"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1030",
+    "character": "独",
+    "keyword": "Alone",
+    "order": 1030,
+    "elements": ["E-126", "E-051"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1031",
+    "character": "輸",
+    "keyword": "Transport",
+    "order": 1031,
+    "elements": ["E-179", "E-329"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1032",
+    "character": "逆",
+    "keyword": "Opposite",
+    "order": 1032,
+    "elements": ["E-330", "E-185"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1033",
+    "character": "暖",
+    "keyword": "Warmth",
+    "order": 1033,
+    "elements": ["E-008", "E-331"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1034",
+    "character": "候",
+    "keyword": "Climate",
+    "order": 1034,
+    "elements": ["E-038", "E-023", "E-308", "E-063"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1035",
+    "character": "窓",
+    "keyword": "Window",
+    "order": 1035,
+    "elements": ["E-058", "E-104", "E-044"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1036",
+    "character": "舎",
+    "keyword": "Cottage",
+    "order": 1036,
+    "elements": ["E-211", "E-059", "E-007"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1037",
+    "character": "城",
+    "keyword": "Castle",
+    "order": 1037,
+    "elements": ["E-059", "E-328", "E-201"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1038",
+    "character": "訪",
+    "keyword": "Visit",
+    "order": 1038,
+    "elements": ["E-018", "E-188"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1039",
+    "character": "退",
+    "keyword": "Withdraw",
+    "order": 1039,
+    "elements": ["E-215", "E-185"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1040",
+    "character": "処",
+    "keyword": "Deal With",
+    "order": 1040,
+    "elements": ["E-095", "E-052"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1041",
+    "character": "辺",
+    "keyword": "Vicinity",
+    "order": 1041,
+    "elements": ["E-079", "E-185"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1042",
+    "character": "贈",
+    "keyword": "Presents",
+    "order": 1042,
+    "elements": ["E-016", "E-332"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1043",
+    "character": "増",
+    "keyword": "Increase",
+    "order": 1043,
+    "elements": ["E-059", "E-332"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1044",
+    "character": "層",
+    "keyword": "Stratum",
+    "order": 1044,
+    "elements": ["E-197", "E-332"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1045",
+    "character": "印",
+    "keyword": "Mark",
+    "order": 1045,
+    "elements": ["E-333", "E-243"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1046",
+    "character": "段",
+    "keyword": "Steps",
+    "order": 1046,
+    "elements": ["E-333", "E-236"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1047",
+    "character": "興",
+    "keyword": "Entertain",
+    "order": 1047,
+    "elements": ["E-333", "E-192", "E-001", "E-007", "E-097"],
+    "grade": "5",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1048",
+    "character": "街",
+    "keyword": "City",
+    "order": 1048,
+    "elements": ["E-234", "E-059"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1049",
+    "character": "郡",
+    "keyword": "County",
+    "order": 1049,
+    "elements": ["E-143", "E-007", "E-174"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1050",
+    "character": "府",
+    "keyword": "Prefecture",
+    "order": 1050,
+    "elements": ["E-119", "E-038", "E-074"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1051",
+    "character": "埼",
+    "keyword": "Headland",
+    "order": 1051,
+    "elements": ["E-059", "E-125", "E-061"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1052",
+    "character": "奈",
+    "keyword": "Nara",
+    "order": 1052,
+    "elements": ["E-125", "E-048"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1053",
+    "character": "媛",
+    "keyword": "Beauty",
+    "order": 1053,
+    "elements": ["E-123", "E-331"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1054",
+    "character": "岐",
+    "keyword": "High",
+    "order": 1054,
+    "elements": ["E-013", "E-257"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1055",
+    "character": "崎",
+    "keyword": "Rough",
+    "order": 1055,
+    "elements": ["E-013", "E-125", "E-061"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1056",
+    "character": "栃",
+    "keyword": "Horse Chestnut",
+    "order": 1056,
+    "elements": ["E-012", "E-273", "E-188"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1057",
+    "character": "岡",
+    "keyword": "Mount",
+    "order": 1057,
+    "elements": ["E-192", "E-330"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1058",
+    "character": "鋼",
+    "keyword": "Steel",
+    "order": 1058,
+    "elements": ["E-214", "E-192", "E-330"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1059",
+    "character": "札",
+    "keyword": "Tag",
+    "order": 1059,
+    "elements": ["E-012", "E-064"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1060",
+    "character": "幌",
+    "keyword": "Canopy",
+    "order": 1060,
+    "elements": ["E-202", "E-008", "E-090"],
+    "grade": "S",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1061",
+    "character": "沖",
+    "keyword": "Open Sea",
+    "order": 1061,
+    "elements": ["E-039", "E-025"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1062",
+    "character": "縄",
+    "keyword": "Rope",
+    "order": 1062,
+    "elements": ["E-046", "E-011", "E-064"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1063",
+    "character": "滋",
+    "keyword": "Nourish",
+    "order": 1063,
+    "elements": ["E-039", "E-312"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1064",
+    "character": "潟",
+    "keyword": "Lagoon",
+    "order": 1064,
+    "elements": ["E-039", "E-333", "E-069", "E-043"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1065",
+    "character": "茨",
+    "keyword": "Thorn",
+    "order": 1065,
+    "elements": ["E-129", "E-040", "E-222"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1066",
+    "character": "阜",
+    "keyword": "Mound",
+    "order": 1066,
+    "elements": ["E-223", "E-006"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1067",
+    "character": "阪",
+    "keyword": "Slope",
+    "order": 1067,
+    "elements": ["E-174", "E-250"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1068",
+    "character": "英",
+    "keyword": "England",
+    "order": 1068,
+    "elements": ["E-129", "E-233"],
+    "grade": "4",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1069",
+    "character": "郷",
+    "keyword": "Home Town",
+    "order": 1069,
+    "elements": ["E-235", "E-215", "E-238"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
+    "vocabulary": []
+  },
+  {
+    "id": "K-1070",
+    "character": "頂",
+    "keyword": "Summit",
+    "order": 1070,
+    "elements": ["E-060", "E-128"],
+    "grade": "6",
+    "description": "",
+    "same_element": "",
     "vocabulary": []
   }
 ]
