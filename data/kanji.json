@@ -6709,7 +6709,7 @@
     "elements": ["E-257"],
     "grade": "5",
     "description": "",
-    "same_element": "",
+    "same_element": "E-257",
     "vocabulary": []
   },
   {
@@ -6731,7 +6731,7 @@
     "elements": ["E-258"],
     "grade": "5",
     "description": "",
-    "same_element": "",
+    "same_element": "E-258",
     "vocabulary": []
   },
   {
@@ -6973,7 +6973,7 @@
     "elements": ["E-262"],
     "grade": "S",
     "description": "",
-    "same_element": "",
+    "same_element": "E-262",
     "vocabulary": []
   },
   {
@@ -6995,7 +6995,7 @@
     "elements": ["E-263"],
     "grade": "5",
     "description": "",
-    "same_element": "",
+    "same_element": "E-263",
     "vocabulary": []
   },
   {
@@ -7028,7 +7028,7 @@
     "elements": ["E-264"],
     "grade": "6",
     "description": "",
-    "same_element": "",
+    "same_element": "E-264",
     "vocabulary": []
   },
   {
@@ -7050,7 +7050,7 @@
     "elements": ["E-265"],
     "grade": "6",
     "description": "",
-    "same_element": "",
+    "same_element": "E-265",
     "vocabulary": []
   },
   {
@@ -7237,7 +7237,7 @@
     "elements": ["E-267"],
     "grade": "6",
     "description": "",
-    "same_element": "",
+    "same_element": "E-267",
     "vocabulary": []
   },
   {
@@ -7501,7 +7501,7 @@
     "elements": ["E-272"],
     "grade": "4",
     "description": "",
-    "same_element": "",
+    "same_element": "E-272",
     "vocabulary": []
   },
   {
@@ -8029,7 +8029,7 @@
     "elements": ["E-277"],
     "grade": "4",
     "description": "",
-    "same_element": "",
+    "same_element": "E-277",
     "vocabulary": []
   },
   {
@@ -8095,7 +8095,7 @@
     "elements": ["E-279"],
     "grade": "6",
     "description": "",
-    "same_element": "",
+    "same_element": "E-279",
     "vocabulary": []
   },
   {
@@ -8183,7 +8183,7 @@
     "elements": ["E-281"],
     "grade": "6",
     "description": "",
-    "same_element": "",
+    "same_element": "E-281",
     "vocabulary": []
   },
   {
@@ -8216,7 +8216,7 @@
     "elements":["E-283"],
     "grade":"4",
     "description":"",
-    "same_element":"",
+    "same_element":"E-283",
     "vocabulary":[]
   },
   {
@@ -8239,7 +8239,7 @@
     "elements":["E-284"],
     "grade":"4",
     "description":"",
-    "same_element":"",
+    "same_element":"E-284",
     "vocabulary":[]
   },
   {
@@ -8262,7 +8262,7 @@
     "elements":["E-285"],
     "grade":"S",
     "description":"",
-    "same_element":"",
+    "same_element":"E-285",
     "vocabulary":[]
   },
   {
@@ -8285,7 +8285,7 @@
     "elements":["E-286"],
     "grade":"S",
     "description":"",
-    "same_element":"",
+    "same_element":"E-286",
     "vocabulary":[]
   },
   {
@@ -8434,7 +8434,7 @@
     "elements":["E-288"],
     "grade":"4",
     "description":"",
-    "same_element":"",
+    "same_element":"E-288",
     "vocabulary":[]
   },
   {
@@ -9134,7 +9134,7 @@
     "elements":["E-335"],
     "grade":"S",
     "description":"",
-    "same_element":"",
+    "same_element":"E-335",
     "vocabulary":[]
   },
   {
@@ -9145,7 +9145,7 @@
     "elements":["E-294"],
     "grade":"S",
     "description":"",
-    "same_element":"",
+    "same_element":"E-294",
     "vocabulary":[]
   },
   {
@@ -9507,7 +9507,7 @@
     "elements": ["E-297"],
     "grade": "4",
     "description": "",
-    "same_element": "",
+    "same_element": "E-297",
     "vocabulary": []
   },
   {
@@ -9650,7 +9650,7 @@
     "elements": ["E-300"],
     "grade": "4",
     "description": "",
-    "same_element": "",
+    "same_element": "E-300",
     "vocabulary": []
   },
   {
@@ -10079,7 +10079,7 @@
     "elements": ["E-306"],
     "grade": "S",
     "description": "",
-    "same_element": "",
+    "same_element": "E-306",
     "vocabulary": []
   },
   {
@@ -10101,7 +10101,7 @@
     "elements": ["E-334"],
     "grade": "4",
     "description": "",
-    "same_element": "",
+    "same_element": "E-334",
     "vocabulary": []
   },
   {
@@ -10156,7 +10156,7 @@
     "elements": ["E-307"],
     "grade": "4",
     "description": "",
-    "same_element": "",
+    "same_element": "E-307",
     "vocabulary": []
   },
   {
@@ -10376,7 +10376,7 @@
     "elements": ["E-311"],
     "grade": "4",
     "description": "",
-    "same_element": "",
+    "same_element": "E-311",
     "vocabulary": []
   },
   {
@@ -10508,7 +10508,7 @@
     "elements": ["E-315"],
     "grade": "6",
     "description": "",
-    "same_element": "",
+    "same_element": "E-315",
     "vocabulary": []
   },
   {
@@ -10530,7 +10530,7 @@
     "elements": ["E-316"],
     "grade": "4",
     "description": "",
-    "same_element": "",
+    "same_element": "E-316",
     "vocabulary": []
   },
   {
@@ -11135,7 +11135,7 @@
     "elements": ["E-323"],
     "grade": "5",
     "description": "",
-    "same_element": "",
+    "same_element": "E-323",
     "vocabulary": []
   },
   {
@@ -11157,7 +11157,7 @@
     "elements": ["E-324"],
     "grade": "4",
     "description": "",
-    "same_element": "",
+    "same_element": "E-324",
     "vocabulary": []
   },
   {
@@ -11267,7 +11267,7 @@
     "elements": ["E-012", "E-001"],
     "grade": "4",
     "description": "",
-    "same_element": "",
+    "same_element": "E-325",
     "vocabulary": []
   },
   {
@@ -11311,7 +11311,7 @@
     "elements": ["E-327"],
     "grade": "6",
     "description": "",
-    "same_element": "",
+    "same_element": "E-327",
     "vocabulary": []
   },
   {
@@ -11542,7 +11542,7 @@
     "elements": ["E-326"],
     "grade": "5",
     "description": "",
-    "same_element": "",
+    "same_element": "E-326",
     "vocabulary": []
   },
   {
