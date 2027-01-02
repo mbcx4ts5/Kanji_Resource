@@ -3031,5 +3031,113 @@
     "description": "As an element continue to use 'elephant'.",
     "components": [],
     "group": "Animals"
+  },
+  {
+    "id": "E-337",
+    "character": "𠮛",
+    "name": "Unison",
+    "order": 337,
+    "description": "It isn't a stretch to consider several people talking with 'one mouth' to be a stand in for 'unison'. It is worth giving this combination its own keyword given how often we will see it.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-338",
+    "character": "亼",
+    "name": "Tent",
+    "order": 338,
+    "description": "If you've ever been camping, you'll be aware how tricky it is to put up a 'tent'. This 'tent' is pretty starightforward however, just get an 'umbrella' and slip 'one horizontal bar' under the canopy to transform it into a makeshift 'tent'.",
+    "components": [],
+    "group": "Structures"
+  },
+  {
+    "id": "E-339",
+    "character": "竜",
+    "name": "Dragon",
+    "order": 339,
+    "description": "As an element, consider a mythical 'dragon'.",
+    "components": [],
+    "group": "Animals"
+  },
+  {
+    "id": "E-340",
+    "character": "麻",
+    "name": "Hemp",
+    "order": 340,
+    "description": "As an element, continue to use 'hemp'.",
+    "components": [],
+    "group": "Plants"
+  },
+  {
+    "id": "E-341",
+    "character": "乃",
+    "name": "Fist",
+    "order": 341,
+    "description": "This element represnts a 'fist'. Notice the similarity to the form of 'extend'.",
+    "components": [],
+    "group": "Animals"
+  },
+  {
+    "id": "E-342",
+    "character": "叔",
+    "name": "Uncle",
+    "order": 342,
+    "description": "Consider an overseeing 'uncle' figure, who watches the 'small' ones from 'above' and 'holds their hands' when outside.",
+    "components": [],
+    "group": "Animals"
+  },
+  {
+    "id": "E-343",
+    "character": "巨",
+    "name": "Giant",
+    "order": 343,
+    "description": "This element originally represented a large eye with an accentuated eyeball. Consider a 'giant' with large eyes who is so giant that he really has to strain his eyes to see you.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-344",
+    "character": "兼",
+    "name": "Concurrently",
+    "order": 344,
+    "description": "As an element, keep with the idea of things happening 'at the same time', or more succinctly 'concurrently'.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-345",
+    "character": "尞",
+    "name": "Sacred Flame",
+    "order": 345,
+    "description": "This element originally depicted a sacrificial fire. Let's consider a 'sacred flame', an eternal fire with mystical properties. You may struggle to see the 'fire' element, which has been doubled up with 'big'. This is a 'big fire' that acts as a 'small sun'.",
+    "components": [],
+    "group": "Other"
+  },
+  {
+    "id": "E-346",
+    "character": "缶",
+    "name": "Tin Can",
+    "order": 346,
+    "description": "As an element, continue with the idea of a 'tin can'.",
+    "components": [],
+    "group": "Tools"
+  },
+  {
+    "id": "E-347",
+    "character": "鬼",
+    "name": "Ghost",
+    "order": 347,
+    "description": "As an element, continue with the idea of a 'ghost'.",
+    "components": [],
+    "group": "People"
+  },
+  {
+    "id": "E-348",
+    "character": "凶",
+    "name": "Cauldron",
+    "order": 348,
+    "description": "This compound elements shows a 'sheaf' placed in a 'bucket'. Together consider the idea of a 'cauldron', where someone might throw all sorts of herbs and objects inside in order to create a potion.",
+    "components": [],
+    "group": "People"
   }
 ]
