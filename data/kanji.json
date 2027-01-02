@@ -10053,7 +10053,7 @@
     "elements": ["E-336"],
     "grade": "5",
     "description": "",
-    "same_element": "",
+    "same_element": "E-336",
     "vocabulary": []
   },
   {
@@ -12713,6 +12713,61 @@
   "keyword": "Lie Down",
   "order": 1105,
   "elements": ["E-057", "E-324", "E-071", "E-171", "E-120"],
+  "grade": "S",
+  "description": "",
+  "same_element": null,
+  "vocabulary": []
+},
+{
+  "id": "K-1106",
+  "character": "忙",
+  "keyword": "Busy",
+  "order": 1106,
+  "elements": ["E-044", "E-279"],
+  "grade": "S",
+  "description": "",
+  "same_element": null,
+  "vocabulary": []
+},
+{
+  "id": "K-1107",
+  "character": "撮",
+  "keyword": "Photograph",
+  "order": 1107,
+  "elements": ["E-103", "E-008", "E-114", "E-120"],
+  "grade": "S",
+  "description": "",
+  "same_element": null,
+  "vocabulary": []
+},
+{
+  "id": "K-1108",
+  "character": "遅",
+  "keyword": "Slow",
+  "order": 1108,
+  "elements": ["E-197", "E-160", "E-185"],
+  "grade": "S",
+  "description": "",
+  "same_element": null,
+  "vocabulary": []
+},
+{
+  "id": "K-1109",
+  "character": "趣",
+  "keyword": "Hobby",
+  "order": 1109,
+  "elements": ["E-237", "E-114", "E-120"],
+  "grade": "S",
+  "description": "",
+  "same_element": null,
+  "vocabulary": []
+},
+{
+  "id": "K-1110",
+  "character": "暇",
+  "keyword": "Free Time",
+  "order": 1110,
+  "elements": ["E-008", "E-333", "E-066", "E-120"],
   "grade": "S",
   "description": "",
   "same_element": null,
